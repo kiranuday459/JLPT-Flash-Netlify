@@ -1,5 +1,15 @@
 import React, { useState } from "react";
-import { Volume2, VolumeX, Shuffle, RotateCcw, Library, ChevronDown, Menu, X, Zap } from "lucide-react";
+import {
+  Volume2,
+  VolumeX,
+  Shuffle,
+  RotateCcw,
+  Library,
+  ChevronDown,
+  Menu,
+  X,
+  Zap,
+} from "lucide-react";
 
 export default function Sidebar({
   activeDeck,
@@ -42,10 +52,15 @@ export default function Sidebar({
 
       {/* Deck Selector */}
       <div className="px-5 pt-5 pb-2">
-        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-3">Deck</p>
+        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-3">
+          Deck
+        </p>
         <div className="flex gap-2">
           <button
-            onClick={() => { setActiveDeck("n5"); setMobileOpen(false); }}
+            onClick={() => {
+              setActiveDeck("n5");
+              setMobileOpen(false);
+            }}
             className={`flex-1 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 ${
               activeDeck === "n5"
                 ? "bg-gradient-to-br from-emerald-400 to-green-600 text-white shadow-lg shadow-green-500/30 scale-105"
@@ -55,7 +70,10 @@ export default function Sidebar({
             🌸 N5
           </button>
           <button
-            onClick={() => { setActiveDeck("n4"); setMobileOpen(false); }}
+            onClick={() => {
+              setActiveDeck("n4");
+              setMobileOpen(false);
+            }}
             className={`flex-1 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 ${
               activeDeck === "n4"
                 ? "bg-gradient-to-br from-rose-400 to-orange-500 text-white shadow-lg shadow-rose-500/30 scale-105"
@@ -69,7 +87,9 @@ export default function Sidebar({
 
       {/* Study Mode */}
       <div className="px-5 pt-4">
-        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">Study Mode</p>
+        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">
+          Study Mode
+        </p>
         <div className="flex bg-white/5 rounded-xl p-1 border border-white/8">
           <button
             onClick={() => setMode("japanese")}
@@ -96,7 +116,9 @@ export default function Sidebar({
 
       {/* Audio */}
       <div className="px-5 pt-4">
-        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">Audio</p>
+        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">
+          Audio
+        </p>
         <button
           onClick={toggleMute}
           className={`w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold transition-all duration-200 ${
@@ -112,7 +134,9 @@ export default function Sidebar({
 
       {/* Lesson Select */}
       <div className="px-5 pt-4">
-        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">Lesson</p>
+        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">
+          Lesson
+        </p>
         <div className="relative">
           <select
             value={selectedLesson}
@@ -120,18 +144,27 @@ export default function Sidebar({
             className="w-full bg-white/5 border border-white/10 text-white/90 py-2.5 px-3 pr-8 rounded-xl text-sm font-semibold appearance-none cursor-pointer focus:outline-none focus:border-violet-500/50 focus:ring-2 focus:ring-violet-500/20 transition-all"
           >
             {lessonOptions.map((opt) => (
-              <option key={opt.value} value={opt.value} className="bg-[#0f1535] text-white">
+              <option
+                key={opt.value}
+                value={opt.value}
+                className="bg-[#0f1535] text-white"
+              >
                 {opt.label}
               </option>
             ))}
           </select>
-          <ChevronDown size={14} className="absolute right-3 top-1/2 -translate-y-1/2 text-white/40 pointer-events-none" />
+          <ChevronDown
+            size={14}
+            className="absolute right-3 top-1/2 -translate-y-1/2 text-white/40 pointer-events-none"
+          />
         </div>
       </div>
 
       {/* Actions */}
       <div className="px-5 pt-5 mt-auto pb-6 flex flex-col gap-2">
-        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-1">Actions</p>
+        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-1">
+          Actions
+        </p>
         <button
           onClick={onShuffle}
           className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-indigo-500 to-purple-500 text-white shadow-md shadow-indigo-500/25 hover:shadow-lg hover:shadow-indigo-500/35 hover:-translate-y-0.5 transition-all duration-200"
@@ -166,7 +199,10 @@ export default function Sidebar({
 
       {/* Mobile overlay */}
       {mobileOpen && (
-        <div className="md:hidden fixed inset-0 bg-black/60 z-40" onClick={() => setMobileOpen(false)} />
+        <div
+          className="md:hidden fixed inset-0 bg-black/60 z-40"
+          onClick={() => setMobileOpen(false)}
+        />
       )}
 
       {/* Sidebar */}

@@ -36,9 +36,16 @@ export default function FlashcardView({
       {/* Stats Bar - transparent */}
       <div className="px-6 py-2 bg-transparent">
         <div className="flex items-center justify-center gap-8 text-white/80 text-sm font-semibold mb-3">
-          <span>Score: <span className="text-amber-400">{score}</span></span>
-          <span>Card <span className="text-violet-400">{currentIndex + 1}</span>/{totalCards}</span>
-          <span>Streak: <span className="text-emerald-400">{streak}</span> 🔥</span>
+          <span>
+            Score: <span className="text-amber-400">{score}</span>
+          </span>
+          <span>
+            Card <span className="text-violet-400">{currentIndex + 1}</span>/
+            {totalCards}
+          </span>
+          <span>
+            Streak: <span className="text-emerald-400">{streak}</span> 🔥
+          </span>
         </div>
         <div className="h-2 bg-white/10 rounded-full overflow-hidden max-w-lg mx-auto">
           <div
@@ -55,13 +62,17 @@ export default function FlashcardView({
           className="flashcard-perspective cursor-pointer w-full max-w-[480px] h-[340px] md:h-[380px]"
           onClick={onFlip}
         >
-          <div className={`flashcard-inner w-full h-full relative ${isFlipped ? "flipped" : ""}`}>
+          <div
+            className={`flashcard-inner w-full h-full relative ${isFlipped ? "flipped" : ""}`}
+          >
             {/* Front */}
-            <div className="flashcard-face w-full h-full rounded-2xl flex flex-col items-center justify-center p-8 shadow-2xl border border-white/20"
+            <div
+              className="flashcard-face w-full h-full rounded-2xl flex flex-col items-center justify-center p-8 shadow-2xl border border-white/20"
               style={{
-                background: activeDeck === "n5"
-                  ? "linear-gradient(135deg, rgba(86,171,47,0.95), rgba(168,230,207,0.95), rgba(79,172,254,0.95))"
-                  : "linear-gradient(135deg, rgba(86,171,47,0.95), rgba(168,230,207,0.95), rgba(79,172,254,0.95))"
+                background:
+                  activeDeck === "n5"
+                    ? "linear-gradient(135deg, rgba(86,171,47,0.95), rgba(168,230,207,0.95), rgba(79,172,254,0.95))"
+                    : "linear-gradient(135deg, rgba(86,171,47,0.95), rgba(168,230,207,0.95), rgba(79,172,254,0.95))",
               }}
             >
               <div className="font-heading text-4xl md:text-5xl font-bold text-gray-900 text-center leading-tight mb-4">
@@ -78,9 +89,11 @@ export default function FlashcardView({
             </div>
 
             {/* Back */}
-            <div className="flashcard-face flashcard-back w-full h-full rounded-2xl flex flex-col items-center justify-center p-8 shadow-2xl border border-white/20"
+            <div
+              className="flashcard-face flashcard-back w-full h-full rounded-2xl flex flex-col items-center justify-center p-8 shadow-2xl border border-white/20"
               style={{
-                background: "linear-gradient(135deg, rgba(255,154,158,0.95), rgba(254,207,239,0.95), rgba(254,207,239,0.95))"
+                background:
+                  "linear-gradient(135deg, rgba(255,154,158,0.95), rgba(254,207,239,0.95), rgba(254,207,239,0.95))",
               }}
             >
               <div className="font-heading text-4xl md:text-5xl font-bold text-gray-900 text-center leading-tight mb-4">
@@ -118,7 +131,8 @@ export default function FlashcardView({
         </div>
 
         <p className="mt-4 text-white/30 text-xs font-body">
-          Card {currentIndex + 1} of {totalCards} · {mode === "japanese" ? "JP → EN" : "EN → JP"}
+          Card {currentIndex + 1} of {totalCards} ·{" "}
+          {mode === "japanese" ? "JP → EN" : "EN → JP"}
         </p>
       </div>
 
