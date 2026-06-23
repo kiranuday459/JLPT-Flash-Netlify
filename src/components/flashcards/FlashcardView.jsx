@@ -139,7 +139,7 @@ export default function FlashcardView({
       {/* Footer - transparent */}
       {/* Developer credit — bottom right */}
       <div className="absolute bottom-3 right-4 bg-transparent">
-        <p className="text-[#a69772]/40 text-[10px] font-body tracking-wide">
+        <p className="text-white text-[10px] font-body tracking-wide">
           Developed by OF-IT-KU-1036
         </p>
       </div>
