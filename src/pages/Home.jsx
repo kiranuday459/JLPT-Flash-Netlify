@@ -4,6 +4,9 @@ import Sidebar from "@/components/flashcards/Sidebar";
 import FlashcardView from "@/components/flashcards/FlashcardView";
 import n5Vocab from "@/data/n5Vocab";
 import n4Vocab from "@/data/n4Vocab";
+import n3Vocab from "@/data/n3Vocab";
+import { X } from "lucide-react";
+import confetti from "canvas-confetti";
 
 function shuffle(arr) {
   const a = [...arr];
@@ -24,6 +27,22 @@ const n4Lessons = Object.keys(n4Vocab).map((k) => ({
   label: `Lesson ${k}`,
 }));
 
+const n3LessonNames = {
+  "22": "Wago (Native) Verbs",
+  "23": "Kango Verbs",
+  "24": "Adjectives",
+  "25": "Adverbs",
+  "26": "Onomatopoeia",
+  "27": "Confusable Kango Words",
+  "28": "Synonym Pairs",
+  "29": "Compound Words",
+};
+
+const n3Lessons = Object.keys(n3Vocab).map((k) => ({
+  value: k,
+  label: n3LessonNames[k] || `Lesson ${k}`,
+}));
+
 export default function Home() {
   const [activeDeck, setActiveDeck] = useState("n5");
   const [mode, setMode] = useState("japanese");
@@ -34,9 +53,20 @@ export default function Home() {
   const [isFlipped, setIsFlipped] = useState(false);
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
+  const [showWelcomePopup, setShowWelcomePopup] = useState(true);
   const speakTimeoutRef = useRef(null);
 
+  useEffect(() => {
+    confetti({
+        particleCount: 150,
+        spread: 70,
+        origin: { y: 0.6 },
+        colors: ['#26ccff', '#a25afd', '#ff5e7e', '#88ff5a', '#fcff42', '#ffa62d', '#ff36ff']
+      });
+  }, []);
+
   const getVocabSource = useCallback(() => {
+    if (activeDeck === "n3") return n3Vocab;
     return activeDeck === "n5" ? n5Vocab : n4Vocab;
   }, [activeDeck]);
 
@@ -160,7 +190,7 @@ export default function Home() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [currentIndex, isFlipped, currentVocab.length]);
 
-  const lessonOptions = activeDeck === "n5" ? n5Lessons : n4Lessons;
+  const lessonOptions = activeDeck === "n5" ? n5Lessons : activeDeck === "n4" ? n4Lessons : n3Lessons;
 
   return (
     <div className="min-h-screen relative">
@@ -192,6 +222,29 @@ export default function Home() {
         totalCards={currentVocab.length}
         activeDeck={activeDeck}
       />
+      {/* Welcome Popup */}
+      {showWelcomePopup && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/70 backdrop-blur-md p-4">
+          <div className="relative bg-gradient-to-br from-[#0f1130] via-[#1a1b41] to-[#0a0a2a] border border-blue-400/40 rounded-3xl p-10 max-w-md w-full text-center shadow-2xl shadow-blue-500/30 animate-in fade-in zoom-in-95 duration-500 ease-out">
+            <button
+              onClick={() => setShowWelcomePopup(false)}
+              className="absolute top-5 right-5 text-white/40 hover:text-white hover:bg-white/10 p-2 rounded-full transition-all duration-300"
+            >
+              <X size={24} />
+            </button>
+            <div className="text-6xl mb-6 animate-bounce">🎉</div>
+            <h3 className="text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500 mb-6 font-heading drop-shadow-lg tracking-tight">
+              Hi Folks...
+            </h3>
+            <p className="text-2xl text-blue-100 font-medium mb-3 drop-shadow">
+              <span className="text-yellow-400 font-bold">N3 Vocab</span> is out!
+            </p>
+            <p className="text-xl text-white/80 font-semibold italic tracking-wide">
+              Enjoy Learning 🚀
+            </p>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
