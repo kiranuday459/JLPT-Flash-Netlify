@@ -995,7 +995,7 @@ const n3Vocab = {
   ],
   29:[
     { japanese: "みおくる", romaji: "miokuru", english: "to see off" },
-{ japanese: "うけいれる", romaji: "ukeireru", english: "to accept" },
+{ japanese: "うけいれる", romaji: "ukeireru", english: "to accept" }, 
 { japanese: "ひきうける", romaji: "hikiukeru", english: "to take on, accept" },
 { japanese: "とりけす", romaji: "torikesu", english: "to cancel" },
 { japanese: "くりかえす", romaji: "kurikaesu", english: "to repeat" },
@@ -1006,6 +1006,7 @@ const n3Vocab = {
 { japanese: "うちあわせ", romaji: "uchiawase", english: "preliminary meeting" },
 { japanese: "まちあわせ", romaji: "machiawase", english: "meeting point, rendezvous" },
 { japanese: "いきさき", romaji: "ikisaki", english: "destination" },
+{ japanese: "いきさき", romaji: "hi", english: "destination" },
   ],
 
 };
