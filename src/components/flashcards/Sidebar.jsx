@@ -1,31 +1,132 @@
 import React, { useState } from "react";
 import {
-  Volume2,
-  VolumeX,
-  Shuffle,
-  RotateCcw,
   Library,
-  ChevronDown,
   Menu,
   X,
   Zap,
+  ChevronDown,
 } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+
+function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle }) {
+  const containerRef = React.useRef(null);
+
+  React.useEffect(() => {
+    function handleClickOutside(event) {
+      if (containerRef.current && !containerRef.current.contains(event.target)) {
+        onToggle(false);
+      }
+    }
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, [onToggle]);
+
+  const selectedOption = options.find((opt) => opt.value === value);
+  const displayLabel = selectedOption ? selectedOption.label : "--None--";
+
+  const isViolet = activeClass.includes("violet");
+  const isPink = activeClass.includes("pink");
+  const isEmerald = activeClass.includes("emerald");
+
+  const glowShadow = isOpen
+    ? isViolet
+      ? "shadow-[0_0_25px_rgba(139,92,246,0.25)] border-violet-500/60 bg-white/[0.08]"
+      : isPink
+      ? "shadow-[0_0_25px_rgba(236,72,153,0.25)] border-pink-500/60 bg-white/[0.08]"
+      : isEmerald
+      ? "shadow-[0_0_25px_rgba(16,185,129,0.25)] border-emerald-500/60 bg-white/[0.08]"
+      : "shadow-[0_0_20px_rgba(255,255,255,0.1)] border-white/30 bg-white/[0.08]"
+    : "shadow-[0_4px_12px_rgba(0,0,0,0.15)] border-white/10 hover:border-white/20 hover:bg-white/[0.06]";
+
+  const neonGlowContainer = isViolet
+    ? "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(139,92,246,0.12)] border-violet-500/25"
+    : isPink
+    ? "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(236,72,153,0.12)] border-pink-500/25"
+    : isEmerald
+    ? "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(16,185,129,0.12)] border-emerald-500/25"
+    : "shadow-[0_20px_50px_rgba(0,0,0,0.6),_0_0_20px_rgba(255,255,255,0.05)] border-white/15";
+
+  return (
+    <div className="relative w-full" ref={containerRef}>
+      <button
+        type="button"
+        onClick={() => onToggle(!isOpen)}
+        className={`w-full bg-white/[0.03] border text-white/90 py-2.5 px-4 rounded-xl text-sm font-semibold cursor-pointer focus:outline-none transition-all duration-300 backdrop-blur-lg flex justify-between items-center ${glowShadow}`}
+      >
+        <span className="truncate pr-2">{displayLabel}</span>
+        <ChevronDown
+          size={16}
+          className={`text-white/40 flex-shrink-0 transition-transform duration-300 ${
+            isOpen ? "rotate-180 text-white/80" : ""
+          }`}
+        />
+      </button>
+
+      <AnimatePresence>
+        {isOpen && (
+          <motion.div
+            initial={{ opacity: 0, y: -8, scale: 0.96 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: -8, scale: 0.96 }}
+            transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
+            className={`absolute top-[calc(100%+8px)] left-0 right-0 bg-gradient-to-b from-[#0f1130]/90 to-[#07081e]/95 border rounded-2xl overflow-y-auto max-h-80 scrollbar-hide z-50 backdrop-blur-2xl ${neonGlowContainer}`}
+          >
+            <div className="py-1 px-1">
+              {options.map((opt) => {
+                const isSelected = opt.value === value;
+                const optionActiveStyle = isSelected
+                  ? isViolet
+                    ? "bg-violet-500/20 text-violet-200 border-l-2 border-violet-400 pl-4 font-bold"
+                    : isPink
+                    ? "bg-pink-500/20 text-pink-200 border-l-2 border-pink-400 pl-4 font-bold"
+                    : isEmerald
+                    ? "bg-emerald-500/20 text-emerald-200 border-l-2 border-emerald-400 pl-4 font-bold"
+                    : "bg-white/15 text-white pl-4 font-bold"
+                  : isViolet
+                  ? "text-white/70 hover:text-white hover:bg-violet-500/10 hover:pl-5 font-semibold"
+                  : isPink
+                  ? "text-white/70 hover:text-white hover:bg-pink-500/10 hover:pl-5 font-semibold"
+                  : isEmerald
+                  ? "text-white/70 hover:text-white hover:bg-emerald-500/10 hover:pl-5 font-semibold"
+                  : "text-white/70 hover:text-white hover:bg-white/5 hover:pl-5 font-semibold";
+
+                return (
+                  <div
+                    key={opt.value}
+                    onClick={() => {
+                      onChange({ target: { value: opt.value } });
+                      onToggle(false);
+                    }}
+                    className={`w-full py-2.5 px-3 rounded-lg text-left text-sm cursor-pointer transition-all duration-200 mb-0.5 last:mb-0 ${optionActiveStyle}`}
+                  >
+                    {opt.label}
+                  </div>
+                );
+              })}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
 
 export default function Sidebar({
   activeDeck,
   setActiveDeck,
-  mode,
-  setMode,
-  isMuted,
-  toggleMute,
   lessonOptions,
   selectedLesson,
   setSelectedLesson,
-  onShuffle,
-  onReset,
+  kanjiLessons,
+  selectedKanjiLesson,
+  setSelectedKanjiLesson,
+  selectedJukugo,
+  setSelectedJukugo,
   onPracticeAll,
 }) {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [openSelect, setOpenSelect] = useState(null);
+  const hasActiveSelection = selectedLesson !== "none" || selectedKanjiLesson !== "none" || selectedJukugo !== "none";
 
   const sidebarContent = (
     <>
@@ -34,13 +135,13 @@ export default function Sidebar({
         onClick={() => setMobileOpen(false)}
         className="md:hidden absolute top-4 right-4 text-white/50 hover:text-white"
       >
-        <X size={18} />
+        <X size={20} />
       </button>
 
       {/* Logo */}
       <div className="px-5 pt-6 pb-4 border-b border-white/8 text-center">
         <div className="flex items-center justify-center gap-2">
-          <Zap size={20} className="text-amber-400" fill="currentColor" />
+          <Zap size={22} className="text-amber-400" fill="currentColor" />
           <h2 className="font-heading text-lg font-bold text-white tracking-tight">
             日本語
           </h2>
@@ -53,7 +154,7 @@ export default function Sidebar({
       {/* Deck Selector */}
       <div className="px-5 pt-5 pb-2">
         <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-3">
-          Deck
+          Level
         </p>
         <div className="flex gap-2">
           <button
@@ -98,79 +199,76 @@ export default function Sidebar({
         </div>
       </div>
 
-      {/* Study Mode */}
-      <div className="px-5 pt-4">
-        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">
-          Study Mode
-        </p>
-        <div className="flex bg-white/5 rounded-xl p-1 border border-white/8">
-          <button
-            onClick={() => setMode("japanese")}
-            className={`flex-1 py-2 rounded-lg text-xs font-semibold transition-all duration-200 ${
-              mode === "japanese"
-                ? "bg-gradient-to-r from-violet-500 to-indigo-500 text-white shadow-md shadow-violet-500/25"
-                : "text-white/50 hover:text-white/80"
-            }`}
-          >
-            JP → EN
-          </button>
-          <button
-            onClick={() => setMode("english")}
-            className={`flex-1 py-2 rounded-lg text-xs font-semibold transition-all duration-200 ${
-              mode === "english"
-                ? "bg-gradient-to-r from-violet-500 to-indigo-500 text-white shadow-md shadow-violet-500/25"
-                : "text-white/50 hover:text-white/80"
-            }`}
-          >
-            EN → JP
-          </button>
-        </div>
-      </div>
 
-      {/* Audio */}
-      <div className="px-5 pt-4">
-        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">
-          Audio
-        </p>
-        <button
-          onClick={toggleMute}
-          className={`w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold transition-all duration-200 ${
-            isMuted
-              ? "bg-white/5 text-white/40 border border-white/10"
-              : "bg-gradient-to-r from-pink-500 to-rose-500 text-white shadow-md shadow-pink-500/25"
-          }`}
-        >
-          {isMuted ? <VolumeX size={14} /> : <Volume2 size={14} />}
-          {isMuted ? "Muted" : "Auto Audio On"}
-        </button>
-      </div>
 
       {/* Lesson Select */}
-      <div className="px-5 pt-4">
+      <div className={`px-5 pt-4 transition-all duration-300 relative ${
+        openSelect === "vocab"
+          ? "z-30 opacity-100"
+          : hasActiveSelection && selectedLesson === "none"
+          ? "opacity-35 hover:opacity-70 z-10"
+          : "opacity-100 z-20"
+      }`}>
         <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">
-          Lesson
+          Vocabulary
         </p>
-        <div className="relative">
-          <select
-            value={selectedLesson}
-            onChange={(e) => setSelectedLesson(e.target.value)}
-            className="w-full bg-white/5 border border-white/10 text-white/90 py-2.5 px-3 pr-8 rounded-xl text-sm font-semibold appearance-none cursor-pointer focus:outline-none focus:border-violet-500/50 focus:ring-2 focus:ring-violet-500/20 transition-all"
-          >
-            {lessonOptions.map((opt) => (
-              <option
-                key={opt.value}
-                value={opt.value}
-                className="bg-[#0f1535] text-white"
-              >
-                {opt.label}
-              </option>
-            ))}
-          </select>
-          <ChevronDown
-            size={14}
-            className="absolute right-3 top-1/2 -translate-y-1/2 text-white/40 pointer-events-none"
-          />
-        </div>
+        <CustomSelect
+          value={selectedLesson}
+          onChange={(e) => setSelectedLesson(e.target.value)}
+          options={[{ value: "none", label: "--None--" }, ...lessonOptions]}
+          activeClass="border-violet-500/50 ring-2 ring-violet-500/20"
+          isOpen={openSelect === "vocab"}
+          onToggle={(open) => setOpenSelect(open ? "vocab" : null)}
+        />
+      </div>
+
+      {/* Kanji Select */}
+      <div className={`px-5 pt-4 transition-all duration-300 relative ${
+        openSelect === "kanji"
+          ? "z-30 opacity-100"
+          : hasActiveSelection && selectedKanjiLesson === "none"
+          ? "opacity-35 hover:opacity-70 z-10"
+          : "opacity-100 z-20"
+      }`}>
+        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">
+          Khanji
+        </p>
+        <CustomSelect
+          value={selectedKanjiLesson}
+          onChange={(e) => setSelectedKanjiLesson(e.target.value)}
+          options={[{ value: "none", label: "--None--" }, ...kanjiLessons]}
+          activeClass="border-pink-500/50 ring-2 ring-pink-500/20"
+          isOpen={openSelect === "kanji"}
+          onToggle={(open) => setOpenSelect(open ? "kanji" : null)}
+        />
+      </div>
+
+      {/* Jukugo Select */}
+      <div className={`px-5 pt-4 transition-all duration-300 relative ${
+        openSelect === "jukugo"
+          ? "z-30 opacity-100"
+          : hasActiveSelection && selectedJukugo === "none"
+          ? "opacity-35 hover:opacity-70 z-10"
+          : "opacity-100 z-20"
+      }`}>
+        <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">
+          Jukugo's
+        </p>
+        <CustomSelect
+          value={selectedJukugo}
+          onChange={(e) => setSelectedJukugo(e.target.value)}
+          options={[
+            { value: "none", label: "--None--" },
+            { value: "n5", label: "N5" },
+            { value: "n4", label: "N4" },
+            { value: "n3", label: "N3" },
+            { value: "n2", label: "N2" },
+            { value: "n1", label: "N1" },
+          ]}
+          activeClass="border-emerald-500/50 ring-2 ring-emerald-500/20"
+          isOpen={openSelect === "jukugo"}
+          onToggle={(open) => setOpenSelect(open ? "jukugo" : null)}
+        />
       </div>
 
       {/* Actions */}
@@ -178,23 +276,12 @@ export default function Sidebar({
         <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-1">
           Actions
         </p>
-        <button
-          onClick={onShuffle}
-          className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-indigo-500 to-purple-500 text-white shadow-md shadow-indigo-500/25 hover:shadow-lg hover:shadow-indigo-500/35 hover:-translate-y-0.5 transition-all duration-200"
-        >
-          <Shuffle size={13} /> Shuffle Cards
-        </button>
-        <button
-          onClick={onReset}
-          className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold bg-white/5 text-white/60 border border-white/10 hover:bg-white/10 hover:text-white/90 hover:-translate-y-0.5 transition-all duration-200"
-        >
-          <RotateCcw size={13} /> Reset Progress
-        </button>
+
         <button
           onClick={onPracticeAll}
           className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-md shadow-emerald-500/25 hover:shadow-lg hover:shadow-emerald-500/35 hover:-translate-y-0.5 transition-all duration-200"
         >
-          <Library size={13} /> Practice All
+          <Library size={16} /> Practice All
         </button>
       </div>
     </>
@@ -207,7 +294,7 @@ export default function Sidebar({
         onClick={() => setMobileOpen(true)}
         className="md:hidden fixed top-4 left-4 z-50 p-2.5 rounded-xl bg-white/10 backdrop-blur-lg border border-white/15 text-white"
       >
-        <Menu size={20} />
+        <Menu size={22} />
       </button>
 
       {/* Mobile overlay */}

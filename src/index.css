@@ -139,11 +139,11 @@
 }
 
 /* Hide scrollbar while keeping scroll functionality */
-.scrollbar-hide {
+.scrollbar-hide, select {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
-.scrollbar-hide::-webkit-scrollbar {
+.scrollbar-hide::-webkit-scrollbar, select::-webkit-scrollbar {
   display: none;
 }
 

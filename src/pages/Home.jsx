@@ -5,6 +5,9 @@ import FlashcardView from "@/components/flashcards/FlashcardView";
 import n5Vocab from "@/data/n5Vocab";
 import n4Vocab from "@/data/n4Vocab";
 import n3Vocab from "@/data/n3Vocab";
+import n5Kanji from "@/data/n5Kanji";
+import n4Kanji from "@/data/n4Kanji";
+import n3Kanji from "@/data/n3Kanji";
 import { X } from "lucide-react";
 import confetti from "canvas-confetti";
 
@@ -45,9 +48,17 @@ const n3Lessons = Object.keys(n3Vocab).map((k) => ({
 
 export default function Home() {
   const [activeDeck, setActiveDeck] = useState("n5");
+  const currentKanjiSource = activeDeck === "n3" ? n3Kanji : activeDeck === "n5" ? n5Kanji : n4Kanji;
+  const kanjiLessons = Object.keys(currentKanjiSource || {}).map((k) => ({
+    value: k,
+    label: `Lesson ${k}`,
+  }));
   const [mode, setMode] = useState("japanese");
   const [isMuted, setIsMuted] = useState(true);
+  const [studyType, setStudyType] = useState("vocab");
   const [selectedLesson, setSelectedLesson] = useState("1");
+  const [selectedKanjiLesson, setSelectedKanjiLesson] = useState("none");
+  const [selectedJukugo, setSelectedJukugo] = useState("none");
   const [currentVocab, setCurrentVocab] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
@@ -65,10 +76,45 @@ export default function Home() {
       });
   }, []);
 
-  const getVocabSource = useCallback(() => {
+  const getDataSource = useCallback(() => {
+    if (studyType === "kanji") {
+      if (activeDeck === "n3") return n3Kanji || {};
+      return activeDeck === "n5" ? n5Kanji : n4Kanji;
+    }
     if (activeDeck === "n3") return n3Vocab;
     return activeDeck === "n5" ? n5Vocab : n4Vocab;
-  }, [activeDeck]);
+  }, [activeDeck, studyType]);
+
+  const getJukugoData = useCallback((level) => {
+    let kanjiSource;
+    if (level === "n5") kanjiSource = n5Kanji;
+    else if (level === "n4") kanjiSource = n4Kanji;
+    else if (level === "n3") kanjiSource = n3Kanji;
+    else return [];
+
+    if (!kanjiSource) return [];
+
+    const allKanji = Object.values(kanjiSource).flat();
+    const examples = [];
+    const seen = new Set();
+
+    allKanji.forEach(k => {
+      if (k.examples) {
+        k.examples.forEach(ex => {
+          if (ex.kanji && !seen.has(ex.kanji)) {
+            seen.add(ex.kanji);
+            examples.push({
+              japanese: ex.kanji,
+              hiragana: ex.kana,
+              romaji: ex.romaji || "",
+              english: ex.english
+            });
+          }
+        });
+      }
+    });
+    return examples;
+  }, []);
 
   const speakText = useCallback((text, lang) => {
     if (typeof window === "undefined" || !window.speechSynthesis) return;
@@ -106,12 +152,35 @@ export default function Home() {
 
   // Initialize on deck change
   useEffect(() => {
-    const source = getVocabSource();
-    const keys = Object.keys(source);
-    const defaultLesson = keys[0] || "1";
     deckSwitchedRef.current = true;
-    setSelectedLesson(defaultLesson);
-    initLesson(defaultLesson, source);
+    if (studyType === "kanji") {
+      const source = getDataSource();
+      const keys = Object.keys(source);
+      const defaultLesson = keys[0] || "1";
+      setSelectedKanjiLesson(defaultLesson);
+      setSelectedLesson("none");
+      setSelectedJukugo("none");
+      initLesson(defaultLesson, source);
+    } else if (studyType === "jukugo") {
+      setSelectedJukugo(activeDeck);
+      setSelectedLesson("none");
+      setSelectedKanjiLesson("none");
+      const data = getJukugoData(activeDeck);
+      const shuffled = shuffle(data);
+      setCurrentVocab(shuffled);
+      setCurrentIndex(0);
+      setIsFlipped(false);
+      setScore(0);
+      setStreak(0);
+    } else {
+      const source = getDataSource();
+      const keys = Object.keys(source);
+      const defaultLesson = keys[0] || "1";
+      setSelectedLesson(defaultLesson);
+      setSelectedKanjiLesson("none");
+      setSelectedJukugo("none");
+      initLesson(defaultLesson, source);
+    }
   }, [activeDeck]);
 
   // Initialize on lesson change (skip if triggered by deck switch)
@@ -120,11 +189,36 @@ export default function Home() {
       deckSwitchedRef.current = false;
       return;
     }
-    const source = getVocabSource();
-    if (source[selectedLesson]) {
-      initLesson(selectedLesson, source);
+    if (studyType === "jukugo") {
+      if (selectedJukugo === "none") {
+        setCurrentVocab([]);
+        setCurrentIndex(0);
+        setIsFlipped(false);
+        setScore(0);
+        setStreak(0);
+      } else {
+        const data = getJukugoData(selectedJukugo);
+        const shuffled = shuffle(data);
+        setCurrentVocab(shuffled);
+        setCurrentIndex(0);
+        setIsFlipped(false);
+        setScore(0);
+        setStreak(0);
+      }
+    } else {
+      const source = getDataSource();
+      const currentSelection = studyType === "kanji" ? selectedKanjiLesson : selectedLesson;
+      if (currentSelection === "none") {
+        setCurrentVocab([]);
+        setCurrentIndex(0);
+        setIsFlipped(false);
+        setScore(0);
+        setStreak(0);
+      } else if (source[currentSelection]) {
+        initLesson(currentSelection, source);
+      }
     }
-  }, [selectedLesson]);
+  }, [selectedLesson, selectedKanjiLesson, selectedJukugo, studyType]);
 
   // Auto-speak on card change
   useEffect(() => {
@@ -146,6 +240,8 @@ export default function Home() {
     if (currentIndex > 0) {
       setCurrentIndex((i) => i - 1);
       setIsFlipped(false);
+      setScore((s) => Math.max(0, s - 1));
+      setStreak((s) => Math.max(0, s - 1));
     }
   };
 
@@ -157,12 +253,39 @@ export default function Home() {
   };
 
   const handleReset = () => {
-    const source = getVocabSource();
-    initLesson(selectedLesson, source);
+    if (studyType === "jukugo") {
+      if (selectedJukugo !== "none") {
+        const data = getJukugoData(selectedJukugo);
+        const shuffled = shuffle(data);
+        setCurrentVocab(shuffled);
+        setCurrentIndex(0);
+        setIsFlipped(false);
+        setScore(0);
+        setStreak(0);
+      }
+      return;
+    }
+    const source = getDataSource();
+    const currentSelection = studyType === "kanji" ? selectedKanjiLesson : selectedLesson;
+    if (currentSelection !== "none") {
+      initLesson(currentSelection, source);
+    }
   };
 
   const handlePracticeAll = () => {
-    const source = getVocabSource();
+    if (studyType === "jukugo") {
+      if (selectedJukugo !== "none") {
+        const data = getJukugoData(selectedJukugo);
+        const shuffled = shuffle(data);
+        setCurrentVocab(shuffled);
+        setCurrentIndex(0);
+        setIsFlipped(false);
+        setScore(0);
+        setStreak(0);
+      }
+      return;
+    }
+    const source = getDataSource();
     const all = Object.values(source).flat();
     const shuffled = shuffle(all);
     setCurrentVocab(shuffled);
@@ -198,15 +321,35 @@ export default function Home() {
       <Sidebar
         activeDeck={activeDeck}
         setActiveDeck={setActiveDeck}
-        mode={mode}
-        setMode={setMode}
-        isMuted={isMuted}
-        toggleMute={() => setIsMuted((m) => !m)}
         lessonOptions={lessonOptions}
         selectedLesson={selectedLesson}
-        setSelectedLesson={setSelectedLesson}
-        onShuffle={handleShuffle}
-        onReset={handleReset}
+        setSelectedLesson={(val) => {
+          setSelectedLesson(val);
+          if (val !== "none") {
+            setStudyType("vocab");
+            setSelectedKanjiLesson("none");
+            setSelectedJukugo("none");
+          }
+        }}
+        kanjiLessons={kanjiLessons}
+        selectedKanjiLesson={selectedKanjiLesson}
+        setSelectedKanjiLesson={(val) => {
+          setSelectedKanjiLesson(val);
+          if (val !== "none") {
+            setStudyType("kanji");
+            setSelectedLesson("none");
+            setSelectedJukugo("none");
+          }
+        }}
+        selectedJukugo={selectedJukugo}
+        setSelectedJukugo={(val) => {
+          setSelectedJukugo(val);
+          if (val !== "none") {
+            setStudyType("jukugo");
+            setSelectedLesson("none");
+            setSelectedKanjiLesson("none");
+          }
+        }}
         onPracticeAll={handlePracticeAll}
       />
       <FlashcardView
@@ -216,7 +359,13 @@ export default function Home() {
         onFlip={handleFlip}
         onPrev={handlePrev}
         onNext={handleNext}
+        onShuffle={handleShuffle}
+        onReset={handleReset}
         mode={mode}
+        setMode={setMode}
+        isMuted={isMuted}
+        toggleMute={() => setIsMuted((m) => !m)}
+        studyType={studyType}
         score={score}
         streak={streak}
         totalCards={currentVocab.length}
@@ -237,7 +386,7 @@ export default function Home() {
               Hi Folks...
             </h3>
             <p className="text-2xl text-blue-100 font-medium mb-3 drop-shadow">
-              <span className="text-yellow-400 font-bold">N3 Vocab</span> is out!
+              <span className="text-yellow-400 font-bold">N5, N4 Kanji</span> is out !
             </p>
             <p className="text-xl text-white/80 font-semibold italic tracking-wide">
               Enjoy Learning 🚀

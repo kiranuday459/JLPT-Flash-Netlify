@@ -31,7 +31,7 @@ export const AuthProvider = ({ children }) => {
           "X-App-Id": appParams.appId,
         },
         token: appParams.token, // Include token if available
-        interceptResponses: true,
+        interceptResponses: false,
       });
 
       try {
@@ -50,7 +50,9 @@ export const AuthProvider = ({ children }) => {
         }
         setIsLoadingPublicSettings(false);
       } catch (appError) {
-        console.error("App state check failed:", appError);
+        if (appError.status !== 404) {
+          console.error("App state check failed:", appError);
+        }
 
         // Handle app-level errors
         if (appError.status === 403 && appError.data?.extra_data?.reason) {
