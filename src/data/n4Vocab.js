@@ -1,3577 +1,6864 @@
-// N4 Vocabulary Data - Minna no Nihongo II (Lessons 26-50)
 const n4Vocab = {
-  26: [
-    { japanese: "みます", romaji: "mimasu", english: "check" },
+  "26": [
     {
-      japanese: "さがします",
-      romaji: "sagashimasu",
-      english: "look for, search",
-    },
-    { japanese: "おくれます", romaji: "okuremasu", english: "be late" },
-    {
-      japanese: "まにあいます",
-      romaji: "maniaimasu",
-      english: "be in time",
-    },
-    { japanese: "やります", romaji: "yarimasu", english: "do" },
-    {
-      japanese: "さんかします",
-      romaji: "sanka shimasu",
-      english: "attend (a party)",
+      "japanese": "みます",
+      "kanji": "見ます",
+      "romaji": "mimasu",
+      "english": "check"
     },
     {
-      japanese: "もうしこみます",
-      romaji: "moushikomi masu",
-      english: "apply for, enter for",
-    },
-
-    {
-      japanese: "つごうがいい",
-      romaji: "tsugou ga ii",
-      english: "convenient (time)",
+      "japanese": "さがします",
+      "kanji": "探します",
+      "romaji": "sagashimasu",
+      "english": "look for, search"
     },
     {
-      japanese: "つごうがわるい",
-      romaji: "tsugou ga warui",
-      english: "inconvenient (time)",
+      "japanese": "おくれます",
+      "kanji": "遅れます",
+      "romaji": "okuremasu",
+      "english": "be late"
     },
     {
-      japanese: "きぶんがいい",
-      romaji: "kibun ga ii",
-      english: "feel well",
+      "japanese": "まにあいます",
+      "kanji": "間に合います",
+      "romaji": "maniaimasu",
+      "english": "be in time"
     },
     {
-      japanese: "きぶんがわるい",
-      romaji: "kibun ga warui",
-      english: "feel ill",
-    },
-
-    {
-      japanese: "しんぶんしゃ",
-      romaji: "shinbunsha",
-      english: "newspaper company",
-    },
-    { japanese: "じゅうどう", romaji: "juudou", english: "judo" },
-    {
-      japanese: "うんどうかい",
-      romaji: "undoukai",
-      english: "athletic meeting",
-    },
-    { japanese: "ばしょ", romaji: "basho", english: "place" },
-    {
-      japanese: "ボランティア",
-      romaji: "borantia",
-      english: "volunteer",
-    },
-
-    { japanese: "べん", romaji: "ben", english: "dialect" },
-    {
-      japanese: "もうしこみます",
-      romaji: "moushikomimasu",
-      english: "apply for, enter for",
+      "japanese": "やります",
+      "kanji": "やります",
+      "romaji": "yarimasu",
+      "english": "do"
     },
     {
-      japanese: "こんど",
-      romaji: "kondo",
-      english: "next time, another time",
-    },
-    { japanese: "ずいぶん", romaji: "zuibun", english: "pretty, very" },
-    { japanese: "ちょくせつ", romaji: "chokusetsu", english: "directly" },
-
-    { japanese: "いつでも", romaji: "itsudemo", english: "any time" },
-    { japanese: "どこでも", romaji: "dokodemo", english: "anywhere" },
-    { japanese: "だれでも", romaji: "daredemo", english: "anybody" },
-    { japanese: "なんでも", romaji: "nandemo", english: "anything" },
-
-    { japanese: "こんな", romaji: "konna", english: "like this" },
-    {
-      japanese: "そんな",
-      romaji: "sonna",
-      english: "like that (near listener)",
+      "japanese": "さんかします",
+      "kanji": "参加します",
+      "romaji": "sanka shimasu",
+      "english": "attend (a party)"
     },
     {
-      japanese: "あんな",
-      romaji: "anna",
-      english: "like that (far from both)",
+      "japanese": "もうしこみます",
+      "kanji": "申し込みます",
+      "romaji": "moushikomi masu",
+      "english": "apply for, enter for"
     },
     {
-      japanese: "エヌエイチケー",
-      romaji: "enu eichikee",
-      english: "NHK (broadcasting company)",
+      "japanese": "つごうがいい",
+      "kanji": "都合がいい",
+      "romaji": "tsugou ga ii",
+      "english": "convenient (time)"
     },
     {
-      japanese: "こどものひ",
-      romaji: "kodomo no hi",
-      english: "Children’s Day",
+      "japanese": "つごうがわるい",
+      "kanji": "都合が悪い",
+      "romaji": "tsugou ga warui",
+      "english": "inconvenient (time)"
     },
     {
-      japanese: "エドヤストア",
-      romaji: "edoya sutoa",
-      english: "fictitious store",
-    },
-
-    {
-      japanese: "かたづきます",
-      romaji: "katazukimasu",
-      english: "be put in order",
-    },
-    { japanese: "ごみ", romaji: "gomi", english: "garbage, trash" },
-    {
-      japanese: "だします",
-      romaji: "dashimasu",
-      english: "put out (the trash)",
-    },
-    { japanese: "もえます", romaji: "moemasu", english: "burn (trash)" },
-
-    { japanese: "げつようび", romaji: "getsuyoubi", english: "Monday" },
-    { japanese: "すいようび", romaji: "suiyoubi", english: "Wednesday" },
-    { japanese: "きんようび", romaji: "kinyoubi", english: "Friday" },
-
-    {
-      japanese: "おきば",
-      romaji: "okiba",
-      english: "place where something is put",
-    },
-    { japanese: "よこ", romaji: "yoko", english: "side" },
-    { japanese: "びん", romaji: "bin", english: "bottle" },
-    { japanese: "かん", romaji: "kan", english: "can" },
-
-    { japanese: "おゆ", romaji: "oyu", english: "hot water" },
-    { japanese: "ガス", romaji: "gasu", english: "gas" },
-    { japanese: "かいしゃ", romaji: "kaisha", english: "company" },
-
-    {
-      japanese: "れんらくします",
-      romaji: "renraku shimasu",
-      english: "contact",
+      "japanese": "きぶんがいい",
+      "kanji": "気分がいい",
+      "romaji": "kibun ga ii",
+      "english": "feel well"
     },
     {
-      japanese: "こまったなあ",
-      romaji: "komatta naa",
-      english: "what shall I do?",
+      "japanese": "きぶんがわるい",
+      "kanji": "気分が悪い",
+      "romaji": "kibun ga warui",
+      "english": "feel ill"
     },
     {
-      japanese: "でんしメール",
-      romaji: "denshi meeru",
-      english: "electronic mail",
+      "japanese": "しんぶんしゃ",
+      "kanji": "新聞社",
+      "romaji": "shinbunsha",
+      "english": "newspaper company"
     },
-    { japanese: "うちゅう", romaji: "uchuu", english: "space, universe" },
-    { japanese: "こわい", romaji: "kowai", english: "be afraid of" },
     {
-      japanese: "うちゅうせん",
-      romaji: "uchuusen",
-      english: "spaceship",
+      "japanese": "じゅうどう",
+      "kanji": "柔道",
+      "romaji": "juudou",
+      "english": "judo"
     },
-    { japanese: "べつの", romaji: "betsu no", english: "another" },
     {
-      japanese: "うちゅうひこうし",
-      romaji: "uchuu hikoushi",
-      english: "astronaut",
+      "japanese": "うんどうかい",
+      "kanji": "運動会",
+      "romaji": "undoukai",
+      "english": "athletic meeting"
     },
-
     {
-      japanese: "どい たかお",
-      romaji: "doi takao",
-      english: "Japanese astronaut (Takao Doi)",
+      "japanese": "ばしょ",
+      "kanji": "場所",
+      "romaji": "basho",
+      "english": "place"
     },
+    {
+      "japanese": "ボランティア",
+      "kanji": "ボランティア",
+      "romaji": "borantia",
+      "english": "volunteer"
+    },
+    {
+      "japanese": "べん",
+      "kanji": "弁",
+      "romaji": "ben",
+      "english": "dialect"
+    },
+    {
+      "japanese": "もうしこみます",
+      "kanji": "申し込みます",
+      "romaji": "moushikomimasu",
+      "english": "apply for, enter for"
+    },
+    {
+      "japanese": "こんど",
+      "kanji": "今度",
+      "romaji": "kondo",
+      "english": "next time, another time"
+    },
+    {
+      "japanese": "ずいぶん",
+      "kanji": "随分",
+      "romaji": "zuibun",
+      "english": "pretty, very"
+    },
+    {
+      "japanese": "ちょくせつ",
+      "kanji": "直接",
+      "romaji": "chokusetsu",
+      "english": "directly"
+    },
+    {
+      "japanese": "いつでも",
+      "kanji": "何時でも",
+      "romaji": "itsudemo",
+      "english": "any time"
+    },
+    {
+      "japanese": "どこでも",
+      "kanji": "何処でも",
+      "romaji": "dokodemo",
+      "english": "anywhere"
+    },
+    {
+      "japanese": "だれでも",
+      "kanji": "誰でも",
+      "romaji": "daredemo",
+      "english": "anybody"
+    },
+    {
+      "japanese": "なんでも",
+      "kanji": "何でも",
+      "romaji": "nandemo",
+      "english": "anything"
+    },
+    {
+      "japanese": "こんな",
+      "kanji": "こんな",
+      "romaji": "konna",
+      "english": "like this"
+    },
+    {
+      "japanese": "そんな",
+      "kanji": "そんな",
+      "romaji": "sonna",
+      "english": "like that (near listener)"
+    },
+    {
+      "japanese": "あんな",
+      "kanji": "あんな",
+      "romaji": "anna",
+      "english": "like that (far from both)"
+    },
+    {
+      "japanese": "エヌエイチケー",
+      "kanji": "エヌエイチケー",
+      "romaji": "enu eichikee",
+      "english": "NHK (broadcasting company)"
+    },
+    {
+      "japanese": "こどものひ",
+      "kanji": "こどもの日",
+      "romaji": "kodomo no hi",
+      "english": "Children’s Day"
+    },
+    {
+      "japanese": "エドヤストア",
+      "kanji": "エドヤストア",
+      "romaji": "edoya sutoa",
+      "english": "fictitious store"
+    },
+    {
+      "japanese": "かたづきます",
+      "kanji": "片付きます",
+      "romaji": "katazukimasu",
+      "english": "be put in order"
+    },
+    {
+      "japanese": "ごみ",
+      "kanji": "ゴミ",
+      "romaji": "gomi",
+      "english": "garbage, trash"
+    },
+    {
+      "japanese": "だします",
+      "kanji": "出します",
+      "romaji": "dashimasu",
+      "english": "put out (the trash)"
+    },
+    {
+      "japanese": "もえます",
+      "kanji": "燃えます",
+      "romaji": "moemasu",
+      "english": "burn (trash)"
+    },
+    {
+      "japanese": "げつようび",
+      "kanji": "月曜日",
+      "romaji": "getsuyoubi",
+      "english": "Monday"
+    },
+    {
+      "japanese": "すいようび",
+      "kanji": "水曜日",
+      "romaji": "suiyoubi",
+      "english": "Wednesday"
+    },
+    {
+      "japanese": "きんようび",
+      "kanji": "金曜日",
+      "romaji": "kinyoubi",
+      "english": "Friday"
+    },
+    {
+      "japanese": "おきば",
+      "kanji": "置き場",
+      "romaji": "okiba",
+      "english": "place where something is put"
+    },
+    {
+      "japanese": "よこ",
+      "kanji": "横",
+      "romaji": "yoko",
+      "english": "side"
+    },
+    {
+      "japanese": "びん",
+      "kanji": "瓶",
+      "romaji": "bin",
+      "english": "bottle"
+    },
+    {
+      "japanese": "かん",
+      "kanji": "缶",
+      "romaji": "kan",
+      "english": "can"
+    },
+    {
+      "japanese": "おゆ",
+      "kanji": "お湯",
+      "romaji": "oyu",
+      "english": "hot water"
+    },
+    {
+      "japanese": "ガス",
+      "kanji": "ガス",
+      "romaji": "gasu",
+      "english": "gas"
+    },
+    {
+      "japanese": "かいしゃ",
+      "kanji": "会社",
+      "romaji": "kaisha",
+      "english": "company"
+    },
+    {
+      "japanese": "れんらくします",
+      "kanji": "連絡します",
+      "romaji": "renraku shimasu",
+      "english": "contact"
+    },
+    {
+      "japanese": "こまったなあ",
+      "kanji": "困った",
+      "romaji": "komatta naa",
+      "english": "what shall I do?"
+    },
+    {
+      "japanese": "でんしメール",
+      "kanji": "でんしメール",
+      "romaji": "denshi meeru",
+      "english": "electronic mail"
+    },
+    {
+      "japanese": "うちゅう",
+      "kanji": "宇宙",
+      "romaji": "uchuu",
+      "english": "space, universe"
+    },
+    {
+      "japanese": "こわい",
+      "kanji": "怖い",
+      "romaji": "kowai",
+      "english": "be afraid of"
+    },
+    {
+      "japanese": "うちゅうせん",
+      "kanji": "宇宙船",
+      "romaji": "uchuusen",
+      "english": "spaceship"
+    },
+    {
+      "japanese": "べつの",
+      "kanji": "別の",
+      "romaji": "betsu no",
+      "english": "another"
+    },
+    {
+      "japanese": "うちゅうひこうし",
+      "kanji": "宇宙飛行士",
+      "romaji": "uchuu hikoushi",
+      "english": "astronaut"
+    },
+    {
+      "japanese": "どい たかお",
+      "kanji": "土井隆雄",
+      "romaji": "doi takao",
+      "english": "Japanese astronaut (Takao Doi)"
+    }
   ],
-
-  27: [
+  "27": [
     {
-      japanese: "かいます",
-      romaji: "kaimasu",
-      english: "keep (a pet), raise (an animal)",
-    },
-    { japanese: "たてます", romaji: "tatemasu", english: "build" },
-    {
-      japanese: "はしります",
-      romaji: "hashirimasu",
-      english: "run, drive",
+      "japanese": "かいます",
+      "kanji": "買い増します",
+      "romaji": "kaimasu",
+      "english": "keep (a pet), raise (an animal)"
     },
     {
-      japanese: "とります",
-      romaji: "torimasu",
-      english: "take (a holiday)",
-    },
-    { japanese: "みえます", romaji: "miemasu", english: "can be seen" },
-    {
-      japanese: "きこえます",
-      romaji: "kikoemasu",
-      english: "can be heard",
+      "japanese": "たてます",
+      "kanji": "建て増します",
+      "romaji": "tatemasu",
+      "english": "build"
     },
     {
-      japanese: "できます",
-      romaji: "dekimasu",
-      english: "be made, be completed",
+      "japanese": "はしります",
+      "kanji": "走ります",
+      "romaji": "hashirimasu",
+      "english": "run, drive"
     },
     {
-      japanese: "ひらきます",
-      romaji: "hirakimasu",
-      english: "open, hold (a class)",
-    },
-
-    { japanese: "ペット", romaji: "petto", english: "pet" },
-    { japanese: "とり", romaji: "tori", english: "bird" },
-    { japanese: "こえ", romaji: "koe", english: "voice" },
-    { japanese: "なみ", romaji: "nami", english: "wave" },
-    { japanese: "はなび", romaji: "hanabi", english: "fireworks" },
-    { japanese: "けしき", romaji: "keshiki", english: "scenery, view" },
-    { japanese: "ひるま", romaji: "hiruma", english: "daytime" },
-    { japanese: "むかし", romaji: "mukashi", english: "old days" },
-
-    { japanese: "どうぐ", romaji: "dougu", english: "tool, equipment" },
-    {
-      japanese: "じどうはんばいき",
-      romaji: "jidouhanbaiki",
-      english: "vending machine",
+      "japanese": "とります",
+      "kanji": "取ります",
+      "romaji": "torimasu",
+      "english": "take (a holiday)"
     },
     {
-      japanese: "つうしんはんばい",
-      romaji: "tsuushin hanbai",
-      english: "mail order",
+      "japanese": "みえます",
+      "kanji": "見えます",
+      "romaji": "miemasu",
+      "english": "can be seen"
     },
     {
-      japanese: "クリーニング",
-      romaji: "kuriiningu",
-      english: "dry cleaning",
-    },
-
-    {
-      japanese: "マンション",
-      romaji: "manshon",
-      english: "apartment, condominium",
-    },
-    { japanese: "だいどころ", romaji: "daidokoro", english: "kitchen" },
-    { japanese: "きょうしつ", romaji: "kyoushitsu", english: "class" },
-    {
-      japanese: "パーティールーム",
-      romaji: "paatii ruumu",
-      english: "party room",
-    },
-
-    { japanese: "ご", romaji: "go", english: "after (duration)" },
-    {
-      japanese: "しか",
-      romaji: "shika",
-      english: "only (with negatives)",
-    },
-    { japanese: "ほかの", romaji: "hoka no", english: "other" },
-
-    { japanese: "はっきり", romaji: "hakkiri", english: "clearly" },
-    {
-      japanese: "ほとんど",
-      romaji: "hotondo",
-      english: "almost all / hardly",
-    },
-
-    {
-      japanese: "にちようだいく",
-      romaji: "nichiyou daiku",
-      english: "Sunday carpenter",
-    },
-    { japanese: "ほんだな", romaji: "hondana", english: "bookshelf" },
-    { japanese: "ゆめ", romaji: "yume", english: "dream" },
-    { japanese: "いつか", romaji: "itsuka", english: "someday" },
-    { japanese: "いえ", romaji: "ie", english: "house, home" },
-    {
-      japanese: "すばらしい",
-      romaji: "subarashii",
-      english: "wonderful",
-    },
-
-    {
-      japanese: "こどもたち",
-      romaji: "kodomotachi",
-      english: "children",
+      "japanese": "きこえます",
+      "kanji": "聞こえます",
+      "romaji": "kikoemasu",
+      "english": "can be heard"
     },
     {
-      japanese: "だいすき",
-      romaji: "daisuki",
-      english: "like very much",
+      "japanese": "できます",
+      "kanji": "出来ます",
+      "romaji": "dekimasu",
+      "english": "be made, be completed"
     },
-    { japanese: "まんが", romaji: "manga", english: "comic" },
     {
-      japanese: "しゅじんこう",
-      romaji: "shujinkou",
-      english: "hero, main character",
+      "japanese": "ひらきます",
+      "kanji": "開きます",
+      "romaji": "hirakimasu",
+      "english": "open, hold (a class)"
     },
-    { japanese: "かたち", romaji: "katachi", english: "shape" },
-    { japanese: "ロボット", romaji: "robotto", english: "robot" },
-    { japanese: "ふしぎ", romaji: "fushigi", english: "mysterious" },
-    { japanese: "ポケット", romaji: "poketto", english: "pocket" },
-    { japanese: "たとえば", romaji: "tatoeba", english: "for example" },
     {
-      japanese: "つけます",
-      romaji: "tsukemasu",
-      english: "attach, put on",
+      "japanese": "ペット",
+      "kanji": "ペット",
+      "romaji": "petto",
+      "english": "pet"
     },
-    { japanese: "じゆうに", romaji: "jiyuu ni", english: "freely" },
-
-    { japanese: "そら", romaji: "sora", english: "sky" },
-    { japanese: "とびます", romaji: "tobimasu", english: "fly" },
-    { japanese: "じぶん", romaji: "jibun", english: "oneself" },
-    { japanese: "しょうらい", romaji: "shourai", english: "future" },
-
     {
-      japanese: "ドラえもん",
-      romaji: "doraemon",
-      english: "Doraemon (cartoon character)",
+      "japanese": "とり",
+      "kanji": "鳥",
+      "romaji": "tori",
+      "english": "bird"
     },
+    {
+      "japanese": "こえ",
+      "kanji": "声",
+      "romaji": "koe",
+      "english": "voice"
+    },
+    {
+      "japanese": "なみ",
+      "kanji": "波",
+      "romaji": "nami",
+      "english": "wave"
+    },
+    {
+      "japanese": "はなび",
+      "kanji": "花火",
+      "romaji": "hanabi",
+      "english": "fireworks"
+    },
+    {
+      "japanese": "けしき",
+      "kanji": "景色",
+      "romaji": "keshiki",
+      "english": "scenery, view"
+    },
+    {
+      "japanese": "ひるま",
+      "kanji": "昼間",
+      "romaji": "hiruma",
+      "english": "daytime"
+    },
+    {
+      "japanese": "むかし",
+      "kanji": "昔",
+      "romaji": "mukashi",
+      "english": "old days"
+    },
+    {
+      "japanese": "どうぐ",
+      "kanji": "道具",
+      "romaji": "dougu",
+      "english": "tool, equipment"
+    },
+    {
+      "japanese": "じどうはんばいき",
+      "kanji": "自動販売機",
+      "romaji": "jidouhanbaiki",
+      "english": "vending machine"
+    },
+    {
+      "japanese": "つうしんはんばい",
+      "kanji": "通信販売",
+      "romaji": "tsuushin hanbai",
+      "english": "mail order"
+    },
+    {
+      "japanese": "クリーニング",
+      "kanji": "クリーニング",
+      "romaji": "kuriiningu",
+      "english": "dry cleaning"
+    },
+    {
+      "japanese": "マンション",
+      "kanji": "マンション",
+      "romaji": "manshon",
+      "english": "apartment, condominium"
+    },
+    {
+      "japanese": "だいどころ",
+      "kanji": "台所",
+      "romaji": "daidokoro",
+      "english": "kitchen"
+    },
+    {
+      "japanese": "きょうしつ",
+      "kanji": "教室",
+      "romaji": "kyoushitsu",
+      "english": "class"
+    },
+    {
+      "japanese": "パーティールーム",
+      "kanji": "パーティールーム",
+      "romaji": "paatii ruumu",
+      "english": "party room"
+    },
+    {
+      "japanese": "ご",
+      "kanji": "五",
+      "romaji": "go",
+      "english": "after (duration)"
+    },
+    {
+      "japanese": "しか",
+      "kanji": "鹿",
+      "romaji": "shika",
+      "english": "only (with negatives)"
+    },
+    {
+      "japanese": "ほかの",
+      "kanji": "他のもの",
+      "romaji": "hoka no",
+      "english": "other"
+    },
+    {
+      "japanese": "はっきり",
+      "kanji": "はっきり言う",
+      "romaji": "hakkiri",
+      "english": "clearly"
+    },
+    {
+      "japanese": "ほとんど",
+      "kanji": "殆ど",
+      "romaji": "hotondo",
+      "english": "almost all / hardly"
+    },
+    {
+      "japanese": "にちようだいく",
+      "kanji": "日曜大工",
+      "romaji": "nichiyou daiku",
+      "english": "Sunday carpenter"
+    },
+    {
+      "japanese": "ほんだな",
+      "kanji": "本棚",
+      "romaji": "hondana",
+      "english": "bookshelf"
+    },
+    {
+      "japanese": "ゆめ",
+      "kanji": "夢",
+      "romaji": "yume",
+      "english": "dream"
+    },
+    {
+      "japanese": "いつか",
+      "kanji": "何時か",
+      "romaji": "itsuka",
+      "english": "someday"
+    },
+    {
+      "japanese": "いえ",
+      "kanji": "家",
+      "romaji": "ie",
+      "english": "house, home"
+    },
+    {
+      "japanese": "すばらしい",
+      "kanji": "素晴らしい",
+      "romaji": "subarashii",
+      "english": "wonderful"
+    },
+    {
+      "japanese": "こどもたち",
+      "kanji": "子供たち",
+      "romaji": "kodomotachi",
+      "english": "children"
+    },
+    {
+      "japanese": "だいすき",
+      "kanji": "大好き",
+      "romaji": "daisuki",
+      "english": "like very much"
+    },
+    {
+      "japanese": "まんが",
+      "kanji": "漫画",
+      "romaji": "manga",
+      "english": "comic"
+    },
+    {
+      "japanese": "しゅじんこう",
+      "kanji": "主人公",
+      "romaji": "shujinkou",
+      "english": "hero, main character"
+    },
+    {
+      "japanese": "かたち",
+      "kanji": "形",
+      "romaji": "katachi",
+      "english": "shape"
+    },
+    {
+      "japanese": "ロボット",
+      "kanji": "ロボット",
+      "romaji": "robotto",
+      "english": "robot"
+    },
+    {
+      "japanese": "ふしぎ",
+      "kanji": "不思議",
+      "romaji": "fushigi",
+      "english": "mysterious"
+    },
+    {
+      "japanese": "ポケット",
+      "kanji": "ポケット",
+      "romaji": "poketto",
+      "english": "pocket"
+    },
+    {
+      "japanese": "たとえば",
+      "kanji": "例えば",
+      "romaji": "tatoeba",
+      "english": "for example"
+    },
+    {
+      "japanese": "つけます",
+      "kanji": "付けます",
+      "romaji": "tsukemasu",
+      "english": "attach, put on"
+    },
+    {
+      "japanese": "じゆうに",
+      "kanji": "自由に",
+      "romaji": "jiyuu ni",
+      "english": "freely"
+    },
+    {
+      "japanese": "そら",
+      "kanji": "空",
+      "romaji": "sora",
+      "english": "sky"
+    },
+    {
+      "japanese": "とびます",
+      "kanji": "飛びます",
+      "romaji": "tobimasu",
+      "english": "fly"
+    },
+    {
+      "japanese": "じぶん",
+      "kanji": "自分",
+      "romaji": "jibun",
+      "english": "oneself"
+    },
+    {
+      "japanese": "しょうらい",
+      "kanji": "将来",
+      "romaji": "shourai",
+      "english": "future"
+    },
+    {
+      "japanese": "ドラえもん",
+      "kanji": "ドラえもん",
+      "romaji": "doraemon",
+      "english": "Doraemon (cartoon character)"
+    }
   ],
-
-  28: [
-    { japanese: "うれます", romaji: "uremasu", english: "sell, be sold" },
-    { japanese: "おどります", romaji: "odorimasu", english: "dance" },
-    { japanese: "かみます", romaji: "kamimasu", english: "chew, bite" },
-    { japanese: "えらびます", romaji: "erabimasu", english: "choose" },
+  "28": [
     {
-      japanese: "ちがいます",
-      romaji: "chigaimasu",
-      english: "be different",
+      "japanese": "うれます",
+      "kanji": "売れます",
+      "romaji": "uremasu",
+      "english": "sell, be sold"
     },
     {
-      japanese: "かよいます",
-      romaji: "kayoimasu",
-      english: "go to and from",
+      "japanese": "おどります",
+      "kanji": "踊ります",
+      "romaji": "odorimasu",
+      "english": "dance"
     },
     {
-      japanese: "メモします",
-      romaji: "memo shimasu",
-      english: "take a memo",
-    },
-
-    { japanese: "まじめ", romaji: "majime", english: "serious" },
-    { japanese: "ねっしん", romaji: "nesshin", english: "earnest" },
-    { japanese: "やさしい", romaji: "yasashii", english: "kind" },
-    { japanese: "えらい", romaji: "erai", english: "great, admirable" },
-    {
-      japanese: "ちょうどいい",
-      romaji: "choudo ii",
-      english: "just right",
-    },
-
-    { japanese: "しゅうかん", romaji: "shuukan", english: "custom" },
-    { japanese: "けいけん", romaji: "keiken", english: "experience" },
-    { japanese: "ちから", romaji: "chikara", english: "power" },
-    { japanese: "にんき", romaji: "ninki", english: "popularity" },
-
-    { japanese: "かたち", romaji: "katachi", english: "shape" },
-    { japanese: "いろ", romaji: "iro", english: "color" },
-    { japanese: "あじ", romaji: "aji", english: "taste" },
-
-    { japanese: "ガム", romaji: "gamu", english: "chewing gum" },
-    { japanese: "しなもの", romaji: "shinamono", english: "goods" },
-    { japanese: "ねだん", romaji: "nedan", english: "price" },
-    { japanese: "きゅうりょう", romaji: "kyuuryou", english: "salary" },
-    { japanese: "ボーナス", romaji: "boonasu", english: "bonus" },
-
-    { japanese: "ばんぐみ", romaji: "bangumi", english: "program" },
-    { japanese: "ドラマ", romaji: "dorama", english: "drama" },
-    { japanese: "しょうせつ", romaji: "shousetsu", english: "novel" },
-
-    {
-      japanese: "しょうせつか",
-      romaji: "shousetsuka",
-      english: "novelist",
-    },
-    { japanese: "かしゅ", romaji: "kashu", english: "singer" },
-    { japanese: "かんりにん", romaji: "kanrinin", english: "janitor" },
-    { japanese: "むすこ", romaji: "musuko", english: "son" },
-    {
-      japanese: "むすこさん",
-      romaji: "musukosan",
-      english: "someone else's son",
-    },
-
-    { japanese: "むすめ", romaji: "musume", english: "daughter" },
-    {
-      japanese: "むすめさん",
-      romaji: "musumesan",
-      english: "someone else's daughter",
-    },
-    { japanese: "じぶん", romaji: "jibun", english: "oneself" },
-
-    { japanese: "しょうらい", romaji: "shourai", english: "future" },
-    {
-      japanese: "しばらく",
-      romaji: "shibaraku",
-      english: "a little while",
-    },
-    { japanese: "たいてい", romaji: "taitei", english: "usually" },
-
-    { japanese: "それに", romaji: "sore ni", english: "in addition" },
-    { japanese: "それで", romaji: "sore de", english: "and so" },
-
-    {
-      japanese: "ちょっとおねがいがあります",
-      romaji: "chotto onegai ga arimasu",
-      english: "I have a favor to ask",
+      "japanese": "かみます",
+      "kanji": "噛みます",
+      "romaji": "kamimasu",
+      "english": "chew, bite"
     },
     {
-      japanese: "ホームステイ",
-      romaji: "hoomusutei",
-      english: "homestay",
+      "japanese": "えらびます",
+      "kanji": "選びます",
+      "romaji": "erabimasu",
+      "english": "choose"
     },
-    { japanese: "かいわ", romaji: "kaiwa", english: "conversation" },
     {
-      japanese: "おしゃべりします",
-      romaji: "oshaberi shimasu",
-      english: "chat",
+      "japanese": "ちがいます",
+      "kanji": "違います",
+      "romaji": "chigaimasu",
+      "english": "be different"
     },
-
-    { japanese: "おしらせ", romaji: "oshirase", english: "notice" },
-    { japanese: "ひにち", romaji: "hinichi", english: "date" },
-    { japanese: "どようび", romaji: "doyoubi", english: "Saturday" },
     {
-      japanese: "たいいくかん",
-      romaji: "taiikukan",
-      english: "gymnasium",
+      "japanese": "かよいます",
+      "kanji": "通います",
+      "romaji": "kayoimasu",
+      "english": "go to and from"
     },
-    { japanese: "むりょう", romaji: "muryou", english: "free of charge" },
+    {
+      "japanese": "メモします",
+      "kanji": "メモします",
+      "romaji": "memo shimasu",
+      "english": "take a memo"
+    },
+    {
+      "japanese": "まじめ",
+      "kanji": "真面目",
+      "romaji": "majime",
+      "english": "serious"
+    },
+    {
+      "japanese": "ねっしん",
+      "kanji": "熱心",
+      "romaji": "nesshin",
+      "english": "earnest"
+    },
+    {
+      "japanese": "やさしい",
+      "kanji": "易しい",
+      "romaji": "yasashii",
+      "english": "kind"
+    },
+    {
+      "japanese": "えらい",
+      "kanji": "偉い",
+      "romaji": "erai",
+      "english": "great, admirable"
+    },
+    {
+      "japanese": "ちょうどいい",
+      "kanji": "ちょうど良い",
+      "romaji": "choudo ii",
+      "english": "just right"
+    },
+    {
+      "japanese": "しゅうかん",
+      "kanji": "習慣",
+      "romaji": "shuukan",
+      "english": "custom"
+    },
+    {
+      "japanese": "けいけん",
+      "kanji": "経験",
+      "romaji": "keiken",
+      "english": "experience"
+    },
+    {
+      "japanese": "ちから",
+      "kanji": "力",
+      "romaji": "chikara",
+      "english": "power"
+    },
+    {
+      "japanese": "にんき",
+      "kanji": "人気",
+      "romaji": "ninki",
+      "english": "popularity"
+    },
+    {
+      "japanese": "かたち",
+      "kanji": "形",
+      "romaji": "katachi",
+      "english": "shape"
+    },
+    {
+      "japanese": "いろ",
+      "kanji": "色",
+      "romaji": "iro",
+      "english": "color"
+    },
+    {
+      "japanese": "あじ",
+      "kanji": "味",
+      "romaji": "aji",
+      "english": "taste"
+    },
+    {
+      "japanese": "ガム",
+      "kanji": "ガム",
+      "romaji": "gamu",
+      "english": "chewing gum"
+    },
+    {
+      "japanese": "しなもの",
+      "kanji": "品物",
+      "romaji": "shinamono",
+      "english": "goods"
+    },
+    {
+      "japanese": "ねだん",
+      "kanji": "値段",
+      "romaji": "nedan",
+      "english": "price"
+    },
+    {
+      "japanese": "きゅうりょう",
+      "kanji": "給料",
+      "romaji": "kyuuryou",
+      "english": "salary"
+    },
+    {
+      "japanese": "ボーナス",
+      "kanji": "ボーナス",
+      "romaji": "boonasu",
+      "english": "bonus"
+    },
+    {
+      "japanese": "ばんぐみ",
+      "kanji": "番組",
+      "romaji": "bangumi",
+      "english": "program"
+    },
+    {
+      "japanese": "ドラマ",
+      "kanji": "ドラマ",
+      "romaji": "dorama",
+      "english": "drama"
+    },
+    {
+      "japanese": "しょうせつ",
+      "kanji": "小説",
+      "romaji": "shousetsu",
+      "english": "novel"
+    },
+    {
+      "japanese": "しょうせつか",
+      "kanji": "小説家",
+      "romaji": "shousetsuka",
+      "english": "novelist"
+    },
+    {
+      "japanese": "かしゅ",
+      "kanji": "歌手",
+      "romaji": "kashu",
+      "english": "singer"
+    },
+    {
+      "japanese": "かんりにん",
+      "kanji": "管理人",
+      "romaji": "kanrinin",
+      "english": "janitor"
+    },
+    {
+      "japanese": "むすこ",
+      "kanji": "息子",
+      "romaji": "musuko",
+      "english": "son"
+    },
+    {
+      "japanese": "むすこさん",
+      "kanji": "息子さん",
+      "romaji": "musukosan",
+      "english": "someone else's son"
+    },
+    {
+      "japanese": "むすめ",
+      "kanji": "娘",
+      "romaji": "musume",
+      "english": "daughter"
+    },
+    {
+      "japanese": "むすめさん",
+      "kanji": "娘さん",
+      "romaji": "musumesan",
+      "english": "someone else's daughter"
+    },
+    {
+      "japanese": "じぶん",
+      "kanji": "自分",
+      "romaji": "jibun",
+      "english": "oneself"
+    },
+    {
+      "japanese": "しょうらい",
+      "kanji": "将来",
+      "romaji": "shourai",
+      "english": "future"
+    },
+    {
+      "japanese": "しばらく",
+      "kanji": "暫く",
+      "romaji": "shibaraku",
+      "english": "a little while"
+    },
+    {
+      "japanese": "たいてい",
+      "kanji": "大抵",
+      "romaji": "taitei",
+      "english": "usually"
+    },
+    {
+      "japanese": "それに",
+      "kanji": "其れに",
+      "romaji": "sore ni",
+      "english": "in addition"
+    },
+    {
+      "japanese": "それで",
+      "kanji": "其れで",
+      "romaji": "sore de",
+      "english": "and so"
+    },
+    {
+      "japanese": "ちょっとおねがいがあります",
+      "kanji": "一寸",
+      "romaji": "chotto onegai ga arimasu",
+      "english": "I have a favor to ask"
+    },
+    {
+      "japanese": "ホームステイ",
+      "kanji": "ホームステイ",
+      "romaji": "hoomusutei",
+      "english": "homestay"
+    },
+    {
+      "japanese": "かいわ",
+      "kanji": "会話",
+      "romaji": "kaiwa",
+      "english": "conversation"
+    },
+    {
+      "japanese": "おしゃべりします",
+      "kanji": "お喋りします",
+      "romaji": "oshaberi shimasu",
+      "english": "chat"
+    },
+    {
+      "japanese": "おしらせ",
+      "kanji": "お知らせ",
+      "romaji": "oshirase",
+      "english": "notice"
+    },
+    {
+      "japanese": "ひにち",
+      "kanji": "日にち",
+      "romaji": "hinichi",
+      "english": "date"
+    },
+    {
+      "japanese": "どようび",
+      "kanji": "土曜日",
+      "romaji": "doyoubi",
+      "english": "Saturday"
+    },
+    {
+      "japanese": "たいいくかん",
+      "kanji": "体育館",
+      "romaji": "taiikukan",
+      "english": "gymnasium"
+    },
+    {
+      "japanese": "むりょう",
+      "kanji": "無料",
+      "romaji": "muryou",
+      "english": "free of charge"
+    }
   ],
-
-  29: [
+  "29": [
     {
-      japanese: "あきます",
-      romaji: "akimasu",
-      english: "open (a door opens)",
+      "japanese": "あきます",
+      "kanji": "飽きます",
+      "romaji": "akimasu",
+      "english": "open (a door opens)"
     },
     {
-      japanese: "しまります",
-      romaji: "shimarimasu",
-      english: "close, shut",
+      "japanese": "しまります",
+      "kanji": "閉まります",
+      "romaji": "shimarimasu",
+      "english": "close, shut"
     },
     {
-      japanese: "つきます",
-      romaji: "tsukimasu",
-      english: "a light comes on",
+      "japanese": "つきます",
+      "kanji": "着きます",
+      "romaji": "tsukimasu",
+      "english": "a light comes on"
     },
     {
-      japanese: "きえます",
-      romaji: "kiemasu",
-      english: "a light goes off, disappear",
-    },
-    { japanese: "こみます", romaji: "komimasu", english: "get crowded" },
-    { japanese: "すきます", romaji: "sukimasu", english: "get empty" },
-
-    {
-      japanese: "こわれます",
-      romaji: "kowaremasu",
-      english: "break (object)",
+      "japanese": "きえます",
+      "kanji": "消えます",
+      "romaji": "kiemasu",
+      "english": "a light goes off, disappear"
     },
     {
-      japanese: "われます",
-      romaji: "waremasu",
-      english: "break, smash (glass)",
+      "japanese": "こみます",
+      "kanji": "込みます",
+      "romaji": "komimasu",
+      "english": "get crowded"
     },
     {
-      japanese: "おれます",
-      romaji: "oremasu",
-      english: "break, snap (long object)",
+      "japanese": "すきます",
+      "kanji": "空きます",
+      "romaji": "sukimasu",
+      "english": "get empty"
     },
     {
-      japanese: "やぶれます",
-      romaji: "yaburemasu",
-      english: "tear (paper)",
+      "japanese": "こわれます",
+      "kanji": "壊れます",
+      "romaji": "kowaremasu",
+      "english": "break (object)"
     },
     {
-      japanese: "よごれます",
-      romaji: "yogoremasu",
-      english: "get dirty",
-    },
-    { japanese: "つきます", romaji: "tsukimasu", english: "be attached" },
-
-    {
-      japanese: "はずれます",
-      romaji: "hazuremasu",
-      english: "come off, be undone",
-    },
-    { japanese: "とまります", romaji: "tomarimasu", english: "stop" },
-    {
-      japanese: "まちがえます",
-      romaji: "machigaemasu",
-      english: "make a mistake",
+      "japanese": "われます",
+      "kanji": "割れます",
+      "romaji": "waremasu",
+      "english": "break, smash (glass)"
     },
     {
-      japanese: "おとします",
-      romaji: "otoshimasu",
-      english: "drop, lose",
+      "japanese": "おれます",
+      "kanji": "折れます",
+      "romaji": "oremasu",
+      "english": "break, snap (long object)"
     },
     {
-      japanese: "かかります",
-      romaji: "kakarimasu",
-      english: "be locked",
-    },
-
-    { japanese: "おさら", romaji: "osara", english: "plate, dish" },
-    { japanese: "おちゃわん", romaji: "ochawan", english: "rice bowl" },
-    { japanese: "コップ", romaji: "koppu", english: "glass (cup)" },
-
-    { japanese: "ガラス", romaji: "garasu", english: "glass (material)" },
-    { japanese: "ふくろ", romaji: "fukuro", english: "bag" },
-    { japanese: "さいふ", romaji: "saifu", english: "wallet, purse" },
-    { japanese: "えだ", romaji: "eda", english: "branch, twig" },
-
-    {
-      japanese: "えきいん",
-      romaji: "ekiin",
-      english: "station employee",
+      "japanese": "やぶれます",
+      "kanji": "破れます",
+      "romaji": "yaburemasu",
+      "english": "tear (paper)"
     },
     {
-      japanese: "このへん",
-      romaji: "kono hen",
-      english: "this neighborhood",
+      "japanese": "よごれます",
+      "kanji": "汚れます",
+      "romaji": "yogoremasu",
+      "english": "get dirty"
     },
     {
-      japanese: "このくらい",
-      romaji: "kono kurai",
-      english: "about this size",
-    },
-
-    {
-      japanese: "おさきにどうぞ",
-      romaji: "osaki ni douzo",
-      english: "after you",
+      "japanese": "つきます",
+      "kanji": "着きます",
+      "romaji": "tsukimasu",
+      "english": "be attached"
     },
     {
-      japanese: "よかった",
-      romaji: "yokatta",
-      english: "thank goodness",
-    },
-
-    {
-      japanese: "いまのでんしゃ",
-      romaji: "ima no densha",
-      english: "the train that just left",
+      "japanese": "はずれます",
+      "kanji": "外れます",
+      "romaji": "hazuremasu",
+      "english": "come off, be undone"
     },
     {
-      japanese: "わすれもの",
-      romaji: "wasuremono",
-      english: "lost item",
+      "japanese": "とまります",
+      "kanji": "止まります",
+      "romaji": "tomarimasu",
+      "english": "stop"
     },
-    { japanese: "がわ", romaji: "gawa", english: "side" },
-    { japanese: "ポケット", romaji: "poketto", english: "pocket" },
     {
-      japanese: "おぼえていません",
-      romaji: "oboete imasen",
-      english: "I don’t remember",
+      "japanese": "まちがえます",
+      "kanji": "間違えます",
+      "romaji": "machigaemasu",
+      "english": "make a mistake"
     },
-    { japanese: "あみだな", romaji: "amidana", english: "rack" },
     {
-      japanese: "たしか",
-      romaji: "tashika",
-      english: "if I remember correctly",
+      "japanese": "おとします",
+      "kanji": "落とします",
+      "romaji": "otoshimasu",
+      "english": "drop, lose"
     },
-
-    { japanese: "じしん", romaji: "jishin", english: "earthquake" },
-    { japanese: "かべ", romaji: "kabe", english: "wall" },
-    { japanese: "はり", romaji: "hari", english: "hands (clock)" },
-    { japanese: "さします", romaji: "sashimasu", english: "point" },
     {
-      japanese: "えきまえ",
-      romaji: "ekimae",
-      english: "in front of station",
+      "japanese": "かかります",
+      "kanji": "掛かります",
+      "romaji": "kakarimasu",
+      "english": "be locked"
     },
-    { japanese: "たおれます", romaji: "taoremasu", english: "fall down" },
-    { japanese: "にし", romaji: "nishi", english: "west" },
-    { japanese: "ほう", romaji: "hou", english: "direction" },
+    {
+      "japanese": "おさら",
+      "kanji": "お皿",
+      "romaji": "osara",
+      "english": "plate, dish"
+    },
+    {
+      "japanese": "おちゃわん",
+      "kanji": "お茶碗",
+      "romaji": "ochawan",
+      "english": "rice bowl"
+    },
+    {
+      "japanese": "コップ",
+      "kanji": "コップ",
+      "romaji": "koppu",
+      "english": "glass (cup)"
+    },
+    {
+      "japanese": "ガラス",
+      "kanji": "ガラス",
+      "romaji": "garasu",
+      "english": "glass (material)"
+    },
+    {
+      "japanese": "ふくろ",
+      "kanji": "袋",
+      "romaji": "fukuro",
+      "english": "bag"
+    },
+    {
+      "japanese": "さいふ",
+      "kanji": "財布",
+      "romaji": "saifu",
+      "english": "wallet, purse"
+    },
+    {
+      "japanese": "えだ",
+      "kanji": "枝",
+      "romaji": "eda",
+      "english": "branch, twig"
+    },
+    {
+      "japanese": "えきいん",
+      "kanji": "駅員",
+      "romaji": "ekiin",
+      "english": "station employee"
+    },
+    {
+      "japanese": "このへん",
+      "kanji": "この辺",
+      "romaji": "kono hen",
+      "english": "this neighborhood"
+    },
+    {
+      "japanese": "このくらい",
+      "kanji": "この位",
+      "romaji": "kono kurai",
+      "english": "about this size"
+    },
+    {
+      "japanese": "おさきにどうぞ",
+      "kanji": "お先にどうぞ",
+      "romaji": "osaki ni douzo",
+      "english": "after you"
+    },
+    {
+      "japanese": "よかった",
+      "kanji": "良かったら",
+      "romaji": "yokatta",
+      "english": "thank goodness"
+    },
+    {
+      "japanese": "いまのでんしゃ",
+      "kanji": "居間",
+      "romaji": "ima no densha",
+      "english": "the train that just left"
+    },
+    {
+      "japanese": "わすれもの",
+      "kanji": "忘れ物",
+      "romaji": "wasuremono",
+      "english": "lost item"
+    },
+    {
+      "japanese": "がわ",
+      "kanji": "側",
+      "romaji": "gawa",
+      "english": "side"
+    },
+    {
+      "japanese": "ポケット",
+      "kanji": "ポケット",
+      "romaji": "poketto",
+      "english": "pocket"
+    },
+    {
+      "japanese": "おぼえていません",
+      "kanji": "覚える",
+      "romaji": "oboete imasen",
+      "english": "I don’t remember"
+    },
+    {
+      "japanese": "あみだな",
+      "kanji": "網棚",
+      "romaji": "amidana",
+      "english": "rack"
+    },
+    {
+      "japanese": "たしか",
+      "kanji": "確か",
+      "romaji": "tashika",
+      "english": "if I remember correctly"
+    },
+    {
+      "japanese": "じしん",
+      "kanji": "地震",
+      "romaji": "jishin",
+      "english": "earthquake"
+    },
+    {
+      "japanese": "かべ",
+      "kanji": "壁",
+      "romaji": "kabe",
+      "english": "wall"
+    },
+    {
+      "japanese": "はり",
+      "kanji": "針",
+      "romaji": "hari",
+      "english": "hands (clock)"
+    },
+    {
+      "japanese": "さします",
+      "kanji": "指します",
+      "romaji": "sashimasu",
+      "english": "point"
+    },
+    {
+      "japanese": "えきまえ",
+      "kanji": "駅前",
+      "romaji": "ekimae",
+      "english": "in front of station"
+    },
+    {
+      "japanese": "たおれます",
+      "kanji": "倒れます",
+      "romaji": "taoremasu",
+      "english": "fall down"
+    },
+    {
+      "japanese": "にし",
+      "kanji": "西",
+      "romaji": "nishi",
+      "english": "west"
+    },
+    {
+      "japanese": "ほう",
+      "kanji": "方",
+      "romaji": "hou",
+      "english": "direction"
+    }
   ],
-
-  30: [
+  "30": [
     {
-      japanese: "はります",
-      romaji: "harimasu",
-      english: "put up, paste",
-    },
-    { japanese: "かけます", romaji: "kakemasu", english: "hang" },
-    {
-      japanese: "かざります",
-      romaji: "kazarimasu",
-      english: "decorate, display",
+      "japanese": "はります",
+      "kanji": "鍼麻酔",
+      "romaji": "harimasu",
+      "english": "put up, paste"
     },
     {
-      japanese: "ならべます",
-      romaji: "narabemasu",
-      english: "arrange, line up",
-    },
-    { japanese: "うえます", romaji: "uemasu", english: "plant" },
-    {
-      japanese: "もどします",
-      romaji: "modoshimasu",
-      english: "return, put back",
+      "japanese": "かけます",
+      "kanji": "掛けます",
+      "romaji": "kakemasu",
+      "english": "hang"
     },
     {
-      japanese: "まとめます",
-      romaji: "matomemasu",
-      english: "put together, summarize",
+      "japanese": "かざります",
+      "kanji": "飾ります",
+      "romaji": "kazarimasu",
+      "english": "decorate, display"
     },
     {
-      japanese: "かたづけます",
-      romaji: "katazukemasu",
-      english: "tidy up",
+      "japanese": "ならべます",
+      "kanji": "並べます",
+      "romaji": "narabemasu",
+      "english": "arrange, line up"
     },
     {
-      japanese: "しまいます",
-      romaji: "shimaimasu",
-      english: "put away properly",
-    },
-    { japanese: "きめます", romaji: "kimemasu", english: "decide" },
-    { japanese: "しらせます", romaji: "shirasemasu", english: "inform" },
-    {
-      japanese: "そうだんします",
-      romaji: "soudan shimasu",
-      english: "consult, discuss",
+      "japanese": "うえます",
+      "kanji": "植えます",
+      "romaji": "uemasu",
+      "english": "plant"
     },
     {
-      japanese: "よしゅうします",
-      romaji: "yoshuu shimasu",
-      english: "prepare lesson",
+      "japanese": "もどします",
+      "kanji": "戻します",
+      "romaji": "modoshimasu",
+      "english": "return, put back"
     },
     {
-      japanese: "ふくしゅうします",
-      romaji: "fukushuu shimasu",
-      english: "review lesson",
+      "japanese": "まとめます",
+      "kanji": "纏めます",
+      "romaji": "matomemasu",
+      "english": "put together, summarize"
     },
     {
-      japanese: "そのままにします",
-      romaji: "sono mama ni shimasu",
-      english: "leave as it is",
-    },
-
-    {
-      japanese: "おこさん",
-      romaji: "okosan",
-      english: "someone else's child",
-    },
-    { japanese: "じゅぎょう", romaji: "jugyou", english: "class" },
-    { japanese: "こうぎ", romaji: "kougi", english: "lecture" },
-    { japanese: "ミーティング", romaji: "miitingu", english: "meeting" },
-    { japanese: "よてい", romaji: "yotei", english: "plan, schedule" },
-    { japanese: "おしらせ", romaji: "oshirase", english: "notice" },
-
-    {
-      japanese: "あんないしょ",
-      romaji: "annaisho",
-      english: "guidebook",
-    },
-    { japanese: "カレンダー", romaji: "karendaa", english: "calendar" },
-    { japanese: "ポスター", romaji: "posutaa", english: "poster" },
-    { japanese: "ごみばこ", romaji: "gomibako", english: "trash can" },
-    { japanese: "にんぎょう", romaji: "ningyou", english: "doll" },
-    { japanese: "かびん", romaji: "kabin", english: "vase" },
-    { japanese: "かがみ", romaji: "kagami", english: "mirror" },
-    { japanese: "ひきだし", romaji: "hikidashi", english: "drawer" },
-
-    { japanese: "げんかん", romaji: "genkan", english: "entrance" },
-    { japanese: "ろうか", romaji: "rouka", english: "corridor" },
-    { japanese: "かべ", romaji: "kabe", english: "wall" },
-
-    { japanese: "いけ", romaji: "ike", english: "pond" },
-    { japanese: "こうばん", romaji: "kouban", english: "police box" },
-
-    {
-      japanese: "もとのところ",
-      romaji: "moto no tokoro",
-      english: "original place",
-    },
-    { japanese: "まわり", romaji: "mawari", english: "around" },
-    { japanese: "まんなか", romaji: "mannaka", english: "center" },
-    { japanese: "すみ", romaji: "sumi", english: "corner" },
-
-    { japanese: "まだ", romaji: "mada", english: "still" },
-    {
-      japanese: "〜ほど",
-      romaji: "~hodo",
-      english: "about, to that extent",
-    },
-
-    {
-      japanese: "よていひょう",
-      romaji: "yoteihyou",
-      english: "schedule (chart)",
+      "japanese": "かたづけます",
+      "kanji": "片付けます",
+      "romaji": "katazukemasu",
+      "english": "tidy up"
     },
     {
-      japanese: "ごくろうさま",
-      romaji: "gokurousama",
-      english: "thank you for your hard work",
-    },
-    { japanese: "きぼう", romaji: "kibou", english: "hope, request" },
-    {
-      japanese: "なにかごきぼうがありますか",
-      romaji: "nanika gokibou ga arimasu ka",
-      english: "do you have any requests?",
+      "japanese": "しまいます",
+      "kanji": "仕舞います",
+      "romaji": "shimaimasu",
+      "english": "put away properly"
     },
     {
-      japanese: "ミュージカル",
-      romaji: "myuujikaru",
-      english: "musical",
+      "japanese": "きめます",
+      "kanji": "決めます",
+      "romaji": "kimemasu",
+      "english": "decide"
     },
     {
-      japanese: "それはいいですね",
-      romaji: "sore wa ii desu ne",
-      english: "that sounds nice",
+      "japanese": "しらせます",
+      "kanji": "知らせます",
+      "romaji": "shirasemasu",
+      "english": "inform"
     },
-
-    { japanese: "まるい", romaji: "marui", english: "round" },
-    { japanese: "つき", romaji: "tsuki", english: "moon" },
-    { japanese: "ある〜", romaji: "aru~", english: "a certain ~" },
-    { japanese: "ちきゅう", romaji: "chikyuu", english: "earth" },
-    { japanese: "うれしい", romaji: "ureshii", english: "happy" },
-    { japanese: "きらい", romaji: "kirai", english: "dislike" },
-    { japanese: "すると", romaji: "suruto", english: "and then" },
     {
-      japanese: "めがさめます",
-      romaji: "me ga samemasu",
-      english: "wake up",
+      "japanese": "そうだんします",
+      "kanji": "相談します",
+      "romaji": "soudan shimasu",
+      "english": "consult, discuss"
     },
+    {
+      "japanese": "よしゅうします",
+      "kanji": "予習します",
+      "romaji": "yoshuu shimasu",
+      "english": "prepare lesson"
+    },
+    {
+      "japanese": "ふくしゅうします",
+      "kanji": "復習します",
+      "romaji": "fukushuu shimasu",
+      "english": "review lesson"
+    },
+    {
+      "japanese": "そのままにします",
+      "kanji": "其のします",
+      "romaji": "sono mama ni shimasu",
+      "english": "leave as it is"
+    },
+    {
+      "japanese": "おこさん",
+      "kanji": "お子さん",
+      "romaji": "okosan",
+      "english": "someone else's child"
+    },
+    {
+      "japanese": "じゅぎょう",
+      "kanji": "授業",
+      "romaji": "jugyou",
+      "english": "class"
+    },
+    {
+      "japanese": "こうぎ",
+      "kanji": "講義",
+      "romaji": "kougi",
+      "english": "lecture"
+    },
+    {
+      "japanese": "ミーティング",
+      "kanji": "ミーティング",
+      "romaji": "miitingu",
+      "english": "meeting"
+    },
+    {
+      "japanese": "よてい",
+      "kanji": "予定",
+      "romaji": "yotei",
+      "english": "plan, schedule"
+    },
+    {
+      "japanese": "おしらせ",
+      "kanji": "お知らせ",
+      "romaji": "oshirase",
+      "english": "notice"
+    },
+    {
+      "japanese": "あんないしょ",
+      "kanji": "案内書",
+      "romaji": "annaisho",
+      "english": "guidebook"
+    },
+    {
+      "japanese": "カレンダー",
+      "kanji": "カレンダー",
+      "romaji": "karendaa",
+      "english": "calendar"
+    },
+    {
+      "japanese": "ポスター",
+      "kanji": "ポスター",
+      "romaji": "posutaa",
+      "english": "poster"
+    },
+    {
+      "japanese": "ごみばこ",
+      "kanji": "ゴミ箱",
+      "romaji": "gomibako",
+      "english": "trash can"
+    },
+    {
+      "japanese": "にんぎょう",
+      "kanji": "人形",
+      "romaji": "ningyou",
+      "english": "doll"
+    },
+    {
+      "japanese": "かびん",
+      "kanji": "花瓶",
+      "romaji": "kabin",
+      "english": "vase"
+    },
+    {
+      "japanese": "かがみ",
+      "kanji": "鏡",
+      "romaji": "kagami",
+      "english": "mirror"
+    },
+    {
+      "japanese": "ひきだし",
+      "kanji": "引き出し",
+      "romaji": "hikidashi",
+      "english": "drawer"
+    },
+    {
+      "japanese": "げんかん",
+      "kanji": "玄関",
+      "romaji": "genkan",
+      "english": "entrance"
+    },
+    {
+      "japanese": "ろうか",
+      "kanji": "廊下",
+      "romaji": "rouka",
+      "english": "corridor"
+    },
+    {
+      "japanese": "かべ",
+      "kanji": "壁",
+      "romaji": "kabe",
+      "english": "wall"
+    },
+    {
+      "japanese": "いけ",
+      "kanji": "池",
+      "romaji": "ike",
+      "english": "pond"
+    },
+    {
+      "japanese": "こうばん",
+      "kanji": "交番",
+      "romaji": "kouban",
+      "english": "police box"
+    },
+    {
+      "japanese": "もとのところ",
+      "kanji": "元",
+      "romaji": "moto no tokoro",
+      "english": "original place"
+    },
+    {
+      "japanese": "まわり",
+      "kanji": "周り",
+      "romaji": "mawari",
+      "english": "around"
+    },
+    {
+      "japanese": "まんなか",
+      "kanji": "真ん中",
+      "romaji": "mannaka",
+      "english": "center"
+    },
+    {
+      "japanese": "すみ",
+      "kanji": "隅",
+      "romaji": "sumi",
+      "english": "corner"
+    },
+    {
+      "japanese": "まだ",
+      "kanji": "未だ",
+      "romaji": "mada",
+      "english": "still"
+    },
+    {
+      "japanese": "〜ほど",
+      "kanji": "〜ほど",
+      "romaji": "~hodo",
+      "english": "about, to that extent"
+    },
+    {
+      "japanese": "よていひょう",
+      "kanji": "予定表",
+      "romaji": "yoteihyou",
+      "english": "schedule (chart)"
+    },
+    {
+      "japanese": "ごくろうさま",
+      "kanji": "ご苦労様",
+      "romaji": "gokurousama",
+      "english": "thank you for your hard work"
+    },
+    {
+      "japanese": "きぼう",
+      "kanji": "希望",
+      "romaji": "kibou",
+      "english": "hope, request"
+    },
+    {
+      "japanese": "なにかごきぼうがありますか",
+      "kanji": "何か",
+      "romaji": "nanika gokibou ga arimasu ka",
+      "english": "do you have any requests?"
+    },
+    {
+      "japanese": "ミュージカル",
+      "kanji": "ミュージカル",
+      "romaji": "myuujikaru",
+      "english": "musical"
+    },
+    {
+      "japanese": "それはいいですね",
+      "kanji": "其れはそうとして",
+      "romaji": "sore wa ii desu ne",
+      "english": "that sounds nice"
+    },
+    {
+      "japanese": "まるい",
+      "kanji": "丸い",
+      "romaji": "marui",
+      "english": "round"
+    },
+    {
+      "japanese": "つき",
+      "kanji": "月",
+      "romaji": "tsuki",
+      "english": "moon"
+    },
+    {
+      "japanese": "ある〜",
+      "kanji": "有る",
+      "romaji": "aru~",
+      "english": "a certain ~"
+    },
+    {
+      "japanese": "ちきゅう",
+      "kanji": "地球",
+      "romaji": "chikyuu",
+      "english": "earth"
+    },
+    {
+      "japanese": "うれしい",
+      "kanji": "嬉しい",
+      "romaji": "ureshii",
+      "english": "happy"
+    },
+    {
+      "japanese": "きらい",
+      "kanji": "嫌い",
+      "romaji": "kirai",
+      "english": "dislike"
+    },
+    {
+      "japanese": "すると",
+      "kanji": "スルト (衛星)",
+      "romaji": "suruto",
+      "english": "and then"
+    },
+    {
+      "japanese": "めがさめます",
+      "kanji": "目",
+      "romaji": "me ga samemasu",
+      "english": "wake up"
+    }
   ],
-  31: [
+  "31": [
     {
-      japanese: "はじまります",
-      romaji: "hajimarimasu",
-      english: "begin, start",
+      "japanese": "はじまります",
+      "kanji": "始まります",
+      "romaji": "hajimarimasu",
+      "english": "begin, start"
     },
     {
-      japanese: "つづけます",
-      romaji: "tsuzukemasu",
-      english: "continue",
-    },
-    { japanese: "みつけます", romaji: "mitsukemasu", english: "find" },
-    {
-      japanese: "うけます",
-      romaji: "ukemasu",
-      english: "take (an exam)",
+      "japanese": "つづけます",
+      "kanji": "続けます",
+      "romaji": "tsuzukemasu",
+      "english": "continue"
     },
     {
-      japanese: "にゅうがくします",
-      romaji: "nyuugaku shimasu",
-      english: "enter university",
+      "japanese": "みつけます",
+      "kanji": "見つけます",
+      "romaji": "mitsukemasu",
+      "english": "find"
     },
     {
-      japanese: "そつぎょうします",
-      romaji: "sotsugyou shimasu",
-      english: "graduate",
+      "japanese": "うけます",
+      "kanji": "受けます",
+      "romaji": "ukemasu",
+      "english": "take (an exam)"
     },
     {
-      japanese: "しゅっせきします",
-      romaji: "shusseki shimasu",
-      english: "attend (a meeting)",
+      "japanese": "にゅうがくします",
+      "kanji": "入学します",
+      "romaji": "nyuugaku shimasu",
+      "english": "enter university"
     },
     {
-      japanese: "きゅうけいします",
-      romaji: "kyuukei shimasu",
-      english: "take a break",
-    },
-
-    {
-      japanese: "れんきゅう",
-      romaji: "renkyuu",
-      english: "consecutive holidays",
-    },
-    { japanese: "さくぶん", romaji: "sakubun", english: "essay" },
-    {
-      japanese: "てんらんかい",
-      romaji: "tenrankai",
-      english: "exhibition",
+      "japanese": "そつぎょうします",
+      "kanji": "卒業します",
+      "romaji": "sotsugyou shimasu",
+      "english": "graduate"
     },
     {
-      japanese: "けっこんしき",
-      romaji: "kekkonshiki",
-      english: "wedding ceremony",
-    },
-    { japanese: "おそうしき", romaji: "osoushiki", english: "funeral" },
-    { japanese: "しき", romaji: "shiki", english: "ceremony" },
-
-    { japanese: "ほんしゃ", romaji: "honsha", english: "head office" },
-    { japanese: "してん", romaji: "shiten", english: "branch office" },
-    { japanese: "きょうかい", romaji: "kyoukai", english: "church" },
-    {
-      japanese: "だいがくいん",
-      romaji: "daigakuin",
-      english: "graduate school",
-    },
-    { japanese: "どうぶつえん", romaji: "doubutsuen", english: "zoo" },
-    { japanese: "おんせん", romaji: "onsen", english: "hot spring" },
-
-    {
-      japanese: "おきゃくさん",
-      romaji: "okyakusan",
-      english: "guest, customer",
-    },
-    { japanese: "だれか", romaji: "dareka", english: "somebody" },
-    {
-      japanese: "〜のほう",
-      romaji: "~no hou",
-      english: "direction of ~",
-    },
-
-    { japanese: "ずっと", romaji: "zutto", english: "all the time" },
-
-    {
-      japanese: "のこります",
-      romaji: "nokorimasu",
-      english: "remain, be left",
-    },
-    { japanese: "つきに", romaji: "tsuki ni", english: "per month" },
-    { japanese: "ふつうの", romaji: "futsuu no", english: "ordinary" },
-    {
-      japanese: "インターネット",
-      romaji: "intaanetto",
-      english: "internet",
-    },
-
-    { japanese: "むら", romaji: "mura", english: "village" },
-    {
-      japanese: "えいがかん",
-      romaji: "eigakan",
-      english: "movie theater",
-    },
-    { japanese: "きらい", romaji: "kirai", english: "dislike" },
-    { japanese: "そら", romaji: "sora", english: "sky" },
-    { japanese: "とじます", romaji: "tojimasu", english: "close" },
-    { japanese: "とかい", romaji: "tokai", english: "city" },
-    {
-      japanese: "こどもたち",
-      romaji: "kodomotachi",
-      english: "children",
-    },
-    { japanese: "じゆうに", romaji: "jiyuu ni", english: "freely" },
-    {
-      japanese: "せかいじゅう",
-      romaji: "sekaijuu",
-      english: "all over the world",
+      "japanese": "しゅっせきします",
+      "kanji": "出席します",
+      "romaji": "shusseki shimasu",
+      "english": "attend (a meeting)"
     },
     {
-      japanese: "あつまります",
-      romaji: "atsumarimasu",
-      english: "gather",
+      "japanese": "きゅうけいします",
+      "kanji": "休憩します",
+      "romaji": "kyuukei shimasu",
+      "english": "take a break"
     },
     {
-      japanese: "うつくしい",
-      romaji: "utsukushii",
-      english: "beautiful",
-    },
-    { japanese: "しぜん", romaji: "shizen", english: "nature" },
-    {
-      japanese: "すばらしさ",
-      romaji: "subarashisa",
-      english: "goodness, greatness",
+      "japanese": "れんきゅう",
+      "kanji": "連休",
+      "romaji": "renkyuu",
+      "english": "consecutive holidays"
     },
     {
-      japanese: "きがつきます",
-      romaji: "ki ga tsukimasu",
-      english: "notice, realize",
+      "japanese": "さくぶん",
+      "kanji": "作文",
+      "romaji": "sakubun",
+      "english": "essay"
     },
+    {
+      "japanese": "てんらんかい",
+      "kanji": "展覧会",
+      "romaji": "tenrankai",
+      "english": "exhibition"
+    },
+    {
+      "japanese": "けっこんしき",
+      "kanji": "結婚式",
+      "romaji": "kekkonshiki",
+      "english": "wedding ceremony"
+    },
+    {
+      "japanese": "おそうしき",
+      "kanji": "お葬式",
+      "romaji": "osoushiki",
+      "english": "funeral"
+    },
+    {
+      "japanese": "しき",
+      "kanji": "式",
+      "romaji": "shiki",
+      "english": "ceremony"
+    },
+    {
+      "japanese": "ほんしゃ",
+      "kanji": "本社",
+      "romaji": "honsha",
+      "english": "head office"
+    },
+    {
+      "japanese": "してん",
+      "kanji": "支店",
+      "romaji": "shiten",
+      "english": "branch office"
+    },
+    {
+      "japanese": "きょうかい",
+      "kanji": "教会",
+      "romaji": "kyoukai",
+      "english": "church"
+    },
+    {
+      "japanese": "だいがくいん",
+      "kanji": "大学院",
+      "romaji": "daigakuin",
+      "english": "graduate school"
+    },
+    {
+      "japanese": "どうぶつえん",
+      "kanji": "動物園",
+      "romaji": "doubutsuen",
+      "english": "zoo"
+    },
+    {
+      "japanese": "おんせん",
+      "kanji": "温泉",
+      "romaji": "onsen",
+      "english": "hot spring"
+    },
+    {
+      "japanese": "おきゃくさん",
+      "kanji": "三",
+      "romaji": "okyakusan",
+      "english": "guest, customer"
+    },
+    {
+      "japanese": "だれか",
+      "kanji": "誰か",
+      "romaji": "dareka",
+      "english": "somebody"
+    },
+    {
+      "japanese": "〜のほう",
+      "kanji": "〜のほう",
+      "romaji": "~no hou",
+      "english": "direction of ~"
+    },
+    {
+      "japanese": "ずっと",
+      "kanji": "ずっと",
+      "romaji": "zutto",
+      "english": "all the time"
+    },
+    {
+      "japanese": "のこります",
+      "kanji": "残ります",
+      "romaji": "nokorimasu",
+      "english": "remain, be left"
+    },
+    {
+      "japanese": "つきに",
+      "kanji": "月に",
+      "romaji": "tsuki ni",
+      "english": "per month"
+    },
+    {
+      "japanese": "ふつうの",
+      "kanji": "普通",
+      "romaji": "futsuu no",
+      "english": "ordinary"
+    },
+    {
+      "japanese": "インターネット",
+      "kanji": "インターネット",
+      "romaji": "intaanetto",
+      "english": "internet"
+    },
+    {
+      "japanese": "むら",
+      "kanji": "村",
+      "romaji": "mura",
+      "english": "village"
+    },
+    {
+      "japanese": "えいがかん",
+      "kanji": "映画館",
+      "romaji": "eigakan",
+      "english": "movie theater"
+    },
+    {
+      "japanese": "きらい",
+      "kanji": "嫌い",
+      "romaji": "kirai",
+      "english": "dislike"
+    },
+    {
+      "japanese": "そら",
+      "kanji": "空",
+      "romaji": "sora",
+      "english": "sky"
+    },
+    {
+      "japanese": "とじます",
+      "kanji": "綴じます",
+      "romaji": "tojimasu",
+      "english": "close"
+    },
+    {
+      "japanese": "とかい",
+      "kanji": "都会",
+      "romaji": "tokai",
+      "english": "city"
+    },
+    {
+      "japanese": "こどもたち",
+      "kanji": "子供たち",
+      "romaji": "kodomotachi",
+      "english": "children"
+    },
+    {
+      "japanese": "じゆうに",
+      "kanji": "自由に",
+      "romaji": "jiyuu ni",
+      "english": "freely"
+    },
+    {
+      "japanese": "せかいじゅう",
+      "kanji": "世界中",
+      "romaji": "sekaijuu",
+      "english": "all over the world"
+    },
+    {
+      "japanese": "あつまります",
+      "kanji": "集まります",
+      "romaji": "atsumarimasu",
+      "english": "gather"
+    },
+    {
+      "japanese": "うつくしい",
+      "kanji": "美しい",
+      "romaji": "utsukushii",
+      "english": "beautiful"
+    },
+    {
+      "japanese": "しぜん",
+      "kanji": "自然",
+      "romaji": "shizen",
+      "english": "nature"
+    },
+    {
+      "japanese": "すばらしさ",
+      "kanji": "素晴らしさ",
+      "romaji": "subarashisa",
+      "english": "goodness, greatness"
+    },
+    {
+      "japanese": "きがつきます",
+      "kanji": "気がつきます",
+      "romaji": "ki ga tsukimasu",
+      "english": "notice, realize"
+    }
   ],
-  32: [
+  "32": [
     {
-      japanese: "うんどうします",
-      romaji: "undou shimasu",
-      english: "exercise",
+      "japanese": "うんどうします",
+      "kanji": "運動します",
+      "romaji": "undou shimasu",
+      "english": "exercise"
     },
     {
-      japanese: "せいこうします",
-      romaji: "seikou shimasu",
-      english: "succeed",
+      "japanese": "せいこうします",
+      "kanji": "成功します",
+      "romaji": "seikou shimasu",
+      "english": "succeed"
     },
     {
-      japanese: "しっぱいします",
-      romaji: "shippai shimasu",
-      english: "fail",
+      "japanese": "しっぱいします",
+      "kanji": "失敗します",
+      "romaji": "shippai shimasu",
+      "english": "fail"
     },
     {
-      japanese: "ごうかくします",
-      romaji: "goukaku shimasu",
-      english: "pass (exam)",
-    },
-    { japanese: "もどります", romaji: "modorimasu", english: "return" },
-    { japanese: "やみます", romaji: "yamimasu", english: "stop (rain)" },
-    { japanese: "はれます", romaji: "haremasu", english: "clear up" },
-    {
-      japanese: "くもります",
-      romaji: "kumorimasu",
-      english: "get cloudy",
-    },
-    { japanese: "ふきます", romaji: "fukimasu", english: "blow (wind)" },
-    {
-      japanese: "なおります",
-      romaji: "naorimasu",
-      english: "recover, be fixed",
+      "japanese": "ごうかくします",
+      "kanji": "合格します",
+      "romaji": "goukaku shimasu",
+      "english": "pass (exam)"
     },
     {
-      japanese: "つづきます",
-      romaji: "tsuzukimasu",
-      english: "continue",
+      "japanese": "もどります",
+      "kanji": "戻ります",
+      "romaji": "modorimasu",
+      "english": "return"
     },
     {
-      japanese: "ひきます",
-      romaji: "hikimasu",
-      english: "catch (a cold)",
-    },
-    { japanese: "ひやします", romaji: "hiyashimasu", english: "cool" },
-
-    {
-      japanese: "しんぱい",
-      romaji: "shinpai",
-      english: "worry, anxiety",
-    },
-    { japanese: "じゅうぶん", romaji: "juubun", english: "enough" },
-    {
-      japanese: "おかしい",
-      romaji: "okashii",
-      english: "strange, funny",
-    },
-    { japanese: "うるさい", romaji: "urusai", english: "noisy" },
-
-    { japanese: "やけど", romaji: "yakedo", english: "burn injury" },
-    { japanese: "けが", romaji: "kega", english: "injury" },
-    { japanese: "せき", romaji: "seki", english: "cough" },
-    {
-      japanese: "インフルエンザ",
-      romaji: "infuruenza",
-      english: "influenza",
-    },
-
-    { japanese: "そら", romaji: "sora", english: "sky" },
-    { japanese: "たいよう", romaji: "taiyou", english: "sun" },
-    { japanese: "ほし", romaji: "hoshi", english: "star" },
-    { japanese: "つき", romaji: "tsuki", english: "moon" },
-    { japanese: "かぜ", romaji: "kaze", english: "wind" },
-
-    { japanese: "きた", romaji: "kita", english: "north" },
-    { japanese: "みなみ", romaji: "minami", english: "south" },
-    { japanese: "にし", romaji: "nishi", english: "west" },
-    { japanese: "ひがし", romaji: "higashi", english: "east" },
-
-    {
-      japanese: "すいどう",
-      romaji: "suidou",
-      english: "water supply, tap",
-    },
-    { japanese: "エンジン", romaji: "enjin", english: "engine" },
-    { japanese: "チーム", romaji: "chiimu", english: "team" },
-
-    { japanese: "こんや", romaji: "konya", english: "tonight" },
-    { japanese: "ゆうがた", romaji: "yuugata", english: "evening" },
-    { japanese: "まえ", romaji: "mae", english: "before" },
-    { japanese: "おそく", romaji: "osoku", english: "late" },
-
-    { japanese: "こんなに", romaji: "konnani", english: "like this" },
-    {
-      japanese: "そんなに",
-      romaji: "sonnani",
-      english: "like that (listener)",
+      "japanese": "やみます",
+      "kanji": "止みます",
+      "romaji": "yamimasu",
+      "english": "stop (rain)"
     },
     {
-      japanese: "あんなに",
-      romaji: "annani",
-      english: "like that (far)",
-    },
-
-    {
-      japanese: "もしかしたら",
-      romaji: "moshikashitara",
-      english: "perhaps, maybe",
+      "japanese": "はれます",
+      "kanji": "晴れます",
+      "romaji": "haremasu",
+      "english": "clear up"
     },
     {
-      japanese: "それはいけませんね",
-      romaji: "sore wa ikemasen ne",
-      english: "that’s too bad",
-    },
-
-    { japanese: "げんき", romaji: "genki", english: "health, energy" },
-    { japanese: "い", romaji: "i", english: "stomach" },
-    {
-      japanese: "はたらきすぎ",
-      romaji: "hatarakisugi",
-      english: "overwork",
-    },
-    { japanese: "ストレス", romaji: "sutoresu", english: "stress" },
-    {
-      japanese: "むりをします",
-      romaji: "muri o shimasu",
-      english: "overdo",
+      "japanese": "くもります",
+      "kanji": "曇ります",
+      "romaji": "kumorimasu",
+      "english": "get cloudy"
     },
     {
-      japanese: "ゆっくりします",
-      romaji: "yukkuri shimasu",
-      english: "take it easy",
+      "japanese": "ふきます",
+      "kanji": "服",
+      "romaji": "fukimasu",
+      "english": "blow (wind)"
     },
-
     {
-      japanese: "ほしうらない",
-      romaji: "hoshiuranai",
-      english: "horoscope",
+      "japanese": "なおります",
+      "kanji": "治ります",
+      "romaji": "naorimasu",
+      "english": "recover, be fixed"
     },
-    { japanese: "おうしざ", romaji: "oushiza", english: "Taurus" },
     {
-      japanese: "こまります",
-      romaji: "komarimasu",
-      english: "be in trouble",
+      "japanese": "つづきます",
+      "kanji": "続きます",
+      "romaji": "tsuzukimasu",
+      "english": "continue"
     },
-    { japanese: "たからくじ", romaji: "takarakuji", english: "lottery" },
     {
-      japanese: "あたります",
-      romaji: "atarimasu",
-      english: "win (lottery)",
+      "japanese": "ひきます",
+      "kanji": "弾きます",
+      "romaji": "hikimasu",
+      "english": "catch (a cold)"
     },
-    { japanese: "けんこう", romaji: "kenkou", english: "health" },
-    { japanese: "れんあい", romaji: "renai", english: "romantic love" },
-    { japanese: "こいびと", romaji: "koibito", english: "lover" },
     {
-      japanese: "おかねもち",
-      romaji: "okanemochi",
-      english: "rich person",
+      "japanese": "ひやします",
+      "kanji": "冷やします",
+      "romaji": "hiyashimasu",
+      "english": "cool"
     },
+    {
+      "japanese": "しんぱい",
+      "kanji": "心配",
+      "romaji": "shinpai",
+      "english": "worry, anxiety"
+    },
+    {
+      "japanese": "じゅうぶん",
+      "kanji": "十分",
+      "romaji": "juubun",
+      "english": "enough"
+    },
+    {
+      "japanese": "おかしい",
+      "kanji": "可笑しい",
+      "romaji": "okashii",
+      "english": "strange, funny"
+    },
+    {
+      "japanese": "うるさい",
+      "kanji": "煩い",
+      "romaji": "urusai",
+      "english": "noisy"
+    },
+    {
+      "japanese": "やけど",
+      "kanji": "火傷",
+      "romaji": "yakedo",
+      "english": "burn injury"
+    },
+    {
+      "japanese": "けが",
+      "kanji": "怪我",
+      "romaji": "kega",
+      "english": "injury"
+    },
+    {
+      "japanese": "せき",
+      "kanji": "席",
+      "romaji": "seki",
+      "english": "cough"
+    },
+    {
+      "japanese": "インフルエンザ",
+      "kanji": "インフルエンザ",
+      "romaji": "infuruenza",
+      "english": "influenza"
+    },
+    {
+      "japanese": "そら",
+      "kanji": "空",
+      "romaji": "sora",
+      "english": "sky"
+    },
+    {
+      "japanese": "たいよう",
+      "kanji": "太陽",
+      "romaji": "taiyou",
+      "english": "sun"
+    },
+    {
+      "japanese": "ほし",
+      "kanji": "星",
+      "romaji": "hoshi",
+      "english": "star"
+    },
+    {
+      "japanese": "つき",
+      "kanji": "月",
+      "romaji": "tsuki",
+      "english": "moon"
+    },
+    {
+      "japanese": "かぜ",
+      "kanji": "風邪",
+      "romaji": "kaze",
+      "english": "wind"
+    },
+    {
+      "japanese": "きた",
+      "kanji": "北",
+      "romaji": "kita",
+      "english": "north"
+    },
+    {
+      "japanese": "みなみ",
+      "kanji": "南",
+      "romaji": "minami",
+      "english": "south"
+    },
+    {
+      "japanese": "にし",
+      "kanji": "西",
+      "romaji": "nishi",
+      "english": "west"
+    },
+    {
+      "japanese": "ひがし",
+      "kanji": "東",
+      "romaji": "higashi",
+      "english": "east"
+    },
+    {
+      "japanese": "すいどう",
+      "kanji": "水道",
+      "romaji": "suidou",
+      "english": "water supply, tap"
+    },
+    {
+      "japanese": "エンジン",
+      "kanji": "エンジン",
+      "romaji": "enjin",
+      "english": "engine"
+    },
+    {
+      "japanese": "チーム",
+      "kanji": "チーム",
+      "romaji": "chiimu",
+      "english": "team"
+    },
+    {
+      "japanese": "こんや",
+      "kanji": "今夜",
+      "romaji": "konya",
+      "english": "tonight"
+    },
+    {
+      "japanese": "ゆうがた",
+      "kanji": "夕方",
+      "romaji": "yuugata",
+      "english": "evening"
+    },
+    {
+      "japanese": "まえ",
+      "kanji": "前",
+      "romaji": "mae",
+      "english": "before"
+    },
+    {
+      "japanese": "おそく",
+      "kanji": "遅く",
+      "romaji": "osoku",
+      "english": "late"
+    },
+    {
+      "japanese": "こんなに",
+      "kanji": "こんなに近くで...",
+      "romaji": "konnani",
+      "english": "like this"
+    },
+    {
+      "japanese": "そんなに",
+      "kanji": "そんなに",
+      "romaji": "sonnani",
+      "english": "like that (listener)"
+    },
+    {
+      "japanese": "あんなに",
+      "kanji": "亜",
+      "romaji": "annani",
+      "english": "like that (far)"
+    },
+    {
+      "japanese": "もしかしたら",
+      "kanji": "若しかしたら",
+      "romaji": "moshikashitara",
+      "english": "perhaps, maybe"
+    },
+    {
+      "japanese": "それはいけませんね",
+      "kanji": "其れはそうとして",
+      "romaji": "sore wa ikemasen ne",
+      "english": "that’s too bad"
+    },
+    {
+      "japanese": "げんき",
+      "kanji": "元気",
+      "romaji": "genki",
+      "english": "health, energy"
+    },
+    {
+      "japanese": "い",
+      "kanji": "胃",
+      "romaji": "i",
+      "english": "stomach"
+    },
+    {
+      "japanese": "はたらきすぎ",
+      "kanji": "働きすぎ",
+      "romaji": "hatarakisugi",
+      "english": "overwork"
+    },
+    {
+      "japanese": "ストレス",
+      "kanji": "ストレス",
+      "romaji": "sutoresu",
+      "english": "stress"
+    },
+    {
+      "japanese": "むりをします",
+      "kanji": "無理します",
+      "romaji": "muri o shimasu",
+      "english": "overdo"
+    },
+    {
+      "japanese": "ゆっくりします",
+      "kanji": "ゆっくり地震します",
+      "romaji": "yukkuri shimasu",
+      "english": "take it easy"
+    },
+    {
+      "japanese": "ほしうらない",
+      "kanji": "星占い",
+      "romaji": "hoshiuranai",
+      "english": "horoscope"
+    },
+    {
+      "japanese": "おうしざ",
+      "kanji": "牡牛座",
+      "romaji": "oushiza",
+      "english": "Taurus"
+    },
+    {
+      "japanese": "こまります",
+      "kanji": "困ります",
+      "romaji": "komarimasu",
+      "english": "be in trouble"
+    },
+    {
+      "japanese": "たからくじ",
+      "kanji": "宝くじ",
+      "romaji": "takarakuji",
+      "english": "lottery"
+    },
+    {
+      "japanese": "あたります",
+      "kanji": "当たります",
+      "romaji": "atarimasu",
+      "english": "win (lottery)"
+    },
+    {
+      "japanese": "けんこう",
+      "kanji": "健康",
+      "romaji": "kenkou",
+      "english": "health"
+    },
+    {
+      "japanese": "れんあい",
+      "kanji": "恋愛小説",
+      "romaji": "renai",
+      "english": "romantic love"
+    },
+    {
+      "japanese": "こいびと",
+      "kanji": "恋人",
+      "romaji": "koibito",
+      "english": "lover"
+    },
+    {
+      "japanese": "おかねもち",
+      "kanji": "お金持ち",
+      "romaji": "okanemochi",
+      "english": "rich person"
+    }
   ],
-  33: [
-    { japanese: "にげます", romaji: "nigemasu", english: "run away" },
+  "33": [
     {
-      japanese: "さわぎます",
-      romaji: "sawagimasu",
-      english: "make noise",
+      "japanese": "にげます",
+      "kanji": "逃げます",
+      "romaji": "nigemasu",
+      "english": "run away"
     },
     {
-      japanese: "あきらめます",
-      romaji: "akirame masu",
-      english: "give up",
-    },
-    { japanese: "なげます", romaji: "nagemasu", english: "throw" },
-    {
-      japanese: "まもります",
-      romaji: "mamorimasu",
-      english: "protect, obey",
+      "japanese": "さわぎます",
+      "kanji": "騒ぎます",
+      "romaji": "sawagimasu",
+      "english": "make noise"
     },
     {
-      japanese: "あげます",
-      romaji: "agemasu",
-      english: "raise, lift up",
-    },
-    { japanese: "さげます", romaji: "sagemasu", english: "lower" },
-    {
-      japanese: "つたえます",
-      romaji: "tsutaemasu",
-      english: "convey, tell",
+      "japanese": "あきらめます",
+      "kanji": "諦めます",
+      "romaji": "akirame masu",
+      "english": "give up"
     },
     {
-      japanese: "ちゅういします",
-      romaji: "chuui shimasu",
-      english: "be careful",
+      "japanese": "なげます",
+      "kanji": "投げます",
+      "romaji": "nagemasu",
+      "english": "throw"
     },
     {
-      japanese: "はずします",
-      romaji: "hazushimasu",
-      english: "be away, leave one's seat",
-    },
-
-    { japanese: "だめ", romaji: "dame", english: "not allowed, useless" },
-
-    { japanese: "せき", romaji: "seki", english: "seat" },
-    { japanese: "ファイト", romaji: "faito", english: "fight" },
-    { japanese: "マーク", romaji: "maaku", english: "mark" },
-    { japanese: "ボール", romaji: "booru", english: "ball" },
-
-    {
-      japanese: "せんたくき",
-      romaji: "sentakuki",
-      english: "washing machine",
-    },
-    { japanese: "〜き", romaji: "~ki", english: "~ machine" },
-
-    { japanese: "きそく", romaji: "kisoku", english: "rule" },
-    {
-      japanese: "しようきんし",
-      romaji: "shiyou kinshi",
-      english: "do not use",
+      "japanese": "まもります",
+      "kanji": "守ります",
+      "romaji": "mamorimasu",
+      "english": "protect, obey"
     },
     {
-      japanese: "たちいりきんし",
-      romaji: "tachiiri kinshi",
-      english: "keep out",
-    },
-
-    { japanese: "いりぐち", romaji: "iriguchi", english: "entrance" },
-    { japanese: "でぐち", romaji: "deguchi", english: "exit" },
-    {
-      japanese: "ひじょうぐち",
-      romaji: "hijouguchi",
-      english: "emergency exit",
-    },
-
-    { japanese: "むりょう", romaji: "muryou", english: "free of charge" },
-    {
-      japanese: "ほんじつきゅうぎょう",
-      romaji: "honjitsu kyuugyou",
-      english: "closed today",
+      "japanese": "あげます",
+      "kanji": "上げます",
+      "romaji": "agemasu",
+      "english": "raise, lift up"
     },
     {
-      japanese: "えいぎょうちゅう",
-      romaji: "eigyou chuu",
-      english: "open (for business)",
+      "japanese": "さげます",
+      "kanji": "下げます",
+      "romaji": "sagemasu",
+      "english": "lower"
     },
     {
-      japanese: "しようちゅう",
-      romaji: "shiyou chuu",
-      english: "in use",
+      "japanese": "つたえます",
+      "kanji": "伝えます",
+      "romaji": "tsutaemasu",
+      "english": "convey, tell"
     },
     {
-      japanese: "〜ちゅう",
-      romaji: "~chuu",
-      english: "~ing (in progress)",
-    },
-
-    { japanese: "どういう", romaji: "dou iu", english: "what kind of" },
-    { japanese: "もう", romaji: "mou", english: "anymore (negative)" },
-    { japanese: "あと〜", romaji: "ato~", english: "~ left" },
-
-    {
-      japanese: "ちゅうしゃいはん",
-      romaji: "chuusha ihan",
-      english: "parking violation",
-    },
-    { japanese: "そりゃあ", romaji: "soryaa", english: "well..." },
-    { japanese: "〜いない", romaji: "~inai", english: "within ~" },
-    { japanese: "けいさつ", romaji: "keisatsu", english: "police" },
-    { japanese: "ばっきん", romaji: "bakkin", english: "fine (penalty)" },
-
-    { japanese: "でんぽう", romaji: "denpou", english: "telegram" },
-    { japanese: "ひとびと", romaji: "hitobito", english: "people" },
-    {
-      japanese: "きゅうよう",
-      romaji: "kyuuyou",
-      english: "urgent matter",
+      "japanese": "ちゅういします",
+      "kanji": "注意します",
+      "romaji": "chuui shimasu",
+      "english": "be careful"
     },
     {
-      japanese: "うちます",
-      romaji: "uchimasu",
-      english: "send (telegram)",
+      "japanese": "はずします",
+      "kanji": "外します",
+      "romaji": "hazushimasu",
+      "english": "be away, leave one's seat"
     },
     {
-      japanese: "でんぽうだい",
-      romaji: "denpoudai",
-      english: "telegram fee",
+      "japanese": "だめ",
+      "kanji": "駄目",
+      "romaji": "dame",
+      "english": "not allowed, useless"
     },
     {
-      japanese: "できるだけ",
-      romaji: "dekiru dake",
-      english: "as much as possible",
-    },
-    { japanese: "みじかく", romaji: "mijikaku", english: "briefly" },
-    { japanese: "また", romaji: "mata", english: "and" },
-    { japanese: "たとえば", romaji: "tatoeba", english: "for example" },
-
-    {
-      japanese: "きとく",
-      romaji: "kitoku",
-      english: "critical condition",
+      "japanese": "せき",
+      "kanji": "席",
+      "romaji": "seki",
+      "english": "seat"
     },
     {
-      japanese: "おもいびょうき",
-      romaji: "omoi byouki",
-      english: "serious illness",
+      "japanese": "ファイト",
+      "kanji": "ファイト",
+      "romaji": "faito",
+      "english": "fight"
     },
-    { japanese: "あした", romaji: "ashita", english: "tomorrow" },
-    { japanese: "るす", romaji: "rusu", english: "absence" },
-    { japanese: "るすばん", romaji: "rusuban", english: "house-sitting" },
-
-    { japanese: "おいわい", romaji: "oiwai", english: "celebration" },
     {
-      japanese: "なくなります",
-      romaji: "nakunarimasu",
-      english: "pass away",
+      "japanese": "マーク",
+      "kanji": "マーク",
+      "romaji": "maaku",
+      "english": "mark"
     },
-    { japanese: "かなしみ", romaji: "kanashimi", english: "sadness" },
-    { japanese: "りようします", romaji: "riyoushimasu", english: "use" },
+    {
+      "japanese": "ボール",
+      "kanji": "ボール",
+      "romaji": "booru",
+      "english": "ball"
+    },
+    {
+      "japanese": "せんたくき",
+      "kanji": "洗濯機",
+      "romaji": "sentakuki",
+      "english": "washing machine"
+    },
+    {
+      "japanese": "〜き",
+      "kanji": "〜き",
+      "romaji": "~ki",
+      "english": "~ machine"
+    },
+    {
+      "japanese": "きそく",
+      "kanji": "規則",
+      "romaji": "kisoku",
+      "english": "rule"
+    },
+    {
+      "japanese": "しようきんし",
+      "kanji": "仕様",
+      "romaji": "shiyou kinshi",
+      "english": "do not use"
+    },
+    {
+      "japanese": "たちいりきんし",
+      "kanji": "立ち入り禁止",
+      "romaji": "tachiiri kinshi",
+      "english": "keep out"
+    },
+    {
+      "japanese": "いりぐち",
+      "kanji": "入り口",
+      "romaji": "iriguchi",
+      "english": "entrance"
+    },
+    {
+      "japanese": "でぐち",
+      "kanji": "出口",
+      "romaji": "deguchi",
+      "english": "exit"
+    },
+    {
+      "japanese": "ひじょうぐち",
+      "kanji": "非常口",
+      "romaji": "hijouguchi",
+      "english": "emergency exit"
+    },
+    {
+      "japanese": "むりょう",
+      "kanji": "無料",
+      "romaji": "muryou",
+      "english": "free of charge"
+    },
+    {
+      "japanese": "ほんじつきゅうぎょう",
+      "kanji": "本日休業",
+      "romaji": "honjitsu kyuugyou",
+      "english": "closed today"
+    },
+    {
+      "japanese": "えいぎょうちゅう",
+      "kanji": "営業中",
+      "romaji": "eigyou chuu",
+      "english": "open (for business)"
+    },
+    {
+      "japanese": "しようちゅう",
+      "kanji": "使用中",
+      "romaji": "shiyou chuu",
+      "english": "in use"
+    },
+    {
+      "japanese": "〜ちゅう",
+      "kanji": "〜ちゅう",
+      "romaji": "~chuu",
+      "english": "~ing (in progress)"
+    },
+    {
+      "japanese": "どういう",
+      "kanji": "どう言う",
+      "romaji": "dou iu",
+      "english": "what kind of"
+    },
+    {
+      "japanese": "もう",
+      "kanji": "猛",
+      "romaji": "mou",
+      "english": "anymore (negative)"
+    },
+    {
+      "japanese": "あと〜",
+      "kanji": "跡",
+      "romaji": "ato~",
+      "english": "~ left"
+    },
+    {
+      "japanese": "ちゅうしゃいはん",
+      "kanji": "駐車違反",
+      "romaji": "chuusha ihan",
+      "english": "parking violation"
+    },
+    {
+      "japanese": "そりゃあ",
+      "kanji": "そりゃあ",
+      "romaji": "soryaa",
+      "english": "well..."
+    },
+    {
+      "japanese": "〜いない",
+      "kanji": "〜いない",
+      "romaji": "~inai",
+      "english": "within ~"
+    },
+    {
+      "japanese": "けいさつ",
+      "kanji": "警察",
+      "romaji": "keisatsu",
+      "english": "police"
+    },
+    {
+      "japanese": "ばっきん",
+      "kanji": "罰金",
+      "romaji": "bakkin",
+      "english": "fine (penalty)"
+    },
+    {
+      "japanese": "でんぽう",
+      "kanji": "電報",
+      "romaji": "denpou",
+      "english": "telegram"
+    },
+    {
+      "japanese": "ひとびと",
+      "kanji": "人々",
+      "romaji": "hitobito",
+      "english": "people"
+    },
+    {
+      "japanese": "きゅうよう",
+      "kanji": "休養",
+      "romaji": "kyuuyou",
+      "english": "urgent matter"
+    },
+    {
+      "japanese": "うちます",
+      "kanji": "打ちます",
+      "romaji": "uchimasu",
+      "english": "send (telegram)"
+    },
+    {
+      "japanese": "でんぽうだい",
+      "kanji": "電報",
+      "romaji": "denpoudai",
+      "english": "telegram fee"
+    },
+    {
+      "japanese": "できるだけ",
+      "kanji": "出来るだけ",
+      "romaji": "dekiru dake",
+      "english": "as much as possible"
+    },
+    {
+      "japanese": "みじかく",
+      "kanji": "短い",
+      "romaji": "mijikaku",
+      "english": "briefly"
+    },
+    {
+      "japanese": "また",
+      "kanji": "又",
+      "romaji": "mata",
+      "english": "and"
+    },
+    {
+      "japanese": "たとえば",
+      "kanji": "例えば",
+      "romaji": "tatoeba",
+      "english": "for example"
+    },
+    {
+      "japanese": "きとく",
+      "kanji": "危篤",
+      "romaji": "kitoku",
+      "english": "critical condition"
+    },
+    {
+      "japanese": "おもいびょうき",
+      "kanji": "重い",
+      "romaji": "omoi byouki",
+      "english": "serious illness"
+    },
+    {
+      "japanese": "あした",
+      "kanji": "明日",
+      "romaji": "ashita",
+      "english": "tomorrow"
+    },
+    {
+      "japanese": "るす",
+      "kanji": "留守",
+      "romaji": "rusu",
+      "english": "absence"
+    },
+    {
+      "japanese": "るすばん",
+      "kanji": "留守番",
+      "romaji": "rusuban",
+      "english": "house-sitting"
+    },
+    {
+      "japanese": "おいわい",
+      "kanji": "お祝い",
+      "romaji": "oiwai",
+      "english": "celebration"
+    },
+    {
+      "japanese": "なくなります",
+      "kanji": "無くなります",
+      "romaji": "nakunarimasu",
+      "english": "pass away"
+    },
+    {
+      "japanese": "かなしみ",
+      "kanji": "悲しみ",
+      "romaji": "kanashimi",
+      "english": "sadness"
+    },
+    {
+      "japanese": "りようします",
+      "kanji": "利用します",
+      "romaji": "riyoushimasu",
+      "english": "use"
+    }
   ],
-
-  34: [
+  "34": [
     {
-      japanese: "みがきます",
-      romaji: "migakimasu",
-      english: "brush, polish",
+      "japanese": "みがきます",
+      "kanji": "磨きます",
+      "romaji": "migakimasu",
+      "english": "brush, polish"
     },
     {
-      japanese: "くみたてます",
-      romaji: "kumitatemasu",
-      english: "assemble",
+      "japanese": "くみたてます",
+      "kanji": "組み立てます",
+      "romaji": "kumitatemasu",
+      "english": "assemble"
     },
     {
-      japanese: "おります",
-      romaji: "orimasu",
-      english: "bend, fold, snap",
+      "japanese": "おります",
+      "kanji": "降りります",
+      "romaji": "orimasu",
+      "english": "bend, fold, snap"
     },
     {
-      japanese: "きがつきます",
-      romaji: "ki ga tsukimasu",
-      english: "notice, become aware of",
+      "japanese": "きがつきます",
+      "kanji": "気がつきます",
+      "romaji": "ki ga tsukimasu",
+      "english": "notice, become aware of"
     },
     {
-      japanese: "つけます",
-      romaji: "tsukemasu",
-      english: "put in, dip into",
+      "japanese": "つけます",
+      "kanji": "付けます",
+      "romaji": "tsukemasu",
+      "english": "put in, dip into"
     },
     {
-      japanese: "みつかります",
-      romaji: "mitsukarimasu",
-      english: "be found",
+      "japanese": "みつかります",
+      "kanji": "見つかります",
+      "romaji": "mitsukarimasu",
+      "english": "be found"
     },
     {
-      japanese: "します",
-      romaji: "shimasu",
-      english: "put on, wear (a tie)",
+      "japanese": "します",
+      "kanji": "縞スカンクします",
+      "romaji": "shimasu",
+      "english": "put on, wear (a tie)"
     },
     {
-      japanese: "しつもんします",
-      romaji: "shitsumon shimasu",
-      english: "ask a question",
-    },
-
-    { japanese: "ほそい", romaji: "hosoi", english: "thin" },
-    { japanese: "ふとい", romaji: "futoi", english: "thick" },
-
-    {
-      japanese: "ぼんおどり",
-      romaji: "bon odori",
-      english: "Bon Festival dance",
+      "japanese": "しつもんします",
+      "kanji": "質問します",
+      "romaji": "shitsumon shimasu",
+      "english": "ask a question"
     },
     {
-      japanese: "スポーツクラブ",
-      romaji: "supootsu kurabu",
-      english: "sports club",
-    },
-
-    { japanese: "かぐ", romaji: "kagu", english: "furniture" },
-    { japanese: "キー", romaji: "kii", english: "key" },
-    {
-      japanese: "シートベルト",
-      romaji: "shiito beruto",
-      english: "seat belt",
-    },
-
-    {
-      japanese: "せつめいしょ",
-      romaji: "setsumeisho",
-      english: "instruction book",
-    },
-    { japanese: "ず", romaji: "zu", english: "figure, drawing" },
-    { japanese: "せん", romaji: "sen", english: "line" },
-    { japanese: "やじるし", romaji: "yajirushi", english: "arrow" },
-
-    { japanese: "くろ", romaji: "kuro", english: "black" },
-    { japanese: "しろ", romaji: "shiro", english: "white" },
-    { japanese: "あか", romaji: "aka", english: "red" },
-    { japanese: "あお", romaji: "ao", english: "blue" },
-    { japanese: "こん", romaji: "kon", english: "navy blue" },
-    { japanese: "きいろ", romaji: "kiiro", english: "yellow" },
-    { japanese: "ちゃいろ", romaji: "chairo", english: "brown" },
-
-    { japanese: "しょうゆ", romaji: "shouyu", english: "soy sauce" },
-    { japanese: "ソース", romaji: "soosu", english: "sauce" },
-
-    { japanese: "〜か〜", romaji: "~ ka ~", english: "~ or ~" },
-
-    { japanese: "ゆうべ", romaji: "yuube", english: "last night" },
-    { japanese: "さっき", romaji: "sakki", english: "a short while ago" },
-
-    { japanese: "さどう", romaji: "sadou", english: "tea ceremony" },
-    {
-      japanese: "おちゃをたてます",
-      romaji: "ocha o tatemasu",
-      english: "make green tea",
-    },
-    { japanese: "さきに", romaji: "saki ni", english: "first, before" },
-    {
-      japanese: "のせます",
-      romaji: "nosemasu",
-      english: "place on, load onto",
+      "japanese": "ほそい",
+      "kanji": "細い",
+      "romaji": "hosoi",
+      "english": "thin"
     },
     {
-      japanese: "これでいいですか",
-      romaji: "kore de ii desu ka",
-      english: "Is this all right?",
-    },
-    { japanese: "にがい", romaji: "nigai", english: "bitter" },
-
-    {
-      japanese: "おやこどんぶり",
-      romaji: "oyako donburi",
-      english: "chicken and egg rice bowl",
-    },
-    { japanese: "ざいりょう", romaji: "zairyou", english: "ingredient" },
-    { japanese: "いちぶん", romaji: "ichibun", english: "one portion" },
-    { japanese: "とりにく", romaji: "toriniku", english: "chicken meat" },
-    { japanese: "〜グラム", romaji: "~ guramu", english: "~ gram" },
-    {
-      japanese: "いっこ",
-      romaji: "ikko",
-      english: "one piece, one item",
-    },
-    { japanese: "たまねぎ", romaji: "tamanegi", english: "onion" },
-    {
-      japanese: "よんぶんのいち",
-      romaji: "yonbun no ichi",
-      english: "one fourth",
+      "japanese": "ふとい",
+      "kanji": "太い",
+      "romaji": "futoi",
+      "english": "thick"
     },
     {
-      japanese: "ちょうみりょう",
-      romaji: "choumiryou",
-      english: "seasoning",
+      "japanese": "ぼんおどり",
+      "kanji": "盆踊り",
+      "romaji": "bon odori",
+      "english": "Bon Festival dance"
     },
-    { japanese: "なべ", romaji: "nabe", english: "pot, pan" },
-    { japanese: "ひ", romaji: "hi", english: "fire, heat" },
     {
-      japanese: "ひにかけます",
-      romaji: "hi ni kakemasu",
-      english: "put on the stove",
+      "japanese": "スポーツクラブ",
+      "kanji": "スポーツクラブ",
+      "romaji": "supootsu kurabu",
+      "english": "sports club"
     },
-    { japanese: "にます", romaji: "nimasu", english: "cook, boil" },
     {
-      japanese: "にえます",
-      romaji: "niemasu",
-      english: "be cooked, be boiled",
+      "japanese": "かぐ",
+      "kanji": "家具",
+      "romaji": "kagu",
+      "english": "furniture"
     },
-    { japanese: "どんぶり", romaji: "donburi", english: "ceramic bowl" },
+    {
+      "japanese": "キー",
+      "kanji": "キー",
+      "romaji": "kii",
+      "english": "key"
+    },
+    {
+      "japanese": "シートベルト",
+      "kanji": "シートベルト",
+      "romaji": "shiito beruto",
+      "english": "seat belt"
+    },
+    {
+      "japanese": "せつめいしょ",
+      "kanji": "説明書",
+      "romaji": "setsumeisho",
+      "english": "instruction book"
+    },
+    {
+      "japanese": "ず",
+      "kanji": "図",
+      "romaji": "zu",
+      "english": "figure, drawing"
+    },
+    {
+      "japanese": "せん",
+      "kanji": "線",
+      "romaji": "sen",
+      "english": "line"
+    },
+    {
+      "japanese": "やじるし",
+      "kanji": "矢印",
+      "romaji": "yajirushi",
+      "english": "arrow"
+    },
+    {
+      "japanese": "くろ",
+      "kanji": "黒",
+      "romaji": "kuro",
+      "english": "black"
+    },
+    {
+      "japanese": "しろ",
+      "kanji": "白",
+      "romaji": "shiro",
+      "english": "white"
+    },
+    {
+      "japanese": "あか",
+      "kanji": "赤",
+      "romaji": "aka",
+      "english": "red"
+    },
+    {
+      "japanese": "あお",
+      "kanji": "青",
+      "romaji": "ao",
+      "english": "blue"
+    },
+    {
+      "japanese": "こん",
+      "kanji": "紺",
+      "romaji": "kon",
+      "english": "navy blue"
+    },
+    {
+      "japanese": "きいろ",
+      "kanji": "黄色",
+      "romaji": "kiiro",
+      "english": "yellow"
+    },
+    {
+      "japanese": "ちゃいろ",
+      "kanji": "茶色",
+      "romaji": "chairo",
+      "english": "brown"
+    },
+    {
+      "japanese": "しょうゆ",
+      "kanji": "醤油",
+      "romaji": "shouyu",
+      "english": "soy sauce"
+    },
+    {
+      "japanese": "ソース",
+      "kanji": "ソース",
+      "romaji": "soosu",
+      "english": "sauce"
+    },
+    {
+      "japanese": "〜か〜",
+      "kanji": "〜か〜",
+      "romaji": "~ ka ~",
+      "english": "~ or ~"
+    },
+    {
+      "japanese": "ゆうべ",
+      "kanji": "夕べ",
+      "romaji": "yuube",
+      "english": "last night"
+    },
+    {
+      "japanese": "さっき",
+      "kanji": "先",
+      "romaji": "sakki",
+      "english": "a short while ago"
+    },
+    {
+      "japanese": "さどう",
+      "kanji": "茶道",
+      "romaji": "sadou",
+      "english": "tea ceremony"
+    },
+    {
+      "japanese": "おちゃをたてます",
+      "kanji": "お茶を立てます",
+      "romaji": "ocha o tatemasu",
+      "english": "make green tea"
+    },
+    {
+      "japanese": "さきに",
+      "kanji": "先に",
+      "romaji": "saki ni",
+      "english": "first, before"
+    },
+    {
+      "japanese": "のせます",
+      "kanji": "乗せます",
+      "romaji": "nosemasu",
+      "english": "place on, load onto"
+    },
+    {
+      "japanese": "これでいいですか",
+      "kanji": "此れ",
+      "romaji": "kore de ii desu ka",
+      "english": "Is this all right?"
+    },
+    {
+      "japanese": "にがい",
+      "kanji": "苦い",
+      "romaji": "nigai",
+      "english": "bitter"
+    },
+    {
+      "japanese": "おやこどんぶり",
+      "kanji": "親子丼",
+      "romaji": "oyako donburi",
+      "english": "chicken and egg rice bowl"
+    },
+    {
+      "japanese": "ざいりょう",
+      "kanji": "材料",
+      "romaji": "zairyou",
+      "english": "ingredient"
+    },
+    {
+      "japanese": "いちぶん",
+      "kanji": "一文",
+      "romaji": "ichibun",
+      "english": "one portion"
+    },
+    {
+      "japanese": "とりにく",
+      "kanji": "鶏肉",
+      "romaji": "toriniku",
+      "english": "chicken meat"
+    },
+    {
+      "japanese": "〜グラム",
+      "kanji": "〜グラム",
+      "romaji": "~ guramu",
+      "english": "~ gram"
+    },
+    {
+      "japanese": "いっこ",
+      "kanji": "一個",
+      "romaji": "ikko",
+      "english": "one piece, one item"
+    },
+    {
+      "japanese": "たまねぎ",
+      "kanji": "玉ねぎ",
+      "romaji": "tamanegi",
+      "english": "onion"
+    },
+    {
+      "japanese": "よんぶんのいち",
+      "kanji": "四分の一",
+      "romaji": "yonbun no ichi",
+      "english": "one fourth"
+    },
+    {
+      "japanese": "ちょうみりょう",
+      "kanji": "調味料",
+      "romaji": "choumiryou",
+      "english": "seasoning"
+    },
+    {
+      "japanese": "なべ",
+      "kanji": "鍋",
+      "romaji": "nabe",
+      "english": "pot, pan"
+    },
+    {
+      "japanese": "ひ",
+      "kanji": "火",
+      "romaji": "hi",
+      "english": "fire, heat"
+    },
+    {
+      "japanese": "ひにかけます",
+      "kanji": "火",
+      "romaji": "hi ni kakemasu",
+      "english": "put on the stove"
+    },
+    {
+      "japanese": "にます",
+      "kanji": "二",
+      "romaji": "nimasu",
+      "english": "cook, boil"
+    },
+    {
+      "japanese": "にえます",
+      "kanji": "煮えます",
+      "romaji": "niemasu",
+      "english": "be cooked, be boiled"
+    },
+    {
+      "japanese": "どんぶり",
+      "kanji": "丼",
+      "romaji": "donburi",
+      "english": "ceramic bowl"
+    }
   ],
-
-  35: [
-    { japanese: "さきます", romaji: "sakimasu", english: "bloom" },
-    { japanese: "かわります", romaji: "kawarimasu", english: "change" },
+  "35": [
     {
-      japanese: "こまります",
-      romaji: "komarimasu",
-      english: "be in trouble, have a problem",
+      "japanese": "さきます",
+      "kanji": "咲きます",
+      "romaji": "sakimasu",
+      "english": "bloom"
     },
     {
-      japanese: "つけます",
-      romaji: "tsukemasu",
-      english: "draw, mark with a circle",
-    },
-    { japanese: "ひろいます", romaji: "hiroimasu", english: "pick up" },
-    {
-      japanese: "かかります",
-      romaji: "kakarimasu",
-      english: "get through, have a phone call",
-    },
-
-    { japanese: "らく", romaji: "raku", english: "comfortable, easy" },
-    {
-      japanese: "ただしい",
-      romaji: "tadashii",
-      english: "correct, right",
+      "japanese": "かわります",
+      "kanji": "変わります",
+      "romaji": "kawarimasu",
+      "english": "change"
     },
     {
-      japanese: "めずらしい",
-      romaji: "mezurashii",
-      english: "rare, uncommon",
-    },
-
-    { japanese: "かた", romaji: "kata", english: "person (polite)" },
-
-    {
-      japanese: "むこう",
-      romaji: "mukou",
-      english: "over there, the other side",
-    },
-    { japanese: "しま", romaji: "shima", english: "island" },
-    { japanese: "むら", romaji: "mura", english: "village" },
-    { japanese: "みなと", romaji: "minato", english: "port, harbor" },
-    {
-      japanese: "きんじょ",
-      romaji: "kinjo",
-      english: "neighborhood, vicinity",
-    },
-    { japanese: "おくじょう", romaji: "okujou", english: "rooftop" },
-    { japanese: "かいがい", romaji: "kaigai", english: "overseas" },
-
-    {
-      japanese: "やまのぼり",
-      romaji: "yamanobori",
-      english: "mountain climbing",
-    },
-    { japanese: "ハイキング", romaji: "haikingu", english: "hiking" },
-
-    {
-      japanese: "きかい",
-      romaji: "kikai",
-      english: "chance, opportunity",
-    },
-    { japanese: "きょか", romaji: "kyoka", english: "permission" },
-    { japanese: "まる", romaji: "maru", english: "circle" },
-    { japanese: "そうさ", romaji: "sousa", english: "operation" },
-    { japanese: "ほうほう", romaji: "houhou", english: "method" },
-
-    {
-      japanese: "せつび",
-      romaji: "setsubi",
-      english: "equipment, facilities",
-    },
-    { japanese: "カーテン", romaji: "kaaten", english: "curtain" },
-    { japanese: "ひも", romaji: "himo", english: "string" },
-    { japanese: "ふた", romaji: "futa", english: "lid, cover, cap" },
-    { japanese: "は", romaji: "ha", english: "leaf" },
-    { japanese: "きょく", romaji: "kyoku", english: "piece of music" },
-    {
-      japanese: "たのしみ",
-      romaji: "tanoshimi",
-      english: "pleasure, enjoyment, expectation",
-    },
-
-    { japanese: "もっと", romaji: "motto", english: "more" },
-    { japanese: "はじめに", romaji: "hajime ni", english: "first" },
-
-    {
-      japanese: "これでおわります",
-      romaji: "kore de owarimasu",
-      english: "We'll finish now",
-    },
-
-    { japanese: "それなら", romaji: "sorenara", english: "in that case" },
-    {
-      japanese: "やこうバス",
-      romaji: "yakou basu",
-      english: "night bus",
+      "japanese": "こまります",
+      "kanji": "困ります",
+      "romaji": "komarimasu",
+      "english": "be in trouble, have a problem"
     },
     {
-      japanese: "りょこうしゃ",
-      romaji: "ryokousha",
-      english: "travel agency",
-    },
-    { japanese: "くわしい", romaji: "kuwashii", english: "detailed" },
-    {
-      japanese: "スキーじょう",
-      romaji: "sukii jou",
-      english: "ski resort",
-    },
-
-    { japanese: "あか", romaji: "aka", english: "red" },
-    {
-      japanese: "まじわります",
-      romaji: "majiwarimasu",
-      english: "keep company with",
-    },
-    { japanese: "ことわざ", romaji: "kotowaza", english: "proverb" },
-    {
-      japanese: "なかよくします",
-      romaji: "nakayoku shimasu",
-      english: "be on good terms with",
+      "japanese": "つけます",
+      "kanji": "付けます",
+      "romaji": "tsukemasu",
+      "english": "draw, mark with a circle"
     },
     {
-      japanese: "ひつよう",
-      romaji: "hitsuyou",
-      english: "necessary, essential",
+      "japanese": "ひろいます",
+      "kanji": "疲労",
+      "romaji": "hiroimasu",
+      "english": "pick up"
     },
+    {
+      "japanese": "かかります",
+      "kanji": "掛かります",
+      "romaji": "kakarimasu",
+      "english": "get through, have a phone call"
+    },
+    {
+      "japanese": "らく",
+      "kanji": "楽",
+      "romaji": "raku",
+      "english": "comfortable, easy"
+    },
+    {
+      "japanese": "ただしい",
+      "kanji": "正しい",
+      "romaji": "tadashii",
+      "english": "correct, right"
+    },
+    {
+      "japanese": "めずらしい",
+      "kanji": "珍しい",
+      "romaji": "mezurashii",
+      "english": "rare, uncommon"
+    },
+    {
+      "japanese": "かた",
+      "kanji": "肩",
+      "romaji": "kata",
+      "english": "person (polite)"
+    },
+    {
+      "japanese": "むこう",
+      "kanji": "向こう",
+      "romaji": "mukou",
+      "english": "over there, the other side"
+    },
+    {
+      "japanese": "しま",
+      "kanji": "島",
+      "romaji": "shima",
+      "english": "island"
+    },
+    {
+      "japanese": "むら",
+      "kanji": "村",
+      "romaji": "mura",
+      "english": "village"
+    },
+    {
+      "japanese": "みなと",
+      "kanji": "港",
+      "romaji": "minato",
+      "english": "port, harbor"
+    },
+    {
+      "japanese": "きんじょ",
+      "kanji": "近所",
+      "romaji": "kinjo",
+      "english": "neighborhood, vicinity"
+    },
+    {
+      "japanese": "おくじょう",
+      "kanji": "屋上",
+      "romaji": "okujou",
+      "english": "rooftop"
+    },
+    {
+      "japanese": "かいがい",
+      "kanji": "海外",
+      "romaji": "kaigai",
+      "english": "overseas"
+    },
+    {
+      "japanese": "やまのぼり",
+      "kanji": "山登り",
+      "romaji": "yamanobori",
+      "english": "mountain climbing"
+    },
+    {
+      "japanese": "ハイキング",
+      "kanji": "ハイキング",
+      "romaji": "haikingu",
+      "english": "hiking"
+    },
+    {
+      "japanese": "きかい",
+      "kanji": "機械",
+      "romaji": "kikai",
+      "english": "chance, opportunity"
+    },
+    {
+      "japanese": "きょか",
+      "kanji": "許可",
+      "romaji": "kyoka",
+      "english": "permission"
+    },
+    {
+      "japanese": "まる",
+      "kanji": "丸",
+      "romaji": "maru",
+      "english": "circle"
+    },
+    {
+      "japanese": "そうさ",
+      "kanji": "操作",
+      "romaji": "sousa",
+      "english": "operation"
+    },
+    {
+      "japanese": "ほうほう",
+      "kanji": "方法",
+      "romaji": "houhou",
+      "english": "method"
+    },
+    {
+      "japanese": "せつび",
+      "kanji": "設備",
+      "romaji": "setsubi",
+      "english": "equipment, facilities"
+    },
+    {
+      "japanese": "カーテン",
+      "kanji": "カーテン",
+      "romaji": "kaaten",
+      "english": "curtain"
+    },
+    {
+      "japanese": "ひも",
+      "kanji": "紐",
+      "romaji": "himo",
+      "english": "string"
+    },
+    {
+      "japanese": "ふた",
+      "kanji": "蓋",
+      "romaji": "futa",
+      "english": "lid, cover, cap"
+    },
+    {
+      "japanese": "は",
+      "kanji": "葉",
+      "romaji": "ha",
+      "english": "leaf"
+    },
+    {
+      "japanese": "きょく",
+      "kanji": "曲",
+      "romaji": "kyoku",
+      "english": "piece of music"
+    },
+    {
+      "japanese": "たのしみ",
+      "kanji": "楽しみ",
+      "romaji": "tanoshimi",
+      "english": "pleasure, enjoyment, expectation"
+    },
+    {
+      "japanese": "もっと",
+      "kanji": "もっと",
+      "romaji": "motto",
+      "english": "more"
+    },
+    {
+      "japanese": "はじめに",
+      "kanji": "初めに",
+      "romaji": "hajime ni",
+      "english": "first"
+    },
+    {
+      "japanese": "これでおわります",
+      "kanji": "此れ",
+      "romaji": "kore de owarimasu",
+      "english": "We'll finish now"
+    },
+    {
+      "japanese": "それなら",
+      "kanji": "其れなら",
+      "romaji": "sorenara",
+      "english": "in that case"
+    },
+    {
+      "japanese": "やこうバス",
+      "kanji": "夜行バス",
+      "romaji": "yakou basu",
+      "english": "night bus"
+    },
+    {
+      "japanese": "りょこうしゃ",
+      "kanji": "旅行会社",
+      "romaji": "ryokousha",
+      "english": "travel agency"
+    },
+    {
+      "japanese": "くわしい",
+      "kanji": "詳しい",
+      "romaji": "kuwashii",
+      "english": "detailed"
+    },
+    {
+      "japanese": "スキーじょう",
+      "kanji": "スキー場",
+      "romaji": "sukii jou",
+      "english": "ski resort"
+    },
+    {
+      "japanese": "あか",
+      "kanji": "赤",
+      "romaji": "aka",
+      "english": "red"
+    },
+    {
+      "japanese": "まじわります",
+      "kanji": "交わります",
+      "romaji": "majiwarimasu",
+      "english": "keep company with"
+    },
+    {
+      "japanese": "ことわざ",
+      "kanji": "諺",
+      "romaji": "kotowaza",
+      "english": "proverb"
+    },
+    {
+      "japanese": "なかよくします",
+      "kanji": "仲良きますします",
+      "romaji": "nakayoku shimasu",
+      "english": "be on good terms with"
+    },
+    {
+      "japanese": "ひつよう",
+      "kanji": "必要",
+      "romaji": "hitsuyou",
+      "english": "necessary, essential"
+    }
   ],
-  36: [
+  "36": [
     {
-      japanese: "とどきます",
-      romaji: "todokimasu",
-      english: "be delivered",
-    },
-    { japanese: "でます", romaji: "demasu", english: "participate" },
-    { japanese: "うちます", romaji: "uchimasu", english: "type" },
-    {
-      japanese: "ちょきんします",
-      romaji: "chokin shimasu",
-      english: "save money",
-    },
-    { japanese: "ふとります", romaji: "futorimasu", english: "get fat" },
-    {
-      japanese: "やせます",
-      romaji: "yasemasu",
-      english: "get slim, lose weight",
+      "japanese": "とどきます",
+      "kanji": "届きます",
+      "romaji": "todokimasu",
+      "english": "be delivered"
     },
     {
-      japanese: "すぎます",
-      romaji: "sugimasu",
-      english: "pass, go beyond",
+      "japanese": "でます",
+      "kanji": "打",
+      "romaji": "demasu",
+      "english": "participate"
     },
     {
-      japanese: "なれます",
-      romaji: "naremasu",
-      english: "get accustomed to",
-    },
-
-    {
-      japanese: "かたい",
-      romaji: "katai",
-      english: "hard, tough, solid",
+      "japanese": "うちます",
+      "kanji": "打ちます",
+      "romaji": "uchimasu",
+      "english": "type"
     },
     {
-      japanese: "やわらかい",
-      romaji: "yawarakai",
-      english: "soft, tender",
-    },
-
-    { japanese: "でんし〜", romaji: "denshi~", english: "electronic ~" },
-    { japanese: "けいたい〜", romaji: "keitai~", english: "portable ~" },
-
-    { japanese: "こうじょう", romaji: "koujou", english: "factory" },
-    { japanese: "けんこう", romaji: "kenkou", english: "health" },
-    { japanese: "けんどう", romaji: "kendou", english: "kendo" },
-
-    { japanese: "まいしゅう", romaji: "maishuu", english: "every week" },
-    { japanese: "まいつき", romaji: "maitsuki", english: "every month" },
-    { japanese: "まいとし", romaji: "maitoshi", english: "every year" },
-
-    { japanese: "やっと", romaji: "yatto", english: "finally" },
-    { japanese: "かなり", romaji: "kanari", english: "fairly" },
-    {
-      japanese: "かならず",
-      romaji: "kanarazu",
-      english: "without fail, by any means",
+      "japanese": "ちょきんします",
+      "kanji": "貯金します",
+      "romaji": "chokin shimasu",
+      "english": "save money"
     },
     {
-      japanese: "ぜったいに",
-      romaji: "zettai ni",
-      english: "absolutely",
+      "japanese": "ふとります",
+      "kanji": "太ります",
+      "romaji": "futorimasu",
+      "english": "get fat"
     },
     {
-      japanese: "じょうずに",
-      romaji: "jouzu ni",
-      english: "well, skillfully",
+      "japanese": "やせます",
+      "kanji": "痩せます",
+      "romaji": "yasemasu",
+      "english": "get slim, lose weight"
     },
     {
-      japanese: "できるだけ",
-      romaji: "dekiru dake",
-      english: "as much as possible",
-    },
-    { japanese: "このごろ", romaji: "kono goro", english: "these days" },
-
-    { japanese: "〜ずつ", romaji: "~ zutsu", english: "~ each, per" },
-    {
-      japanese: "そのほうが〜",
-      romaji: "sono hou ga ~",
-      english: "that is more ~",
-    },
-
-    {
-      japanese: "おきゃくさま",
-      romaji: "okyakusama",
-      english: "guest, customer",
-    },
-    { japanese: "とくべつ", romaji: "tokubetsu", english: "special" },
-    {
-      japanese: "していらっしゃいます",
-      romaji: "shite irasshaimasu",
-      english: "be doing (respectful)",
-    },
-    { japanese: "すいえい", romaji: "suiei", english: "swimming" },
-    {
-      japanese: "〜とか、〜とか",
-      romaji: "~ toka, ~ toka",
-      english: "~, ~, and so on",
-    },
-    { japanese: "タンゴ", romaji: "tango", english: "tango" },
-    {
-      japanese: "チャレンジします",
-      romaji: "charenji shimasu",
-      english: "challenge, try",
+      "japanese": "すぎます",
+      "kanji": "過ぎます",
+      "romaji": "sugimasu",
+      "english": "pass, go beyond"
     },
     {
-      japanese: "きもち",
-      romaji: "kimochi",
-      english: "feeling, enthusiasm",
-    },
-
-    {
-      japanese: "のりもの",
-      romaji: "norimono",
-      english: "vehicle, means of transportation",
-    },
-    { japanese: "れきし", romaji: "rekishi", english: "history" },
-    { japanese: "〜せいき", romaji: "~ seiki", english: "~th century" },
-    { japanese: "とおく", romaji: "tooku", english: "far, remote place" },
-    { japanese: "きしゃ", romaji: "kisha", english: "locomotive" },
-    { japanese: "きせん", romaji: "kisen", english: "steam boat" },
-    {
-      japanese: "おおぜいの〜",
-      romaji: "oozei no ~",
-      english: "many people",
+      "japanese": "なれます",
+      "kanji": "慣れます",
+      "romaji": "naremasu",
+      "english": "get accustomed to"
     },
     {
-      japanese: "はこびます",
-      romaji: "hakobimasu",
-      english: "carry, transport",
+      "japanese": "かたい",
+      "kanji": "硬い",
+      "romaji": "katai",
+      "english": "hard, tough, solid"
     },
-    { japanese: "とびます", romaji: "tobimasu", english: "fly" },
-    { japanese: "あんぜん", romaji: "anzen", english: "safe" },
-    { japanese: "うちゅう", romaji: "uchuu", english: "space, universe" },
-    { japanese: "ちきゅう", romaji: "chikyuu", english: "earth" },
+    {
+      "japanese": "やわらかい",
+      "kanji": "柔らかい",
+      "romaji": "yawarakai",
+      "english": "soft, tender"
+    },
+    {
+      "japanese": "でんし〜",
+      "kanji": "電子",
+      "romaji": "denshi~",
+      "english": "electronic ~"
+    },
+    {
+      "japanese": "けいたい〜",
+      "kanji": "形態",
+      "romaji": "keitai~",
+      "english": "portable ~"
+    },
+    {
+      "japanese": "こうじょう",
+      "kanji": "工場",
+      "romaji": "koujou",
+      "english": "factory"
+    },
+    {
+      "japanese": "けんこう",
+      "kanji": "健康",
+      "romaji": "kenkou",
+      "english": "health"
+    },
+    {
+      "japanese": "けんどう",
+      "kanji": "剣道",
+      "romaji": "kendou",
+      "english": "kendo"
+    },
+    {
+      "japanese": "まいしゅう",
+      "kanji": "毎週",
+      "romaji": "maishuu",
+      "english": "every week"
+    },
+    {
+      "japanese": "まいつき",
+      "kanji": "毎月",
+      "romaji": "maitsuki",
+      "english": "every month"
+    },
+    {
+      "japanese": "まいとし",
+      "kanji": "毎年",
+      "romaji": "maitoshi",
+      "english": "every year"
+    },
+    {
+      "japanese": "やっと",
+      "kanji": "漸と",
+      "romaji": "yatto",
+      "english": "finally"
+    },
+    {
+      "japanese": "かなり",
+      "kanji": "可也",
+      "romaji": "kanari",
+      "english": "fairly"
+    },
+    {
+      "japanese": "かならず",
+      "kanji": "必ず",
+      "romaji": "kanarazu",
+      "english": "without fail, by any means"
+    },
+    {
+      "japanese": "ぜったいに",
+      "kanji": "絶対に",
+      "romaji": "zettai ni",
+      "english": "absolutely"
+    },
+    {
+      "japanese": "じょうずに",
+      "kanji": "上手",
+      "romaji": "jouzu ni",
+      "english": "well, skillfully"
+    },
+    {
+      "japanese": "できるだけ",
+      "kanji": "出来るだけ",
+      "romaji": "dekiru dake",
+      "english": "as much as possible"
+    },
+    {
+      "japanese": "このごろ",
+      "kanji": "この頃",
+      "romaji": "kono goro",
+      "english": "these days"
+    },
+    {
+      "japanese": "〜ずつ",
+      "kanji": "〜ずつ",
+      "romaji": "~ zutsu",
+      "english": "~ each, per"
+    },
+    {
+      "japanese": "そのほうが〜",
+      "kanji": "其の",
+      "romaji": "sono hou ga ~",
+      "english": "that is more ~"
+    },
+    {
+      "japanese": "おきゃくさま",
+      "kanji": "お客様",
+      "romaji": "okyakusama",
+      "english": "guest, customer"
+    },
+    {
+      "japanese": "とくべつ",
+      "kanji": "特別",
+      "romaji": "tokubetsu",
+      "english": "special"
+    },
+    {
+      "japanese": "していらっしゃいます",
+      "kanji": "仕手",
+      "romaji": "shite irasshaimasu",
+      "english": "be doing (respectful)"
+    },
+    {
+      "japanese": "すいえい",
+      "kanji": "水泳",
+      "romaji": "suiei",
+      "english": "swimming"
+    },
+    {
+      "japanese": "〜とか、〜とか",
+      "kanji": "〜とか、〜とか",
+      "romaji": "~ toka, ~ toka",
+      "english": "~, ~, and so on"
+    },
+    {
+      "japanese": "タンゴ",
+      "kanji": "タンゴ",
+      "romaji": "tango",
+      "english": "tango"
+    },
+    {
+      "japanese": "チャレンジします",
+      "kanji": "チャレンジします",
+      "romaji": "charenji shimasu",
+      "english": "challenge, try"
+    },
+    {
+      "japanese": "きもち",
+      "kanji": "気持ち",
+      "romaji": "kimochi",
+      "english": "feeling, enthusiasm"
+    },
+    {
+      "japanese": "のりもの",
+      "kanji": "乗り物",
+      "romaji": "norimono",
+      "english": "vehicle, means of transportation"
+    },
+    {
+      "japanese": "れきし",
+      "kanji": "歴史",
+      "romaji": "rekishi",
+      "english": "history"
+    },
+    {
+      "japanese": "〜せいき",
+      "kanji": "〜せいき",
+      "romaji": "~ seiki",
+      "english": "~th century"
+    },
+    {
+      "japanese": "とおく",
+      "kanji": "遠く",
+      "romaji": "tooku",
+      "english": "far, remote place"
+    },
+    {
+      "japanese": "きしゃ",
+      "kanji": "汽車",
+      "romaji": "kisha",
+      "english": "locomotive"
+    },
+    {
+      "japanese": "きせん",
+      "kanji": "汽船",
+      "romaji": "kisen",
+      "english": "steam boat"
+    },
+    {
+      "japanese": "おおぜいの〜",
+      "kanji": "大勢",
+      "romaji": "oozei no ~",
+      "english": "many people"
+    },
+    {
+      "japanese": "はこびます",
+      "kanji": "運びます",
+      "romaji": "hakobimasu",
+      "english": "carry, transport"
+    },
+    {
+      "japanese": "とびます",
+      "kanji": "飛びます",
+      "romaji": "tobimasu",
+      "english": "fly"
+    },
+    {
+      "japanese": "あんぜん",
+      "kanji": "安全",
+      "romaji": "anzen",
+      "english": "safe"
+    },
+    {
+      "japanese": "うちゅう",
+      "kanji": "宇宙",
+      "romaji": "uchuu",
+      "english": "space, universe"
+    },
+    {
+      "japanese": "ちきゅう",
+      "kanji": "地球",
+      "romaji": "chikyuu",
+      "english": "earth"
+    }
   ],
-  37: [
-    { japanese: "ほめます", romaji: "homemasu", english: "praise" },
-    { japanese: "しかります", romaji: "shikarimasu", english: "scold" },
+  "37": [
     {
-      japanese: "さそいます",
-      romaji: "sasoimasu",
-      english: "invite, ask someone to join",
+      "japanese": "ほめます",
+      "kanji": "褒めます",
+      "romaji": "homemasu",
+      "english": "praise"
     },
     {
-      japanese: "おこします",
-      romaji: "okoshimasu",
-      english: "wake someone up",
+      "japanese": "しかります",
+      "kanji": "叱ります",
+      "romaji": "shikarimasu",
+      "english": "scold"
     },
     {
-      japanese: "しょうたいします",
-      romaji: "shoutai shimasu",
-      english: "invite",
+      "japanese": "さそいます",
+      "kanji": "誘います",
+      "romaji": "sasoimasu",
+      "english": "invite, ask someone to join"
     },
     {
-      japanese: "たのみます",
-      romaji: "tanomimasu",
-      english: "ask, request",
+      "japanese": "おこします",
+      "kanji": "起こします",
+      "romaji": "okoshimasu",
+      "english": "wake someone up"
     },
     {
-      japanese: "ちゅういします",
-      romaji: "chuui shimasu",
-      english: "warn, advise",
-    },
-    { japanese: "とります", romaji: "torimasu", english: "rob, steal" },
-    { japanese: "ふみます", romaji: "fumimasu", english: "step on" },
-    {
-      japanese: "こわします",
-      romaji: "kowashimasu",
-      english: "break, destroy",
+      "japanese": "しょうたいします",
+      "kanji": "招待します",
+      "romaji": "shoutai shimasu",
+      "english": "invite"
     },
     {
-      japanese: "よごします",
-      romaji: "yogoshimasu",
-      english: "make dirty",
+      "japanese": "たのみます",
+      "kanji": "頼みます",
+      "romaji": "tanomimasu",
+      "english": "ask, request"
     },
     {
-      japanese: "おこないます",
-      romaji: "okonaimasu",
-      english: "carry out, practice",
+      "japanese": "ちゅういします",
+      "kanji": "注意します",
+      "romaji": "chuui shimasu",
+      "english": "warn, advise"
     },
     {
-      japanese: "ゆしゅつします",
-      romaji: "yushutsu shimasu",
-      english: "export",
+      "japanese": "とります",
+      "kanji": "撮ります",
+      "romaji": "torimasu",
+      "english": "rob, steal"
     },
     {
-      japanese: "ゆにゅうします",
-      romaji: "yunyuu shimasu",
-      english: "import",
+      "japanese": "ふみます",
+      "kanji": "踏みます",
+      "romaji": "fumimasu",
+      "english": "step on"
     },
     {
-      japanese: "ほんやくします",
-      romaji: "honyaku shimasu",
-      english: "translate",
+      "japanese": "こわします",
+      "kanji": "壊します",
+      "romaji": "kowashimasu",
+      "english": "break, destroy"
     },
     {
-      japanese: "はつめいします",
-      romaji: "hatsumei shimasu",
-      english: "invent",
+      "japanese": "よごします",
+      "kanji": "汚します",
+      "romaji": "yogoshimasu",
+      "english": "make dirty"
     },
     {
-      japanese: "はっけんします",
-      romaji: "hakken shimasu",
-      english: "discover",
+      "japanese": "おこないます",
+      "kanji": "行います",
+      "romaji": "okonaimasu",
+      "english": "carry out, practice"
     },
     {
-      japanese: "せっけいします",
-      romaji: "sekkei shimasu",
-      english: "design, plan",
-    },
-
-    { japanese: "こめ", romaji: "kome", english: "rice" },
-    { japanese: "むぎ", romaji: "mugi", english: "barley, wheat" },
-    { japanese: "せきゆ", romaji: "sekiyu", english: "oil, petroleum" },
-    {
-      japanese: "げんりょう",
-      romaji: "genryou",
-      english: "raw material",
-    },
-
-    { japanese: "デート", romaji: "deeto", english: "date" },
-
-    { japanese: "どろぼう", romaji: "dorobou", english: "thief, robber" },
-    { japanese: "けいかん", romaji: "keikan", english: "policeman" },
-    {
-      japanese: "けんちくか",
-      romaji: "kenchikuka",
-      english: "architect",
-    },
-    { japanese: "かがくしゃ", romaji: "kagakusha", english: "scientist" },
-
-    { japanese: "まんが", romaji: "manga", english: "cartoon, comic" },
-    {
-      japanese: "せかいじゅう",
-      romaji: "sekaijuu",
-      english: "all over the world",
-    },
-    { japanese: "〜じゅう", romaji: "~juu", english: "all over ~" },
-    { japanese: "〜によって", romaji: "~ ni yotte", english: "by ~" },
-    {
-      japanese: "よかったですね",
-      romaji: "yokatta desu ne",
-      english: "That's lucky, isn't it?",
-    },
-
-    {
-      japanese: "うめたてます",
-      romaji: "umetatemasu",
-      english: "reclaim land",
+      "japanese": "ゆしゅつします",
+      "kanji": "輸出します",
+      "romaji": "yushutsu shimasu",
+      "english": "export"
     },
     {
-      japanese: "ぎじゅつ",
-      romaji: "gijutsu",
-      english: "technology, technique",
-    },
-    { japanese: "とち", romaji: "tochi", english: "land" },
-    { japanese: "そうおん", romaji: "souon", english: "noise" },
-    { japanese: "りようします", romaji: "riyou shimasu", english: "use" },
-    { japanese: "アクセス", romaji: "akusesu", english: "access" },
-
-    { japanese: "いっせいき", romaji: "isseiki", english: "one century" },
-    { japanese: "ごうか", romaji: "gouka", english: "gorgeous" },
-    {
-      japanese: "ちょうこく",
-      romaji: "choukoku",
-      english: "engraving, carving, sculpture",
-    },
-    { japanese: "ねむります", romaji: "nemurimasu", english: "sleep" },
-    {
-      japanese: "ほります",
-      romaji: "horimasu",
-      english: "engrave, carve",
+      "japanese": "ゆにゅうします",
+      "kanji": "輸入します",
+      "romaji": "yunyuu shimasu",
+      "english": "import"
     },
     {
-      japanese: "なかま",
-      romaji: "nakama",
-      english: "colleague, friend",
+      "japanese": "ほんやくします",
+      "kanji": "翻訳します",
+      "romaji": "honyaku shimasu",
+      "english": "translate"
     },
-    { japanese: "そのあと", romaji: "sono ato", english: "after that" },
     {
-      japanese: "いっしょうけんめい",
-      romaji: "isshoukenmei",
-      english: "with all one's effort",
+      "japanese": "はつめいします",
+      "kanji": "発明します",
+      "romaji": "hatsumei shimasu",
+      "english": "invent"
     },
-    { japanese: "ねずみ", romaji: "nezumi", english: "mouse" },
     {
-      japanese: "いっぴきもいません",
-      romaji: "ippiki mo imasen",
-      english: "There is not a single one",
+      "japanese": "はっけんします",
+      "kanji": "発見します",
+      "romaji": "hakken shimasu",
+      "english": "discover"
     },
+    {
+      "japanese": "せっけいします",
+      "kanji": "設計します",
+      "romaji": "sekkei shimasu",
+      "english": "design, plan"
+    },
+    {
+      "japanese": "こめ",
+      "kanji": "米",
+      "romaji": "kome",
+      "english": "rice"
+    },
+    {
+      "japanese": "むぎ",
+      "kanji": "麦",
+      "romaji": "mugi",
+      "english": "barley, wheat"
+    },
+    {
+      "japanese": "せきゆ",
+      "kanji": "石油",
+      "romaji": "sekiyu",
+      "english": "oil, petroleum"
+    },
+    {
+      "japanese": "げんりょう",
+      "kanji": "原料",
+      "romaji": "genryou",
+      "english": "raw material"
+    },
+    {
+      "japanese": "デート",
+      "kanji": "デート",
+      "romaji": "deeto",
+      "english": "date"
+    },
+    {
+      "japanese": "どろぼう",
+      "kanji": "泥棒",
+      "romaji": "dorobou",
+      "english": "thief, robber"
+    },
+    {
+      "japanese": "けいかん",
+      "kanji": "警官",
+      "romaji": "keikan",
+      "english": "policeman"
+    },
+    {
+      "japanese": "けんちくか",
+      "kanji": "建築家",
+      "romaji": "kenchikuka",
+      "english": "architect"
+    },
+    {
+      "japanese": "かがくしゃ",
+      "kanji": "科学者",
+      "romaji": "kagakusha",
+      "english": "scientist"
+    },
+    {
+      "japanese": "まんが",
+      "kanji": "漫画",
+      "romaji": "manga",
+      "english": "cartoon, comic"
+    },
+    {
+      "japanese": "せかいじゅう",
+      "kanji": "世界中",
+      "romaji": "sekaijuu",
+      "english": "all over the world"
+    },
+    {
+      "japanese": "〜じゅう",
+      "kanji": "〜じゅう",
+      "romaji": "~juu",
+      "english": "all over ~"
+    },
+    {
+      "japanese": "〜によって",
+      "kanji": "〜によって",
+      "romaji": "~ ni yotte",
+      "english": "by ~"
+    },
+    {
+      "japanese": "よかったですね",
+      "kanji": "良い",
+      "romaji": "yokatta desu ne",
+      "english": "That's lucky, isn't it?"
+    },
+    {
+      "japanese": "うめたてます",
+      "kanji": "埋め立てます",
+      "romaji": "umetatemasu",
+      "english": "reclaim land"
+    },
+    {
+      "japanese": "ぎじゅつ",
+      "kanji": "技術",
+      "romaji": "gijutsu",
+      "english": "technology, technique"
+    },
+    {
+      "japanese": "とち",
+      "kanji": "土地",
+      "romaji": "tochi",
+      "english": "land"
+    },
+    {
+      "japanese": "そうおん",
+      "kanji": "騒音",
+      "romaji": "souon",
+      "english": "noise"
+    },
+    {
+      "japanese": "りようします",
+      "kanji": "利用します",
+      "romaji": "riyou shimasu",
+      "english": "use"
+    },
+    {
+      "japanese": "アクセス",
+      "kanji": "アクセス",
+      "romaji": "akusesu",
+      "english": "access"
+    },
+    {
+      "japanese": "いっせいき",
+      "kanji": "一世紀",
+      "romaji": "isseiki",
+      "english": "one century"
+    },
+    {
+      "japanese": "ごうか",
+      "kanji": "豪華",
+      "romaji": "gouka",
+      "english": "gorgeous"
+    },
+    {
+      "japanese": "ちょうこく",
+      "kanji": "彫刻",
+      "romaji": "choukoku",
+      "english": "engraving, carving, sculpture"
+    },
+    {
+      "japanese": "ねむります",
+      "kanji": "眠ります",
+      "romaji": "nemurimasu",
+      "english": "sleep"
+    },
+    {
+      "japanese": "ほります",
+      "kanji": "掘ります",
+      "romaji": "horimasu",
+      "english": "engrave, carve"
+    },
+    {
+      "japanese": "なかま",
+      "kanji": "仲間",
+      "romaji": "nakama",
+      "english": "colleague, friend"
+    },
+    {
+      "japanese": "そのあと",
+      "kanji": "その後",
+      "romaji": "sono ato",
+      "english": "after that"
+    },
+    {
+      "japanese": "いっしょうけんめい",
+      "kanji": "一生懸命",
+      "romaji": "isshoukenmei",
+      "english": "with all one's effort"
+    },
+    {
+      "japanese": "ねずみ",
+      "kanji": "鼠",
+      "romaji": "nezumi",
+      "english": "mouse"
+    },
+    {
+      "japanese": "いっぴきもいません",
+      "kanji": "一匕",
+      "romaji": "ippiki mo imasen",
+      "english": "There is not a single one"
+    }
   ],
-  38: [
+  "38": [
     {
-      japanese: "そだてます",
-      romaji: "sodatemasu",
-      english: "breed, bring up, raise",
+      "japanese": "そだてます",
+      "kanji": "育てます",
+      "romaji": "sodatemasu",
+      "english": "breed, bring up, raise"
     },
     {
-      japanese: "はこびます",
-      romaji: "hakobimasu",
-      english: "carry, transport",
+      "japanese": "はこびます",
+      "kanji": "運びます",
+      "romaji": "hakobimasu",
+      "english": "carry, transport"
     },
     {
-      japanese: "なくなります",
-      romaji: "nakunarimasu",
-      english: "pass away",
+      "japanese": "なくなります",
+      "kanji": "無くなります",
+      "romaji": "nakunarimasu",
+      "english": "pass away"
     },
     {
-      japanese: "にゅういんします",
-      romaji: "nyuuin shimasu",
-      english: "enter hospital, be hospitalized",
+      "japanese": "にゅういんします",
+      "kanji": "入院します",
+      "romaji": "nyuuin shimasu",
+      "english": "enter hospital, be hospitalized"
     },
     {
-      japanese: "たいいんします",
-      romaji: "taiin shimasu",
-      english: "leave hospital, be discharged",
+      "japanese": "たいいんします",
+      "kanji": "退院します",
+      "romaji": "taiin shimasu",
+      "english": "leave hospital, be discharged"
     },
     {
-      japanese: "いれます",
-      romaji: "iremasu",
-      english: "turn on (power switch)",
+      "japanese": "いれます",
+      "kanji": "入れます",
+      "romaji": "iremasu",
+      "english": "turn on (power switch)"
     },
     {
-      japanese: "きります",
-      romaji: "kirimasu",
-      english: "turn off (power switch)",
-    },
-    { japanese: "かけます", romaji: "kakemasu", english: "lock" },
-
-    {
-      japanese: "きもちがいい",
-      romaji: "kimochi ga ii",
-      english: "pleasant, agreeable",
+      "japanese": "きります",
+      "kanji": "着ります",
+      "romaji": "kirimasu",
+      "english": "turn off (power switch)"
     },
     {
-      japanese: "きもちがわるい",
-      romaji: "kimochi ga warui",
-      english: "unpleasant, disgusting",
-    },
-
-    { japanese: "おおきな", romaji: "ookina", english: "large" },
-    { japanese: "ちいさな", romaji: "chiisana", english: "small" },
-
-    { japanese: "あかちゃん", romaji: "akachan", english: "baby" },
-    {
-      japanese: "しょうがっこう",
-      romaji: "shougakkou",
-      english: "elementary school",
+      "japanese": "かけます",
+      "kanji": "掛けます",
+      "romaji": "kakemasu",
+      "english": "lock"
     },
     {
-      japanese: "ちゅうがっこう",
-      romaji: "chuugakkou",
-      english: "junior high school",
+      "japanese": "きもちがいい",
+      "kanji": "気持ちがいい",
+      "romaji": "kimochi ga ii",
+      "english": "pleasant, agreeable"
     },
     {
-      japanese: "えきまえ",
-      romaji: "ekimae",
-      english: "the area in front of the station",
+      "japanese": "きもちがわるい",
+      "kanji": "気持ちが悪い",
+      "romaji": "kimochi ga warui",
+      "english": "unpleasant, disgusting"
     },
     {
-      japanese: "かいがん",
-      romaji: "kaigan",
-      english: "seaside, seashore",
-    },
-
-    { japanese: "うそ", romaji: "uso", english: "lie, fib" },
-    {
-      japanese: "しょるい",
-      romaji: "shorui",
-      english: "document, papers",
-    },
-    { japanese: "でんげん", romaji: "dengen", english: "power switch" },
-    { japanese: "〜せい", romaji: "~sei", english: "made in ~" },
-
-    {
-      japanese: "あっ、いけない",
-      romaji: "a, ikenai",
-      english: "Oops! Oh no!",
+      "japanese": "おおきな",
+      "kanji": "大きな",
+      "romaji": "ookina",
+      "english": "large"
     },
     {
-      japanese: "おさきに",
-      romaji: "osaki ni",
-      english: "Excuse me (for leaving before you)",
+      "japanese": "ちいさな",
+      "kanji": "小さな",
+      "romaji": "chiisana",
+      "english": "small"
     },
     {
-      japanese: "しつれいします",
-      romaji: "shitsurei shimasu",
-      english: "Excuse me",
-    },
-
-    {
-      japanese: "かいらん",
-      romaji: "kairan",
-      english: "circular, sending round",
+      "japanese": "あかちゃん",
+      "kanji": "赤ちゃん",
+      "romaji": "akachan",
+      "english": "baby"
     },
     {
-      japanese: "けんきゅうしつ",
-      romaji: "kenkyuushitsu",
-      english: "study room, laboratory",
+      "japanese": "しょうがっこう",
+      "kanji": "小学校",
+      "romaji": "shougakkou",
+      "english": "elementary school"
     },
     {
-      japanese: "きちんと",
-      romaji: "kichinto",
-      english: "neatly, tidily",
+      "japanese": "ちゅうがっこう",
+      "kanji": "中学校",
+      "romaji": "chuugakkou",
+      "english": "junior high school"
     },
     {
-      japanese: "せいりします",
-      romaji: "seiri shimasu",
-      english: "put things in order, tidy up",
+      "japanese": "えきまえ",
+      "kanji": "駅前",
+      "romaji": "ekimae",
+      "english": "the area in front of the station"
     },
     {
-      japanese: "〜というほん",
-      romaji: "~ to iu hon",
-      english: "the book titled ~",
+      "japanese": "かいがん",
+      "kanji": "海岸",
+      "romaji": "kaigan",
+      "english": "seaside, seashore"
     },
     {
-      japanese: "いっさつ",
-      romaji: "issatsu",
-      english: "counter for books",
-    },
-    { japanese: "はんこ", romaji: "hanko", english: "seal, stamp" },
-    { japanese: "おします", romaji: "oshimasu", english: "affix a seal" },
-
-    { japanese: "ふたご", romaji: "futago", english: "twins" },
-    { japanese: "しまい", romaji: "shimai", english: "sisters" },
-    {
-      japanese: "ごねんせい",
-      romaji: "gonensei",
-      english: "fifth grade, fifth year",
+      "japanese": "うそ",
+      "kanji": "嘘",
+      "romaji": "uso",
+      "english": "lie, fib"
     },
     {
-      japanese: "にています",
-      romaji: "niteimasu",
-      english: "resemble, be like",
+      "japanese": "しょるい",
+      "kanji": "書類",
+      "romaji": "shorui",
+      "english": "document, papers"
     },
     {
-      japanese: "せいかく",
-      romaji: "seikaku",
-      english: "character, personality",
-    },
-    { japanese: "おとなしい", romaji: "otonashii", english: "quiet" },
-    {
-      japanese: "せわをします",
-      romaji: "sewa o shimasu",
-      english: "take care of",
+      "japanese": "でんげん",
+      "kanji": "電源スイッチ",
+      "romaji": "dengen",
+      "english": "power switch"
     },
     {
-      japanese: "じかんがたちます",
-      romaji: "jikan ga tachimasu",
-      english: "time passes by",
+      "japanese": "〜せい",
+      "kanji": "〜せい",
+      "romaji": "~sei",
+      "english": "made in ~"
     },
     {
-      japanese: "だいすき",
-      romaji: "daisuki",
-      english: "like very much",
-    },
-    { japanese: "いってん", romaji: "itten", english: "one point" },
-    { japanese: "クラス", romaji: "kurasu", english: "class" },
-    {
-      japanese: "けんかします",
-      romaji: "kenka shimasu",
-      english: "quarrel, fight",
+      "japanese": "あっ、いけない",
+      "kanji": "暖かい",
+      "romaji": "a, ikenai",
+      "english": "Oops! Oh no!"
     },
     {
-      japanese: "ふしぎ",
-      romaji: "fushigi",
-      english: "mysterious, strange",
+      "japanese": "おさきに",
+      "kanji": "お先に",
+      "romaji": "osaki ni",
+      "english": "Excuse me (for leaving before you)"
     },
+    {
+      "japanese": "しつれいします",
+      "kanji": "失礼します",
+      "romaji": "shitsurei shimasu",
+      "english": "Excuse me"
+    },
+    {
+      "japanese": "かいらん",
+      "kanji": "回覧",
+      "romaji": "kairan",
+      "english": "circular, sending round"
+    },
+    {
+      "japanese": "けんきゅうしつ",
+      "kanji": "研究室",
+      "romaji": "kenkyuushitsu",
+      "english": "study room, laboratory"
+    },
+    {
+      "japanese": "きちんと",
+      "kanji": "きちんと",
+      "romaji": "kichinto",
+      "english": "neatly, tidily"
+    },
+    {
+      "japanese": "せいりします",
+      "kanji": "整理します",
+      "romaji": "seiri shimasu",
+      "english": "put things in order, tidy up"
+    },
+    {
+      "japanese": "〜というほん",
+      "kanji": "〜というほん",
+      "romaji": "~ to iu hon",
+      "english": "the book titled ~"
+    },
+    {
+      "japanese": "いっさつ",
+      "kanji": "一冊",
+      "romaji": "issatsu",
+      "english": "counter for books"
+    },
+    {
+      "japanese": "はんこ",
+      "kanji": "判子",
+      "romaji": "hanko",
+      "english": "seal, stamp"
+    },
+    {
+      "japanese": "おします",
+      "kanji": "押します",
+      "romaji": "oshimasu",
+      "english": "affix a seal"
+    },
+    {
+      "japanese": "ふたご",
+      "kanji": "双子",
+      "romaji": "futago",
+      "english": "twins"
+    },
+    {
+      "japanese": "しまい",
+      "kanji": "姉妹",
+      "romaji": "shimai",
+      "english": "sisters"
+    },
+    {
+      "japanese": "ごねんせい",
+      "kanji": "五",
+      "romaji": "gonensei",
+      "english": "fifth grade, fifth year"
+    },
+    {
+      "japanese": "にています",
+      "kanji": "煮ます",
+      "romaji": "niteimasu",
+      "english": "resemble, be like"
+    },
+    {
+      "japanese": "せいかく",
+      "kanji": "性格",
+      "romaji": "seikaku",
+      "english": "character, personality"
+    },
+    {
+      "japanese": "おとなしい",
+      "kanji": "大人しい",
+      "romaji": "otonashii",
+      "english": "quiet"
+    },
+    {
+      "japanese": "せわをします",
+      "kanji": "世話します",
+      "romaji": "sewa o shimasu",
+      "english": "take care of"
+    },
+    {
+      "japanese": "じかんがたちます",
+      "kanji": "時間",
+      "romaji": "jikan ga tachimasu",
+      "english": "time passes by"
+    },
+    {
+      "japanese": "だいすき",
+      "kanji": "大好き",
+      "romaji": "daisuki",
+      "english": "like very much"
+    },
+    {
+      "japanese": "いってん",
+      "kanji": "一点",
+      "romaji": "itten",
+      "english": "one point"
+    },
+    {
+      "japanese": "クラス",
+      "kanji": "クラス",
+      "romaji": "kurasu",
+      "english": "class"
+    },
+    {
+      "japanese": "けんかします",
+      "kanji": "喧嘩するほど仲がいいします",
+      "romaji": "kenka shimasu",
+      "english": "quarrel, fight"
+    },
+    {
+      "japanese": "ふしぎ",
+      "kanji": "不思議",
+      "romaji": "fushigi",
+      "english": "mysterious, strange"
+    }
   ],
-  39: [
+  "39": [
     {
-      japanese: "こたえます",
-      romaji: "kotaemasu",
-      english: "answer (a question)",
+      "japanese": "こたえます",
+      "kanji": "答えます",
+      "romaji": "kotaemasu",
+      "english": "answer (a question)"
     },
     {
-      japanese: "たおれます",
-      romaji: "taoremasu",
-      english: "fall down, collapse",
+      "japanese": "たおれます",
+      "kanji": "倒れます",
+      "romaji": "taoremasu",
+      "english": "fall down, collapse"
     },
     {
-      japanese: "やけます",
-      romaji: "yakemasu",
-      english: "burn down; be baked; be roasted",
+      "japanese": "やけます",
+      "kanji": "焼けます",
+      "romaji": "yakemasu",
+      "english": "burn down; be baked; be roasted"
     },
     {
-      japanese: "とおります",
-      romaji: "toorimasu",
-      english: "pass along, go through",
-    },
-    { japanese: "しにます", romaji: "shinimasu", english: "die" },
-    {
-      japanese: "びっくりします",
-      romaji: "bikkuri shimasu",
-      english: "be surprised",
+      "japanese": "とおります",
+      "kanji": "通ります",
+      "romaji": "toorimasu",
+      "english": "pass along, go through"
     },
     {
-      japanese: "がっかりします",
-      romaji: "gakkari shimasu",
-      english: "be disappointed",
+      "japanese": "しにます",
+      "kanji": "死にます",
+      "romaji": "shinimasu",
+      "english": "die"
     },
     {
-      japanese: "あんしんします",
-      romaji: "anshin shimasu",
-      english: "be relieved",
+      "japanese": "びっくりします",
+      "kanji": "吃驚します",
+      "romaji": "bikkuri shimasu",
+      "english": "be surprised"
     },
     {
-      japanese: "ちこくします",
-      romaji: "chikoku shimasu",
-      english: "be late",
+      "japanese": "がっかりします",
+      "kanji": "がっかりします",
+      "romaji": "gakkari shimasu",
+      "english": "be disappointed"
     },
     {
-      japanese: "そうたいします",
-      romaji: "soutai shimasu",
-      english: "leave early (work/school)",
+      "japanese": "あんしんします",
+      "kanji": "安心します",
+      "romaji": "anshin shimasu",
+      "english": "be relieved"
     },
     {
-      japanese: "けんかします",
-      romaji: "kenka shimasu",
-      english: "quarrel, fight",
+      "japanese": "ちこくします",
+      "kanji": "遅刻します",
+      "romaji": "chikoku shimasu",
+      "english": "be late"
     },
     {
-      japanese: "りこんします",
-      romaji: "rikon shimasu",
-      english: "divorce",
-    },
-
-    {
-      japanese: "ふくざつ",
-      romaji: "fukuzatsu",
-      english: "complicated, complex",
+      "japanese": "そうたいします",
+      "kanji": "早退します",
+      "romaji": "soutai shimasu",
+      "english": "leave early (work/school)"
     },
     {
-      japanese: "じゃま",
-      romaji: "jama",
-      english: "obstructive, in the way",
-    },
-
-    { japanese: "きたない", romaji: "kitanai", english: "dirty" },
-    { japanese: "うれしい", romaji: "ureshii", english: "glad, happy" },
-    { japanese: "かなしい", romaji: "kanashii", english: "sad" },
-    {
-      japanese: "はずかしい",
-      romaji: "hazukashii",
-      english: "embarrassed, ashamed",
-    },
-
-    { japanese: "じしん", romaji: "jishin", english: "earthquake" },
-    { japanese: "たいふう", romaji: "taifuu", english: "typhoon" },
-    { japanese: "かじ", romaji: "kaji", english: "fire" },
-    { japanese: "じこ", romaji: "jiko", english: "accident" },
-    {
-      japanese: "おみあい",
-      romaji: "omiai",
-      english: "marriage interview",
-    },
-
-    {
-      japanese: "でんわだい",
-      romaji: "denwadai",
-      english: "telephone charge",
-    },
-    { japanese: "〜だい", romaji: "~dai", english: "charge, fare, fee" },
-
-    {
-      japanese: "フロント",
-      romaji: "furonto",
-      english: "front desk, reception desk",
+      "japanese": "けんかします",
+      "kanji": "喧嘩するほど仲がいいします",
+      "romaji": "kenka shimasu",
+      "english": "quarrel, fight"
     },
     {
-      japanese: "いちごうしつ",
-      romaji: "ichigoushitsu",
-      english: "room number 1",
-    },
-
-    { japanese: "あせ", romaji: "ase", english: "sweat, perspiration" },
-    { japanese: "タオル", romaji: "taoru", english: "towel" },
-    { japanese: "せっけん", romaji: "sekken", english: "soap" },
-
-    {
-      japanese: "おおぜい",
-      romaji: "oozei",
-      english: "a great number of people",
-    },
-
-    {
-      japanese: "おつかれさまでした",
-      romaji: "otsukaresama deshita",
-      english: "thank you for your hard work",
+      "japanese": "りこんします",
+      "kanji": "離婚します",
+      "romaji": "rikon shimasu",
+      "english": "divorce"
     },
     {
-      japanese: "うかがいます",
-      romaji: "ukagaimasu",
-      english: "I am coming (humble)",
-    },
-
-    {
-      japanese: "とちゅう",
-      romaji: "tochuu",
-      english: "on the way, in the midst of",
-    },
-    { japanese: "トラック", romaji: "torakku", english: "truck, lorry" },
-    {
-      japanese: "ぶつかります",
-      romaji: "butsukarimasu",
-      english: "bump into, collide",
+      "japanese": "ふくざつ",
+      "kanji": "複雑",
+      "romaji": "fukuzatsu",
+      "english": "complicated, complex"
     },
     {
-      japanese: "ならびます",
-      romaji: "narabimasu",
-      english: "stand in a queue, line up",
-    },
-
-    { japanese: "おとな", romaji: "otona", english: "adult" },
-    {
-      japanese: "ようふく",
-      romaji: "youfuku",
-      english: "Western clothes",
+      "japanese": "じゃま",
+      "kanji": "邪魔",
+      "romaji": "jama",
+      "english": "obstructive, in the way"
     },
     {
-      japanese: "せいようかします",
-      romaji: "seiyouka shimasu",
-      english: "be Westernized",
+      "japanese": "きたない",
+      "kanji": "汚い",
+      "romaji": "kitanai",
+      "english": "dirty"
     },
-    { japanese: "あいます", romaji: "aimasu", english: "fit, suit" },
-    { japanese: "いまでは", romaji: "ima de wa", english: "now" },
     {
-      japanese: "せいじんしき",
-      romaji: "seijinshiki",
-      english: "coming-of-age ceremony",
+      "japanese": "うれしい",
+      "kanji": "嬉しい",
+      "romaji": "ureshii",
+      "english": "glad, happy"
     },
+    {
+      "japanese": "かなしい",
+      "kanji": "悲しい",
+      "romaji": "kanashii",
+      "english": "sad"
+    },
+    {
+      "japanese": "はずかしい",
+      "kanji": "恥ずかしい",
+      "romaji": "hazukashii",
+      "english": "embarrassed, ashamed"
+    },
+    {
+      "japanese": "じしん",
+      "kanji": "地震",
+      "romaji": "jishin",
+      "english": "earthquake"
+    },
+    {
+      "japanese": "たいふう",
+      "kanji": "台風",
+      "romaji": "taifuu",
+      "english": "typhoon"
+    },
+    {
+      "japanese": "かじ",
+      "kanji": "火事",
+      "romaji": "kaji",
+      "english": "fire"
+    },
+    {
+      "japanese": "じこ",
+      "kanji": "事故",
+      "romaji": "jiko",
+      "english": "accident"
+    },
+    {
+      "japanese": "おみあい",
+      "kanji": "お見合い",
+      "romaji": "omiai",
+      "english": "marriage interview"
+    },
+    {
+      "japanese": "でんわだい",
+      "kanji": "電話台",
+      "romaji": "denwadai",
+      "english": "telephone charge"
+    },
+    {
+      "japanese": "〜だい",
+      "kanji": "〜だい",
+      "romaji": "~dai",
+      "english": "charge, fare, fee"
+    },
+    {
+      "japanese": "フロント",
+      "kanji": "フロント",
+      "romaji": "furonto",
+      "english": "front desk, reception desk"
+    },
+    {
+      "japanese": "いちごうしつ",
+      "kanji": "一号",
+      "romaji": "ichigoushitsu",
+      "english": "room number 1"
+    },
+    {
+      "japanese": "あせ",
+      "kanji": "汗",
+      "romaji": "ase",
+      "english": "sweat, perspiration"
+    },
+    {
+      "japanese": "タオル",
+      "kanji": "タオル",
+      "romaji": "taoru",
+      "english": "towel"
+    },
+    {
+      "japanese": "せっけん",
+      "kanji": "石鹸",
+      "romaji": "sekken",
+      "english": "soap"
+    },
+    {
+      "japanese": "おおぜい",
+      "kanji": "大勢",
+      "romaji": "oozei",
+      "english": "a great number of people"
+    },
+    {
+      "japanese": "おつかれさまでした",
+      "kanji": "尾",
+      "romaji": "otsukaresama deshita",
+      "english": "thank you for your hard work"
+    },
+    {
+      "japanese": "うかがいます",
+      "kanji": "伺います",
+      "romaji": "ukagaimasu",
+      "english": "I am coming (humble)"
+    },
+    {
+      "japanese": "とちゅう",
+      "kanji": "戸",
+      "romaji": "tochuu",
+      "english": "on the way, in the midst of"
+    },
+    {
+      "japanese": "トラック",
+      "kanji": "トラック",
+      "romaji": "torakku",
+      "english": "truck, lorry"
+    },
+    {
+      "japanese": "ぶつかります",
+      "kanji": "ぶつかります",
+      "romaji": "butsukarimasu",
+      "english": "bump into, collide"
+    },
+    {
+      "japanese": "ならびます",
+      "kanji": "並びます",
+      "romaji": "narabimasu",
+      "english": "stand in a queue, line up"
+    },
+    {
+      "japanese": "おとな",
+      "kanji": "大人",
+      "romaji": "otona",
+      "english": "adult"
+    },
+    {
+      "japanese": "ようふく",
+      "kanji": "洋服",
+      "romaji": "youfuku",
+      "english": "Western clothes"
+    },
+    {
+      "japanese": "せいようかします",
+      "kanji": "西洋します",
+      "romaji": "seiyouka shimasu",
+      "english": "be Westernized"
+    },
+    {
+      "japanese": "あいます",
+      "kanji": "合います",
+      "romaji": "aimasu",
+      "english": "fit, suit"
+    },
+    {
+      "japanese": "いまでは",
+      "kanji": "今では",
+      "romaji": "ima de wa",
+      "english": "now"
+    },
+    {
+      "japanese": "せいじんしき",
+      "kanji": "成人式",
+      "romaji": "seijinshiki",
+      "english": "coming-of-age ceremony"
+    }
   ],
-  40: [
-    { japanese: "かぞえます", romaji: "kazoemasu", english: "count" },
+  "40": [
     {
-      japanese: "はかります",
-      romaji: "hakarimasu",
-      english: "measure, weigh",
+      "japanese": "かぞえます",
+      "kanji": "数えます",
+      "romaji": "kazoemasu",
+      "english": "count"
     },
     {
-      japanese: "たしかめます",
-      romaji: "tashikamemasu",
-      english: "confirm, make sure",
-    },
-    { japanese: "あいます", romaji: "aimasu", english: "fit (size)" },
-    {
-      japanese: "しゅっぱつします",
-      romaji: "shuppatsu shimasu",
-      english: "depart",
+      "japanese": "はかります",
+      "kanji": "計ります",
+      "romaji": "hakarimasu",
+      "english": "measure, weigh"
     },
     {
-      japanese: "とうちゃくします",
-      romaji: "touchaku shimasu",
-      english: "arrive",
-    },
-    { japanese: "よいます", romaji: "yoimasu", english: "get drunk" },
-
-    { japanese: "きけん", romaji: "kiken", english: "dangerous" },
-    { japanese: "ひつよう", romaji: "hitsuyou", english: "necessary" },
-
-    { japanese: "うちゅう", romaji: "uchuu", english: "space, universe" },
-    { japanese: "ちきゅう", romaji: "chikyuu", english: "earth" },
-
-    {
-      japanese: "ぼうねんかい",
-      romaji: "bounenkai",
-      english: "year-end party",
+      "japanese": "たしかめます",
+      "kanji": "確かめます",
+      "romaji": "tashikamemasu",
+      "english": "confirm, make sure"
     },
     {
-      japanese: "しんねんかい",
-      romaji: "shinnenkai",
-      english: "New Year's party",
-    },
-    { japanese: "にじかい", romaji: "nijikai", english: "second party" },
-    {
-      japanese: "たいかい",
-      romaji: "taikai",
-      english: "mass meeting, convention",
-    },
-    { japanese: "マラソン", romaji: "marason", english: "marathon" },
-    { japanese: "コンテスト", romaji: "kontesuto", english: "contest" },
-
-    { japanese: "おもて", romaji: "omote", english: "front, face" },
-    { japanese: "うら", romaji: "ura", english: "back side" },
-    { japanese: "へんじ", romaji: "henji", english: "reply" },
-    {
-      japanese: "もうしこみ",
-      romaji: "moushikomi",
-      english: "application",
-    },
-    { japanese: "ほんとう", romaji: "hontou", english: "truth, fact" },
-    { japanese: "まちがい", romaji: "machigai", english: "mistake" },
-    {
-      japanese: "きず",
-      romaji: "kizu",
-      english: "defect, wound, scratch",
-    },
-    { japanese: "ズボン", romaji: "zubon", english: "trousers" },
-
-    { japanese: "ながさ", romaji: "nagasa", english: "length" },
-    { japanese: "おもさ", romaji: "omosa", english: "weight" },
-    { japanese: "たかさ", romaji: "takasa", english: "height" },
-    { japanese: "おおきさ", romaji: "ookisa", english: "size, scale" },
-
-    { japanese: "〜びん", romaji: "~bin", english: "flight number" },
-    {
-      japanese: "〜ごう",
-      romaji: "~gou",
-      english: "number (train, typhoon, etc.)",
+      "japanese": "あいます",
+      "kanji": "相摩します",
+      "romaji": "aimasu",
+      "english": "fit (size)"
     },
     {
-      japanese: "〜こ",
-      romaji: "~ko",
-      english: "counter for small objects",
-    },
-
-    {
-      japanese: "〜ほん",
-      romaji: "~hon",
-      english: "counter for long objects",
+      "japanese": "しゅっぱつします",
+      "kanji": "出発します",
+      "romaji": "shuppatsu shimasu",
+      "english": "depart"
     },
     {
-      japanese: "〜はい",
-      romaji: "~hai",
-      english: "counter for cups/glasses",
+      "japanese": "とうちゃくします",
+      "kanji": "到着します",
+      "romaji": "touchaku shimasu",
+      "english": "arrive"
     },
     {
-      japanese: "〜キロ",
-      romaji: "~kiro",
-      english: "kilograms, kilometers",
-    },
-    { japanese: "〜グラム", romaji: "~guramu", english: "grams" },
-    { japanese: "〜センチ", romaji: "~senchi", english: "centimeters" },
-    { japanese: "〜ミリ", romaji: "~miri", english: "millimeters" },
-
-    {
-      japanese: "〜いじょう",
-      romaji: "~ijou",
-      english: "not less than, over",
+      "japanese": "よいます",
+      "kanji": "様",
+      "romaji": "yoimasu",
+      "english": "get drunk"
     },
     {
-      japanese: "〜いか",
-      romaji: "~ika",
-      english: "not more than, under",
-    },
-    { japanese: "さあ", romaji: "saa", english: "well, let me see" },
-
-    {
-      japanese: "どうでしょうか",
-      romaji: "dou deshou ka",
-      english: "How is ~?",
-    },
-    { japanese: "クラス", romaji: "kurasu", english: "class" },
-    {
-      japanese: "テスト",
-      romaji: "tesuto",
-      english: "test, examination",
+      "japanese": "きけん",
+      "kanji": "危険",
+      "romaji": "kiken",
+      "english": "dangerous"
     },
     {
-      japanese: "せいせき",
-      romaji: "seiseki",
-      english: "performance, score, result",
-    },
-    { japanese: "ところで", romaji: "tokorode", english: "by the way" },
-    {
-      japanese: "いらっしゃいます",
-      romaji: "irasshaimasu",
-      english: "come (respectful)",
+      "japanese": "ひつよう",
+      "kanji": "必要",
+      "romaji": "hitsuyou",
+      "english": "necessary"
     },
     {
-      japanese: "ようす",
-      romaji: "yousu",
-      english: "situation, condition, appearance",
-    },
-
-    { japanese: "じけん", romaji: "jiken", english: "incident, case" },
-    { japanese: "オートバイ", romaji: "ootobai", english: "motorcycle" },
-    { japanese: "ばくだん", romaji: "bakudan", english: "bomb" },
-    {
-      japanese: "つみます",
-      romaji: "tsumimasu",
-      english: "load, pile up",
-    },
-    { japanese: "うんてんしゅ", romaji: "untenshu", english: "driver" },
-    {
-      japanese: "はなれた",
-      romaji: "hanareta",
-      english: "remote, distant",
-    },
-    { japanese: "が", romaji: "ga", english: "but" },
-    { japanese: "きゅうに", romaji: "kyuu ni", english: "suddenly" },
-    {
-      japanese: "うごかします",
-      romaji: "ugokashimasu",
-      english: "move, operate",
+      "japanese": "うちゅう",
+      "kanji": "宇宙",
+      "romaji": "uchuu",
+      "english": "space, universe"
     },
     {
-      japanese: "いっしょうけんめい",
-      romaji: "isshoukenmei",
-      english: "with all one's effort",
+      "japanese": "ちきゅう",
+      "kanji": "地球",
+      "romaji": "chikyuu",
+      "english": "earth"
     },
     {
-      japanese: "はんにん",
-      romaji: "hannin",
-      english: "criminal, suspect",
+      "japanese": "ぼうねんかい",
+      "kanji": "忘年会",
+      "romaji": "bounenkai",
+      "english": "year-end party"
     },
     {
-      japanese: "てにいれます",
-      romaji: "te ni iremasu",
-      english: "obtain, get",
+      "japanese": "しんねんかい",
+      "kanji": "新年会",
+      "romaji": "shinnenkai",
+      "english": "New Year's party"
     },
-    { japanese: "いまでも", romaji: "ima demo", english: "even now" },
     {
-      japanese: "うわさします",
-      romaji: "uwasa shimasu",
-      english: "gossip",
+      "japanese": "にじかい",
+      "kanji": "二次会",
+      "romaji": "nijikai",
+      "english": "second party"
     },
+    {
+      "japanese": "たいかい",
+      "kanji": "大会",
+      "romaji": "taikai",
+      "english": "mass meeting, convention"
+    },
+    {
+      "japanese": "マラソン",
+      "kanji": "マラソン",
+      "romaji": "marason",
+      "english": "marathon"
+    },
+    {
+      "japanese": "コンテスト",
+      "kanji": "コンテスト",
+      "romaji": "kontesuto",
+      "english": "contest"
+    },
+    {
+      "japanese": "おもて",
+      "kanji": "表",
+      "romaji": "omote",
+      "english": "front, face"
+    },
+    {
+      "japanese": "うら",
+      "kanji": "裏",
+      "romaji": "ura",
+      "english": "back side"
+    },
+    {
+      "japanese": "へんじ",
+      "kanji": "返事",
+      "romaji": "henji",
+      "english": "reply"
+    },
+    {
+      "japanese": "もうしこみ",
+      "kanji": "申し込み",
+      "romaji": "moushikomi",
+      "english": "application"
+    },
+    {
+      "japanese": "ほんとう",
+      "kanji": "本当",
+      "romaji": "hontou",
+      "english": "truth, fact"
+    },
+    {
+      "japanese": "まちがい",
+      "kanji": "間違い",
+      "romaji": "machigai",
+      "english": "mistake"
+    },
+    {
+      "japanese": "きず",
+      "kanji": "傷",
+      "romaji": "kizu",
+      "english": "defect, wound, scratch"
+    },
+    {
+      "japanese": "ズボン",
+      "kanji": "ズボン",
+      "romaji": "zubon",
+      "english": "trousers"
+    },
+    {
+      "japanese": "ながさ",
+      "kanji": "長さ",
+      "romaji": "nagasa",
+      "english": "length"
+    },
+    {
+      "japanese": "おもさ",
+      "kanji": "重さ",
+      "romaji": "omosa",
+      "english": "weight"
+    },
+    {
+      "japanese": "たかさ",
+      "kanji": "高さ",
+      "romaji": "takasa",
+      "english": "height"
+    },
+    {
+      "japanese": "おおきさ",
+      "kanji": "大きさ",
+      "romaji": "ookisa",
+      "english": "size, scale"
+    },
+    {
+      "japanese": "〜びん",
+      "kanji": "〜びん",
+      "romaji": "~bin",
+      "english": "flight number"
+    },
+    {
+      "japanese": "〜ごう",
+      "kanji": "〜ごう",
+      "romaji": "~gou",
+      "english": "number (train, typhoon, etc.)"
+    },
+    {
+      "japanese": "〜こ",
+      "kanji": "〜こ",
+      "romaji": "~ko",
+      "english": "counter for small objects"
+    },
+    {
+      "japanese": "〜ほん",
+      "kanji": "〜ほん",
+      "romaji": "~hon",
+      "english": "counter for long objects"
+    },
+    {
+      "japanese": "〜はい",
+      "kanji": "〜はい",
+      "romaji": "~hai",
+      "english": "counter for cups/glasses"
+    },
+    {
+      "japanese": "〜キロ",
+      "kanji": "〜キロ",
+      "romaji": "~kiro",
+      "english": "kilograms, kilometers"
+    },
+    {
+      "japanese": "〜グラム",
+      "kanji": "〜グラム",
+      "romaji": "~guramu",
+      "english": "grams"
+    },
+    {
+      "japanese": "〜センチ",
+      "kanji": "〜センチ",
+      "romaji": "~senchi",
+      "english": "centimeters"
+    },
+    {
+      "japanese": "〜ミリ",
+      "kanji": "〜ミリ",
+      "romaji": "~miri",
+      "english": "millimeters"
+    },
+    {
+      "japanese": "〜いじょう",
+      "kanji": "〜いじょう",
+      "romaji": "~ijou",
+      "english": "not less than, over"
+    },
+    {
+      "japanese": "〜いか",
+      "kanji": "〜いか",
+      "romaji": "~ika",
+      "english": "not more than, under"
+    },
+    {
+      "japanese": "さあ",
+      "kanji": "然有らぬ",
+      "romaji": "saa",
+      "english": "well, let me see"
+    },
+    {
+      "japanese": "どうでしょうか",
+      "kanji": "銅",
+      "romaji": "dou deshou ka",
+      "english": "How is ~?"
+    },
+    {
+      "japanese": "クラス",
+      "kanji": "クラス",
+      "romaji": "kurasu",
+      "english": "class"
+    },
+    {
+      "japanese": "テスト",
+      "kanji": "テスト",
+      "romaji": "tesuto",
+      "english": "test, examination"
+    },
+    {
+      "japanese": "せいせき",
+      "kanji": "成績",
+      "romaji": "seiseki",
+      "english": "performance, score, result"
+    },
+    {
+      "japanese": "ところで",
+      "kanji": "所で",
+      "romaji": "tokorode",
+      "english": "by the way"
+    },
+    {
+      "japanese": "いらっしゃいます",
+      "kanji": "いらっしゃいます",
+      "romaji": "irasshaimasu",
+      "english": "come (respectful)"
+    },
+    {
+      "japanese": "ようす",
+      "kanji": "様子",
+      "romaji": "yousu",
+      "english": "situation, condition, appearance"
+    },
+    {
+      "japanese": "じけん",
+      "kanji": "事件",
+      "romaji": "jiken",
+      "english": "incident, case"
+    },
+    {
+      "japanese": "オートバイ",
+      "kanji": "オートバイ",
+      "romaji": "ootobai",
+      "english": "motorcycle"
+    },
+    {
+      "japanese": "ばくだん",
+      "kanji": "爆弾",
+      "romaji": "bakudan",
+      "english": "bomb"
+    },
+    {
+      "japanese": "つみます",
+      "kanji": "積み増します",
+      "romaji": "tsumimasu",
+      "english": "load, pile up"
+    },
+    {
+      "japanese": "うんてんしゅ",
+      "kanji": "運転手",
+      "romaji": "untenshu",
+      "english": "driver"
+    },
+    {
+      "japanese": "はなれた",
+      "kanji": "離れる",
+      "romaji": "hanareta",
+      "english": "remote, distant"
+    },
+    {
+      "japanese": "が",
+      "kanji": "蛾",
+      "romaji": "ga",
+      "english": "but"
+    },
+    {
+      "japanese": "きゅうに",
+      "kanji": "急に",
+      "romaji": "kyuu ni",
+      "english": "suddenly"
+    },
+    {
+      "japanese": "うごかします",
+      "kanji": "動かします",
+      "romaji": "ugokashimasu",
+      "english": "move, operate"
+    },
+    {
+      "japanese": "いっしょうけんめい",
+      "kanji": "一生懸命",
+      "romaji": "isshoukenmei",
+      "english": "with all one's effort"
+    },
+    {
+      "japanese": "はんにん",
+      "kanji": "犯人",
+      "romaji": "hannin",
+      "english": "criminal, suspect"
+    },
+    {
+      "japanese": "てにいれます",
+      "kanji": "手",
+      "romaji": "te ni iremasu",
+      "english": "obtain, get"
+    },
+    {
+      "japanese": "いまでも",
+      "kanji": "今でも",
+      "romaji": "ima demo",
+      "english": "even now"
+    },
+    {
+      "japanese": "うわさします",
+      "kanji": "噂します",
+      "romaji": "uwasa shimasu",
+      "english": "gossip"
+    }
   ],
-  41: [
+  "41": [
     {
-      japanese: "いただきます",
-      romaji: "itadakimasu",
-      english: "receive (humble)",
+      "japanese": "いただきます",
+      "kanji": "頂きます",
+      "romaji": "itadakimasu",
+      "english": "receive (humble)"
     },
     {
-      japanese: "くださいます",
-      romaji: "kudasaimasu",
-      english: "give (respectful)",
+      "japanese": "くださいます",
+      "kanji": "下さます",
+      "romaji": "kudasaimasu",
+      "english": "give (respectful)"
     },
     {
-      japanese: "やります",
-      romaji: "yarimasu",
-      english: "give (to a younger person, animal, plant)",
-    },
-    { japanese: "よびます", romaji: "yobimasu", english: "invite, call" },
-    {
-      japanese: "とりかえます",
-      romaji: "torikaemasu",
-      english: "exchange, replace",
+      "japanese": "やります",
+      "kanji": "やります",
+      "romaji": "yarimasu",
+      "english": "give (to a younger person, animal, plant)"
     },
     {
-      japanese: "しんせつにします",
-      romaji: "shinsetsu ni shimasu",
-      english: "be kind to",
-    },
-
-    { japanese: "かわいい", romaji: "kawaii", english: "cute, lovely" },
-
-    {
-      japanese: "おいわい",
-      romaji: "oiwai",
-      english: "celebration, gift",
+      "japanese": "よびます",
+      "kanji": "呼びます",
+      "romaji": "yobimasu",
+      "english": "invite, call"
     },
     {
-      japanese: "おとしだま",
-      romaji: "otoshidama",
-      english: "New Year's gift money",
+      "japanese": "とりかえます",
+      "kanji": "取り替えます",
+      "romaji": "torikaemasu",
+      "english": "exchange, replace"
     },
     {
-      japanese: "おみまい",
-      romaji: "omimai",
-      english: "sympathy gift, visit to a sick person",
-    },
-
-    { japanese: "きょうみ", romaji: "kyoumi", english: "interest" },
-
-    { japanese: "じょうほう", romaji: "jouhou", english: "information" },
-    { japanese: "ぶんぽう", romaji: "bunpou", english: "grammar" },
-    { japanese: "はつおん", romaji: "hatsuon", english: "pronunciation" },
-
-    { japanese: "さる", romaji: "saru", english: "monkey" },
-    { japanese: "えさ", romaji: "esa", english: "feed, bait" },
-
-    { japanese: "おもちゃ", romaji: "omocha", english: "toy" },
-    { japanese: "えほん", romaji: "ehon", english: "picture book" },
-    {
-      japanese: "えはがき",
-      romaji: "ehagaki",
-      english: "picture postcard",
+      "japanese": "しんせつにします",
+      "kanji": "親切します",
+      "romaji": "shinsetsu ni shimasu",
+      "english": "be kind to"
     },
     {
-      japanese: "ドライバー",
-      romaji: "doraibaa",
-      english: "screwdriver",
-    },
-
-    { japanese: "ハンカチ", romaji: "hankachi", english: "handkerchief" },
-    {
-      japanese: "くつした",
-      romaji: "kutsushita",
-      english: "socks, stockings",
-    },
-    { japanese: "てぶくろ", romaji: "tebukuro", english: "gloves" },
-    { japanese: "ゆびわ", romaji: "yubiwa", english: "ring" },
-    { japanese: "バッグ", romaji: "baggu", english: "bag" },
-
-    { japanese: "そふ", romaji: "sofu", english: "my grandfather" },
-    { japanese: "そぼ", romaji: "sobo", english: "my grandmother" },
-    { japanese: "まご", romaji: "mago", english: "grandchild" },
-    { japanese: "おじ", romaji: "oji", english: "my uncle" },
-    {
-      japanese: "おじさん",
-      romaji: "ojisan",
-      english: "someone else's uncle",
-    },
-    { japanese: "おば", romaji: "oba", english: "my aunt" },
-    {
-      japanese: "おばさん",
-      romaji: "obasan",
-      english: "someone else's aunt",
-    },
-
-    {
-      japanese: "おととし",
-      romaji: "ototoshi",
-      english: "the year before last",
-    },
-
-    { japanese: "はい", romaji: "hai", english: "yes, I see" },
-    {
-      japanese: "もうしわけありません",
-      romaji: "moushiwake arimasen",
-      english: "I'm sorry, excuse me",
-    },
-
-    {
-      japanese: "あずかります",
-      romaji: "azukarimasu",
-      english: "keep, receive in trust",
+      "japanese": "かわいい",
+      "kanji": "可愛い",
+      "romaji": "kawaii",
+      "english": "cute, lovely"
     },
     {
-      japanese: "せんじつ",
-      romaji: "senjitsu",
-      english: "the other day",
+      "japanese": "おいわい",
+      "kanji": "お祝い",
+      "romaji": "oiwai",
+      "english": "celebration, gift"
     },
     {
-      japanese: "たすかります",
-      romaji: "tasukarimasu",
-      english: "be of help",
-    },
-
-    {
-      japanese: "むかしばなし",
-      romaji: "mukashibanashi",
-      english: "old tale, folklore",
-    },
-    { japanese: "ある〜", romaji: "aru~", english: "a certain ~, one ~" },
-    { japanese: "おとこ", romaji: "otoko", english: "man" },
-    {
-      japanese: "こどもたち",
-      romaji: "kodomotachi",
-      english: "children",
+      "japanese": "おとしだま",
+      "kanji": "お年玉",
+      "romaji": "otoshidama",
+      "english": "New Year's gift money"
     },
     {
-      japanese: "いじめます",
-      romaji: "ijimemasu",
-      english: "bully, ill-treat",
-    },
-    { japanese: "かめ", romaji: "kame", english: "turtle, tortoise" },
-    {
-      japanese: "たすけます",
-      romaji: "tasukemasu",
-      english: "save, help",
-    },
-    { japanese: "おしろ", romaji: "oshiro", english: "castle" },
-    { japanese: "おひめさま", romaji: "ohimesama", english: "princess" },
-    {
-      japanese: "たのしく",
-      romaji: "tanoshiku",
-      english: "happily, merrily",
+      "japanese": "おみまい",
+      "kanji": "尾",
+      "romaji": "omimai",
+      "english": "sympathy gift, visit to a sick person"
     },
     {
-      japanese: "くらします",
-      romaji: "kurashimasu",
-      english: "live, lead a life",
+      "japanese": "きょうみ",
+      "kanji": "興味",
+      "romaji": "kyoumi",
+      "english": "interest"
     },
-    { japanese: "りく", romaji: "riku", english: "land, shore" },
-    { japanese: "すると", romaji: "suruto", english: "and then" },
-    { japanese: "けむり", romaji: "kemuri", english: "smoke" },
-    { japanese: "まっしろ", romaji: "masshiro", english: "pure white" },
-    { japanese: "なかみ", romaji: "nakami", english: "content, inside" },
+    {
+      "japanese": "じょうほう",
+      "kanji": "情報",
+      "romaji": "jouhou",
+      "english": "information"
+    },
+    {
+      "japanese": "ぶんぽう",
+      "kanji": "文法",
+      "romaji": "bunpou",
+      "english": "grammar"
+    },
+    {
+      "japanese": "はつおん",
+      "kanji": "発音",
+      "romaji": "hatsuon",
+      "english": "pronunciation"
+    },
+    {
+      "japanese": "さる",
+      "kanji": "猿",
+      "romaji": "saru",
+      "english": "monkey"
+    },
+    {
+      "japanese": "えさ",
+      "kanji": "餌",
+      "romaji": "esa",
+      "english": "feed, bait"
+    },
+    {
+      "japanese": "おもちゃ",
+      "kanji": "玩具",
+      "romaji": "omocha",
+      "english": "toy"
+    },
+    {
+      "japanese": "えほん",
+      "kanji": "絵本",
+      "romaji": "ehon",
+      "english": "picture book"
+    },
+    {
+      "japanese": "えはがき",
+      "kanji": "絵葉書",
+      "romaji": "ehagaki",
+      "english": "picture postcard"
+    },
+    {
+      "japanese": "ドライバー",
+      "kanji": "ドライバー",
+      "romaji": "doraibaa",
+      "english": "screwdriver"
+    },
+    {
+      "japanese": "ハンカチ",
+      "kanji": "ハンカチ",
+      "romaji": "hankachi",
+      "english": "handkerchief"
+    },
+    {
+      "japanese": "くつした",
+      "kanji": "靴下",
+      "romaji": "kutsushita",
+      "english": "socks, stockings"
+    },
+    {
+      "japanese": "てぶくろ",
+      "kanji": "手袋",
+      "romaji": "tebukuro",
+      "english": "gloves"
+    },
+    {
+      "japanese": "ゆびわ",
+      "kanji": "指輪",
+      "romaji": "yubiwa",
+      "english": "ring"
+    },
+    {
+      "japanese": "バッグ",
+      "kanji": "バッグ",
+      "romaji": "baggu",
+      "english": "bag"
+    },
+    {
+      "japanese": "そふ",
+      "kanji": "祖父",
+      "romaji": "sofu",
+      "english": "my grandfather"
+    },
+    {
+      "japanese": "そぼ",
+      "kanji": "祖母",
+      "romaji": "sobo",
+      "english": "my grandmother"
+    },
+    {
+      "japanese": "まご",
+      "kanji": "孫",
+      "romaji": "mago",
+      "english": "grandchild"
+    },
+    {
+      "japanese": "おじ",
+      "kanji": "叔父",
+      "romaji": "oji",
+      "english": "my uncle"
+    },
+    {
+      "japanese": "おじさん",
+      "kanji": "伯父さん",
+      "romaji": "ojisan",
+      "english": "someone else's uncle"
+    },
+    {
+      "japanese": "おば",
+      "kanji": "叔母",
+      "romaji": "oba",
+      "english": "my aunt"
+    },
+    {
+      "japanese": "おばさん",
+      "kanji": "伯母さん",
+      "romaji": "obasan",
+      "english": "someone else's aunt"
+    },
+    {
+      "japanese": "おととし",
+      "kanji": "一昨年",
+      "romaji": "ototoshi",
+      "english": "the year before last"
+    },
+    {
+      "japanese": "はい",
+      "kanji": "はい",
+      "romaji": "hai",
+      "english": "yes, I see"
+    },
+    {
+      "japanese": "もうしわけありません",
+      "kanji": "申し訳ありません",
+      "romaji": "moushiwake arimasen",
+      "english": "I'm sorry, excuse me"
+    },
+    {
+      "japanese": "あずかります",
+      "kanji": "預かります",
+      "romaji": "azukarimasu",
+      "english": "keep, receive in trust"
+    },
+    {
+      "japanese": "せんじつ",
+      "kanji": "先日",
+      "romaji": "senjitsu",
+      "english": "the other day"
+    },
+    {
+      "japanese": "たすかります",
+      "kanji": "助かります",
+      "romaji": "tasukarimasu",
+      "english": "be of help"
+    },
+    {
+      "japanese": "むかしばなし",
+      "kanji": "昔話",
+      "romaji": "mukashibanashi",
+      "english": "old tale, folklore"
+    },
+    {
+      "japanese": "ある〜",
+      "kanji": "有る",
+      "romaji": "aru~",
+      "english": "a certain ~, one ~"
+    },
+    {
+      "japanese": "おとこ",
+      "kanji": "男",
+      "romaji": "otoko",
+      "english": "man"
+    },
+    {
+      "japanese": "こどもたち",
+      "kanji": "子供たち",
+      "romaji": "kodomotachi",
+      "english": "children"
+    },
+    {
+      "japanese": "いじめます",
+      "kanji": "苛めます",
+      "romaji": "ijimemasu",
+      "english": "bully, ill-treat"
+    },
+    {
+      "japanese": "かめ",
+      "kanji": "亀",
+      "romaji": "kame",
+      "english": "turtle, tortoise"
+    },
+    {
+      "japanese": "たすけます",
+      "kanji": "助けます",
+      "romaji": "tasukemasu",
+      "english": "save, help"
+    },
+    {
+      "japanese": "おしろ",
+      "kanji": "お城",
+      "romaji": "oshiro",
+      "english": "castle"
+    },
+    {
+      "japanese": "おひめさま",
+      "kanji": "お姫様",
+      "romaji": "ohimesama",
+      "english": "princess"
+    },
+    {
+      "japanese": "たのしく",
+      "kanji": "楽しい",
+      "romaji": "tanoshiku",
+      "english": "happily, merrily"
+    },
+    {
+      "japanese": "くらします",
+      "kanji": "暮らします",
+      "romaji": "kurashimasu",
+      "english": "live, lead a life"
+    },
+    {
+      "japanese": "りく",
+      "kanji": "陸",
+      "romaji": "riku",
+      "english": "land, shore"
+    },
+    {
+      "japanese": "すると",
+      "kanji": "スルト (衛星)",
+      "romaji": "suruto",
+      "english": "and then"
+    },
+    {
+      "japanese": "けむり",
+      "kanji": "煙",
+      "romaji": "kemuri",
+      "english": "smoke"
+    },
+    {
+      "japanese": "まっしろ",
+      "kanji": "真っ白",
+      "romaji": "masshiro",
+      "english": "pure white"
+    },
+    {
+      "japanese": "なかみ",
+      "kanji": "中身",
+      "romaji": "nakami",
+      "english": "content, inside"
+    }
   ],
-  42: [
-    { japanese: "つつみます", romaji: "tsutsumimasu", english: "wrap" },
-    { japanese: "わかします", romaji: "wakashimasu", english: "boil" },
-    { japanese: "まぜます", romaji: "mazemasu", english: "mix" },
+  "42": [
     {
-      japanese: "けいさんします",
-      romaji: "keisan shimasu",
-      english: "calculate",
-    },
-
-    { japanese: "あつい", romaji: "atsui", english: "thick" },
-    { japanese: "うすい", romaji: "usui", english: "thin" },
-
-    {
-      japanese: "べんごし",
-      romaji: "bengoshi",
-      english: "lawyer, attorney",
-    },
-    { japanese: "おんがくか", romaji: "ongakuka", english: "musician" },
-    {
-      japanese: "こどもたち",
-      romaji: "kodomotachi",
-      english: "children",
+      "japanese": "つつみます",
+      "kanji": "包みます",
+      "romaji": "tsutsumimasu",
+      "english": "wrap"
     },
     {
-      japanese: "ふたり",
-      romaji: "futari",
-      english: "couple, two people",
-    },
-
-    { japanese: "きょういく", romaji: "kyouiku", english: "education" },
-    { japanese: "れきし", romaji: "rekishi", english: "history" },
-    { japanese: "ぶんか", romaji: "bunka", english: "culture" },
-    { japanese: "しゃかい", romaji: "shakai", english: "society" },
-    { japanese: "ほうりつ", romaji: "houritsu", english: "law" },
-
-    { japanese: "せんそう", romaji: "sensou", english: "war" },
-    { japanese: "へいわ", romaji: "heiwa", english: "peace" },
-
-    { japanese: "もくてき", romaji: "mokuteki", english: "purpose" },
-    { japanese: "あんぜん", romaji: "anzen", english: "safety" },
-    {
-      japanese: "ろんぶん",
-      romaji: "ronbun",
-      english: "thesis, academic paper",
+      "japanese": "わかします",
+      "kanji": "沸かします",
+      "romaji": "wakashimasu",
+      "english": "boil"
     },
     {
-      japanese: "かんけい",
-      romaji: "kankei",
-      english: "relation, connection",
-    },
-
-    {
-      japanese: "ミキサー",
-      romaji: "mikisaa",
-      english: "mixer, blender",
-    },
-    { japanese: "やかん", romaji: "yakan", english: "kettle" },
-
-    { japanese: "せんぬき", romaji: "sennuki", english: "cap opener" },
-    { japanese: "かんきり", romaji: "kankiri", english: "can opener" },
-    { japanese: "かんづめ", romaji: "kanzume", english: "canned food" },
-
-    {
-      japanese: "ふろしき",
-      romaji: "furoshiki",
-      english: "wrapping cloth",
-    },
-    { japanese: "そろばん", romaji: "soroban", english: "abacus" },
-    {
-      japanese: "たいおんけい",
-      romaji: "taionkei",
-      english: "clinical thermometer",
-    },
-
-    {
-      japanese: "ざいりょう",
-      romaji: "zairyou",
-      english: "material, ingredient",
-    },
-    { japanese: "いし", romaji: "ishi", english: "stone" },
-    { japanese: "ピラミッド", romaji: "piramiddo", english: "pyramid" },
-    { japanese: "データ", romaji: "deeta", english: "data" },
-    { japanese: "ファイル", romaji: "fairu", english: "file" },
-
-    { japanese: "ある〜", romaji: "aru~", english: "a certain ~, one ~" },
-    {
-      japanese: "いっしょうけんめい",
-      romaji: "isshoukenmei",
-      english: "with all one's effort",
-    },
-    { japanese: "なぜ", romaji: "naze", english: "why" },
-
-    { japanese: "ローン", romaji: "roon", english: "loan" },
-    { japanese: "セット", romaji: "setto", english: "set" },
-    { japanese: "あと", romaji: "ato", english: "the rest, amount left" },
-
-    {
-      japanese: "カップラーメン",
-      romaji: "kappu raamen",
-      english: "cup noodles",
+      "japanese": "まぜます",
+      "kanji": "混ぜます",
+      "romaji": "mazemasu",
+      "english": "mix"
     },
     {
-      japanese: "インスタントラーメン",
-      romaji: "insutanto raamen",
-      english: "instant noodles",
-    },
-    { japanese: "なべ", romaji: "nabe", english: "pan, pot" },
-    { japanese: "どんぶり", romaji: "donburi", english: "ceramic bowl" },
-    { japanese: "しょくひん", romaji: "shokuhin", english: "food" },
-    {
-      japanese: "ちょうさ",
-      romaji: "chousa",
-      english: "investigation, survey",
-    },
-    { japanese: "カップ", romaji: "kappu", english: "cup" },
-    { japanese: "また", romaji: "mata", english: "and, also" },
-
-    {
-      japanese: "〜のかわりに",
-      romaji: "~ no kawari ni",
-      english: "instead of ~",
+      "japanese": "けいさんします",
+      "kanji": "計算します",
+      "romaji": "keisan shimasu",
+      "english": "calculate"
     },
     {
-      japanese: "どこでも",
-      romaji: "dokodemo",
-      english: "any place, anywhere",
+      "japanese": "あつい",
+      "kanji": "厚い",
+      "romaji": "atsui",
+      "english": "thick"
     },
     {
-      japanese: "いまでは",
-      romaji: "ima dewa",
-      english: "nowadays, now",
+      "japanese": "うすい",
+      "kanji": "薄い",
+      "romaji": "usui",
+      "english": "thin"
     },
+    {
+      "japanese": "べんごし",
+      "kanji": "弁護士",
+      "romaji": "bengoshi",
+      "english": "lawyer, attorney"
+    },
+    {
+      "japanese": "おんがくか",
+      "kanji": "音楽家",
+      "romaji": "ongakuka",
+      "english": "musician"
+    },
+    {
+      "japanese": "こどもたち",
+      "kanji": "子供たち",
+      "romaji": "kodomotachi",
+      "english": "children"
+    },
+    {
+      "japanese": "ふたり",
+      "kanji": "二人",
+      "romaji": "futari",
+      "english": "couple, two people"
+    },
+    {
+      "japanese": "きょういく",
+      "kanji": "教育",
+      "romaji": "kyouiku",
+      "english": "education"
+    },
+    {
+      "japanese": "れきし",
+      "kanji": "歴史",
+      "romaji": "rekishi",
+      "english": "history"
+    },
+    {
+      "japanese": "ぶんか",
+      "kanji": "文化",
+      "romaji": "bunka",
+      "english": "culture"
+    },
+    {
+      "japanese": "しゃかい",
+      "kanji": "社会",
+      "romaji": "shakai",
+      "english": "society"
+    },
+    {
+      "japanese": "ほうりつ",
+      "kanji": "法律",
+      "romaji": "houritsu",
+      "english": "law"
+    },
+    {
+      "japanese": "せんそう",
+      "kanji": "戦争",
+      "romaji": "sensou",
+      "english": "war"
+    },
+    {
+      "japanese": "へいわ",
+      "kanji": "平和",
+      "romaji": "heiwa",
+      "english": "peace"
+    },
+    {
+      "japanese": "もくてき",
+      "kanji": "目的",
+      "romaji": "mokuteki",
+      "english": "purpose"
+    },
+    {
+      "japanese": "あんぜん",
+      "kanji": "安全",
+      "romaji": "anzen",
+      "english": "safety"
+    },
+    {
+      "japanese": "ろんぶん",
+      "kanji": "論文",
+      "romaji": "ronbun",
+      "english": "thesis, academic paper"
+    },
+    {
+      "japanese": "かんけい",
+      "kanji": "関係",
+      "romaji": "kankei",
+      "english": "relation, connection"
+    },
+    {
+      "japanese": "ミキサー",
+      "kanji": "ミキサー",
+      "romaji": "mikisaa",
+      "english": "mixer, blender"
+    },
+    {
+      "japanese": "やかん",
+      "kanji": "夜間",
+      "romaji": "yakan",
+      "english": "kettle"
+    },
+    {
+      "japanese": "せんぬき",
+      "kanji": "栓抜き",
+      "romaji": "sennuki",
+      "english": "cap opener"
+    },
+    {
+      "japanese": "かんきり",
+      "kanji": "缶切り",
+      "romaji": "kankiri",
+      "english": "can opener"
+    },
+    {
+      "japanese": "かんづめ",
+      "kanji": "缶詰",
+      "romaji": "kanzume",
+      "english": "canned food"
+    },
+    {
+      "japanese": "ふろしき",
+      "kanji": "風呂敷",
+      "romaji": "furoshiki",
+      "english": "wrapping cloth"
+    },
+    {
+      "japanese": "そろばん",
+      "kanji": "算盤",
+      "romaji": "soroban",
+      "english": "abacus"
+    },
+    {
+      "japanese": "たいおんけい",
+      "kanji": "体温計",
+      "romaji": "taionkei",
+      "english": "clinical thermometer"
+    },
+    {
+      "japanese": "ざいりょう",
+      "kanji": "材料",
+      "romaji": "zairyou",
+      "english": "material, ingredient"
+    },
+    {
+      "japanese": "いし",
+      "kanji": "石",
+      "romaji": "ishi",
+      "english": "stone"
+    },
+    {
+      "japanese": "ピラミッド",
+      "kanji": "ピラミッド",
+      "romaji": "piramiddo",
+      "english": "pyramid"
+    },
+    {
+      "japanese": "データ",
+      "kanji": "データ",
+      "romaji": "deeta",
+      "english": "data"
+    },
+    {
+      "japanese": "ファイル",
+      "kanji": "ファイル",
+      "romaji": "fairu",
+      "english": "file"
+    },
+    {
+      "japanese": "ある〜",
+      "kanji": "有る",
+      "romaji": "aru~",
+      "english": "a certain ~, one ~"
+    },
+    {
+      "japanese": "いっしょうけんめい",
+      "kanji": "一生懸命",
+      "romaji": "isshoukenmei",
+      "english": "with all one's effort"
+    },
+    {
+      "japanese": "なぜ",
+      "kanji": "なぜ",
+      "romaji": "naze",
+      "english": "why"
+    },
+    {
+      "japanese": "ローン",
+      "kanji": "ローン",
+      "romaji": "roon",
+      "english": "loan"
+    },
+    {
+      "japanese": "セット",
+      "kanji": "セット",
+      "romaji": "setto",
+      "english": "set"
+    },
+    {
+      "japanese": "あと",
+      "kanji": "跡",
+      "romaji": "ato",
+      "english": "the rest, amount left"
+    },
+    {
+      "japanese": "カップラーメン",
+      "kanji": "カップラーメン",
+      "romaji": "kappu raamen",
+      "english": "cup noodles"
+    },
+    {
+      "japanese": "インスタントラーメン",
+      "kanji": "インスタントラーメン",
+      "romaji": "insutanto raamen",
+      "english": "instant noodles"
+    },
+    {
+      "japanese": "なべ",
+      "kanji": "鍋",
+      "romaji": "nabe",
+      "english": "pan, pot"
+    },
+    {
+      "japanese": "どんぶり",
+      "kanji": "丼",
+      "romaji": "donburi",
+      "english": "ceramic bowl"
+    },
+    {
+      "japanese": "しょくひん",
+      "kanji": "食品",
+      "romaji": "shokuhin",
+      "english": "food"
+    },
+    {
+      "japanese": "ちょうさ",
+      "kanji": "調査",
+      "romaji": "chousa",
+      "english": "investigation, survey"
+    },
+    {
+      "japanese": "カップ",
+      "kanji": "カップ",
+      "romaji": "kappu",
+      "english": "cup"
+    },
+    {
+      "japanese": "また",
+      "kanji": "又",
+      "romaji": "mata",
+      "english": "and, also"
+    },
+    {
+      "japanese": "〜のかわりに",
+      "kanji": "〜のかわりに",
+      "romaji": "~ no kawari ni",
+      "english": "instead of ~"
+    },
+    {
+      "japanese": "どこでも",
+      "kanji": "何処でも",
+      "romaji": "dokodemo",
+      "english": "any place, anywhere"
+    },
+    {
+      "japanese": "いまでは",
+      "kanji": "今では",
+      "romaji": "ima dewa",
+      "english": "nowadays, now"
+    }
   ],
-  43: [
-    { japanese: "ふえます", romaji: "fuemasu", english: "increase" },
-    { japanese: "へります", romaji: "herimasu", english: "decrease" },
+  "43": [
     {
-      japanese: "あがります",
-      romaji: "agarimasu",
-      english: "rise, go up",
+      "japanese": "ふえます",
+      "kanji": "増えます",
+      "romaji": "fuemasu",
+      "english": "increase"
     },
     {
-      japanese: "さがります",
-      romaji: "sagarimasu",
-      english: "fall, go down",
-    },
-    { japanese: "きれます", romaji: "kiremasu", english: "break, snap" },
-    { japanese: "とれます", romaji: "toremasu", english: "come off" },
-    { japanese: "おちます", romaji: "ochimasu", english: "fall down" },
-    {
-      japanese: "なくなります",
-      romaji: "nakunarimasu",
-      english: "run out, be lost",
-    },
-
-    {
-      japanese: "じょうぶ[な]",
-      romaji: "joubu",
-      english: "strong, healthy",
-    },
-    { japanese: "へん[な]", romaji: "hen", english: "strange, peculiar" },
-    { japanese: "しあわせ[な]", romaji: "shiawase", english: "happy" },
-
-    { japanese: "うまい", romaji: "umai", english: "tasty, good at" },
-    { japanese: "まずい", romaji: "mazui", english: "not tasty" },
-    {
-      japanese: "つまらない",
-      romaji: "tsumaranai",
-      english: "boring, uninteresting",
-    },
-
-    {
-      japanese: "ガソリン",
-      romaji: "gasorin",
-      english: "gasoline, petrol",
-    },
-    { japanese: "ひ", romaji: "hi", english: "fire" },
-    { japanese: "だんぼう", romaji: "danbou", english: "heating" },
-    {
-      japanese: "れいぼう",
-      romaji: "reibou",
-      english: "air-conditioning",
-    },
-    { japanese: "センス", romaji: "sensu", english: "taste, sense" },
-
-    {
-      japanese: "いまにも",
-      romaji: "ima ni mo",
-      english: "at any moment",
-    },
-    { japanese: "わあ", romaji: "waa", english: "Oh! Wow!" },
-
-    { japanese: "かいいん", romaji: "kaiin", english: "member" },
-    {
-      japanese: "てきとう[な]",
-      romaji: "tekitou",
-      english: "suitable, proper",
-    },
-    { japanese: "ねんれい", romaji: "nenrei", english: "age" },
-    { japanese: "しゅうにゅう", romaji: "shuunyuu", english: "income" },
-    {
-      japanese: "ぴったり",
-      romaji: "pittari",
-      english: "exactly, just right",
+      "japanese": "へります",
+      "kanji": "減ります",
+      "romaji": "herimasu",
+      "english": "decrease"
     },
     {
-      japanese: "そのうえ",
-      romaji: "sono ue",
-      english: "moreover, in addition",
+      "japanese": "あがります",
+      "kanji": "上がります",
+      "romaji": "agarimasu",
+      "english": "rise, go up"
     },
-
     {
-      japanese: "〜といいます",
-      romaji: "~ to iimasu",
-      english: "(one's name) is ~",
+      "japanese": "さがります",
+      "kanji": "下がります",
+      "romaji": "sagarimasu",
+      "english": "fall, go down"
     },
-
-    { japanese: "ばら", romaji: "bara", english: "rose" },
-    { japanese: "ドライブ", romaji: "doraibu", english: "driving" },
+    {
+      "japanese": "きれます",
+      "kanji": "切れます",
+      "romaji": "kiremasu",
+      "english": "break, snap"
+    },
+    {
+      "japanese": "とれます",
+      "kanji": "取れます",
+      "romaji": "toremasu",
+      "english": "come off"
+    },
+    {
+      "japanese": "おちます",
+      "kanji": "落ちます",
+      "romaji": "ochimasu",
+      "english": "fall down"
+    },
+    {
+      "japanese": "なくなります",
+      "kanji": "無くなります",
+      "romaji": "nakunarimasu",
+      "english": "run out, be lost"
+    },
+    {
+      "japanese": "じょうぶ[な]",
+      "kanji": "丈夫",
+      "romaji": "joubu",
+      "english": "strong, healthy"
+    },
+    {
+      "japanese": "へん[な]",
+      "kanji": "辺",
+      "romaji": "hen",
+      "english": "strange, peculiar"
+    },
+    {
+      "japanese": "しあわせ[な]",
+      "kanji": "しあわせな孤独",
+      "romaji": "shiawase",
+      "english": "happy"
+    },
+    {
+      "japanese": "うまい",
+      "kanji": "上手い",
+      "romaji": "umai",
+      "english": "tasty, good at"
+    },
+    {
+      "japanese": "まずい",
+      "kanji": "不味い",
+      "romaji": "mazui",
+      "english": "not tasty"
+    },
+    {
+      "japanese": "つまらない",
+      "kanji": "詰らない",
+      "romaji": "tsumaranai",
+      "english": "boring, uninteresting"
+    },
+    {
+      "japanese": "ガソリン",
+      "kanji": "ガソリン",
+      "romaji": "gasorin",
+      "english": "gasoline, petrol"
+    },
+    {
+      "japanese": "ひ",
+      "kanji": "火",
+      "romaji": "hi",
+      "english": "fire"
+    },
+    {
+      "japanese": "だんぼう",
+      "kanji": "暖房",
+      "romaji": "danbou",
+      "english": "heating"
+    },
+    {
+      "japanese": "れいぼう",
+      "kanji": "冷房",
+      "romaji": "reibou",
+      "english": "air-conditioning"
+    },
+    {
+      "japanese": "センス",
+      "kanji": "センス",
+      "romaji": "sensu",
+      "english": "taste, sense"
+    },
+    {
+      "japanese": "いまにも",
+      "kanji": "今にも",
+      "romaji": "ima ni mo",
+      "english": "at any moment"
+    },
+    {
+      "japanese": "わあ",
+      "kanji": "わあ",
+      "romaji": "waa",
+      "english": "Oh! Wow!"
+    },
+    {
+      "japanese": "かいいん",
+      "kanji": "会員",
+      "romaji": "kaiin",
+      "english": "member"
+    },
+    {
+      "japanese": "てきとう[な]",
+      "kanji": "適当",
+      "romaji": "tekitou",
+      "english": "suitable, proper"
+    },
+    {
+      "japanese": "ねんれい",
+      "kanji": "年齢",
+      "romaji": "nenrei",
+      "english": "age"
+    },
+    {
+      "japanese": "しゅうにゅう",
+      "kanji": "収入",
+      "romaji": "shuunyuu",
+      "english": "income"
+    },
+    {
+      "japanese": "ぴったり",
+      "kanji": "ピッグス湾事件",
+      "romaji": "pittari",
+      "english": "exactly, just right"
+    },
+    {
+      "japanese": "そのうえ",
+      "kanji": "その上",
+      "romaji": "sono ue",
+      "english": "moreover, in addition"
+    },
+    {
+      "japanese": "〜といいます",
+      "kanji": "〜といいます",
+      "romaji": "~ to iimasu",
+      "english": "(one's name) is ~"
+    },
+    {
+      "japanese": "ばら",
+      "kanji": "薔薇",
+      "romaji": "bara",
+      "english": "rose"
+    },
+    {
+      "japanese": "ドライブ",
+      "kanji": "ドライブ",
+      "romaji": "doraibu",
+      "english": "driving"
+    }
   ],
-  44: [
-    { japanese: "なきます", romaji: "nakimasu", english: "cry" },
+  "44": [
     {
-      japanese: "わらいます",
-      romaji: "waraimasu",
-      english: "laugh, smile",
-    },
-    { japanese: "かわきます", romaji: "kawakimasu", english: "dry" },
-    { japanese: "ぬれます", romaji: "nuremasu", english: "get wet" },
-    { japanese: "すべります", romaji: "suberimasu", english: "slip" },
-    {
-      japanese: "おきます",
-      romaji: "okimasu",
-      english: "[an accident] happen",
+      "japanese": "なきます",
+      "kanji": "無い",
+      "romaji": "nakimasu",
+      "english": "cry"
     },
     {
-      japanese: "ちょうせいします",
-      romaji: "chousei shimasu",
-      english: "adjust",
-    },
-
-    { japanese: "あんぜん[な]", romaji: "anzen", english: "safe" },
-    {
-      japanese: "ていねい[な]",
-      romaji: "teinei",
-      english: "polite, courteous, careful",
-    },
-
-    { japanese: "こまかい", romaji: "komakai", english: "small, fine" },
-    {
-      japanese: "こい",
-      romaji: "koi",
-      english: "strong (taste), dark (color)",
+      "japanese": "わらいます",
+      "kanji": "笑います",
+      "romaji": "waraimasu",
+      "english": "laugh, smile"
     },
     {
-      japanese: "うすい",
-      romaji: "usui",
-      english: "weak (taste), light (color)",
-    },
-
-    { japanese: "くうき", romaji: "kuuki", english: "air" },
-    { japanese: "なみだ", romaji: "namida", english: "tear" },
-
-    { japanese: "わしょく", romaji: "washoku", english: "Japanese dish" },
-    {
-      japanese: "ようしょく",
-      romaji: "youshoku",
-      english: "Western dish",
-    },
-    { japanese: "おかず", romaji: "okazu", english: "side dish" },
-
-    { japanese: "りょう", romaji: "ryou", english: "quantity" },
-    {
-      japanese: "いっぱい",
-      romaji: "ippai",
-      english: "one cupful, one glassful",
-    },
-    { japanese: "はんぶん", romaji: "hanbun", english: "half" },
-
-    { japanese: "シングル", romaji: "shinguru", english: "single room" },
-    { japanese: "ツイン", romaji: "tsuin", english: "twin-bedded room" },
-
-    { japanese: "たんす", romaji: "tansu", english: "chest of drawers" },
-    {
-      japanese: "せんたくもの",
-      romaji: "sentakumono",
-      english: "washing, laundry",
-    },
-    { japanese: "りゆう", romaji: "riyuu", english: "reason" },
-
-    { japanese: "カット", romaji: "katto", english: "haircut" },
-    { japanese: "シャンプー", romaji: "shanpuu", english: "shampoo" },
-    { japanese: "ショート", romaji: "shooto", english: "short" },
-
-    {
-      japanese: "〜みたいにして ください",
-      romaji: "~ mitai ni shite kudasai",
-      english: "Do it like ~",
+      "japanese": "かわきます",
+      "kanji": "乾きます",
+      "romaji": "kawakimasu",
+      "english": "dry"
     },
     {
-      japanese: "これで よろしいでしょうか",
-      romaji: "kore de yoroshii deshou ka",
-      english: "Would this be all right?",
+      "japanese": "ぬれます",
+      "kanji": "濡れます",
+      "romaji": "nuremasu",
+      "english": "get wet"
     },
-
-    { japanese: "きらいます", romaji: "kiraimasu", english: "dislike" },
-    { japanese: "また", romaji: "mata", english: "and, also" },
     {
-      japanese: "じゅんじょ",
-      romaji: "junjo",
-      english: "order, sequence",
+      "japanese": "すべります",
+      "kanji": "滑ります",
+      "romaji": "suberimasu",
+      "english": "slip"
     },
-    { japanese: "ひょうげん", romaji: "hyougen", english: "expression" },
-    { japanese: "たとえば", romaji: "tatoeba", english: "for example" },
     {
-      japanese: "わけます",
-      romaji: "wakemasu",
-      english: "separate, divide",
+      "japanese": "おきます",
+      "kanji": "起きます",
+      "romaji": "okimasu",
+      "english": "[an accident] happen"
     },
-    { japanese: "これら", romaji: "korera", english: "these things" },
     {
-      japanese: "えんぎが わるい",
-      romaji: "engi ga warui",
-      english: "unlucky, ill-omened",
+      "japanese": "ちょうせいします",
+      "kanji": "調整します",
+      "romaji": "chousei shimasu",
+      "english": "adjust"
     },
+    {
+      "japanese": "あんぜん[な]",
+      "kanji": "安全",
+      "romaji": "anzen",
+      "english": "safe"
+    },
+    {
+      "japanese": "ていねい[な]",
+      "kanji": "丁寧",
+      "romaji": "teinei",
+      "english": "polite, courteous, careful"
+    },
+    {
+      "japanese": "こまかい",
+      "kanji": "細かい",
+      "romaji": "komakai",
+      "english": "small, fine"
+    },
+    {
+      "japanese": "こい",
+      "kanji": "恋",
+      "romaji": "koi",
+      "english": "strong (taste), dark (color)"
+    },
+    {
+      "japanese": "うすい",
+      "kanji": "薄い",
+      "romaji": "usui",
+      "english": "weak (taste), light (color)"
+    },
+    {
+      "japanese": "くうき",
+      "kanji": "空気",
+      "romaji": "kuuki",
+      "english": "air"
+    },
+    {
+      "japanese": "なみだ",
+      "kanji": "涙",
+      "romaji": "namida",
+      "english": "tear"
+    },
+    {
+      "japanese": "わしょく",
+      "kanji": "和食",
+      "romaji": "washoku",
+      "english": "Japanese dish"
+    },
+    {
+      "japanese": "ようしょく",
+      "kanji": "洋食",
+      "romaji": "youshoku",
+      "english": "Western dish"
+    },
+    {
+      "japanese": "おかず",
+      "kanji": "お菜",
+      "romaji": "okazu",
+      "english": "side dish"
+    },
+    {
+      "japanese": "りょう",
+      "kanji": "寮",
+      "romaji": "ryou",
+      "english": "quantity"
+    },
+    {
+      "japanese": "いっぱい",
+      "kanji": "一杯",
+      "romaji": "ippai",
+      "english": "one cupful, one glassful"
+    },
+    {
+      "japanese": "はんぶん",
+      "kanji": "半分",
+      "romaji": "hanbun",
+      "english": "half"
+    },
+    {
+      "japanese": "シングル",
+      "kanji": "シングル",
+      "romaji": "shinguru",
+      "english": "single room"
+    },
+    {
+      "japanese": "ツイン",
+      "kanji": "ツイン",
+      "romaji": "tsuin",
+      "english": "twin-bedded room"
+    },
+    {
+      "japanese": "たんす",
+      "kanji": "箪笥",
+      "romaji": "tansu",
+      "english": "chest of drawers"
+    },
+    {
+      "japanese": "せんたくもの",
+      "kanji": "洗濯物",
+      "romaji": "sentakumono",
+      "english": "washing, laundry"
+    },
+    {
+      "japanese": "りゆう",
+      "kanji": "理由",
+      "romaji": "riyuu",
+      "english": "reason"
+    },
+    {
+      "japanese": "カット",
+      "kanji": "カット",
+      "romaji": "katto",
+      "english": "haircut"
+    },
+    {
+      "japanese": "シャンプー",
+      "kanji": "シャンプー",
+      "romaji": "shanpuu",
+      "english": "shampoo"
+    },
+    {
+      "japanese": "ショート",
+      "kanji": "ショート",
+      "romaji": "shooto",
+      "english": "short"
+    },
+    {
+      "japanese": "〜みたいにして ください",
+      "kanji": "〜みたいにして ください",
+      "romaji": "~ mitai ni shite kudasai",
+      "english": "Do it like ~"
+    },
+    {
+      "japanese": "これで よろしいでしょうか",
+      "kanji": "此れ",
+      "romaji": "kore de yoroshii deshou ka",
+      "english": "Would this be all right?"
+    },
+    {
+      "japanese": "きらいます",
+      "kanji": "嫌います",
+      "romaji": "kiraimasu",
+      "english": "dislike"
+    },
+    {
+      "japanese": "また",
+      "kanji": "又",
+      "romaji": "mata",
+      "english": "and, also"
+    },
+    {
+      "japanese": "じゅんじょ",
+      "kanji": "順序",
+      "romaji": "junjo",
+      "english": "order, sequence"
+    },
+    {
+      "japanese": "ひょうげん",
+      "kanji": "表現",
+      "romaji": "hyougen",
+      "english": "expression"
+    },
+    {
+      "japanese": "たとえば",
+      "kanji": "例えば",
+      "romaji": "tatoeba",
+      "english": "for example"
+    },
+    {
+      "japanese": "わけます",
+      "kanji": "分けます",
+      "romaji": "wakemasu",
+      "english": "separate, divide"
+    },
+    {
+      "japanese": "これら",
+      "kanji": "これ等",
+      "romaji": "korera",
+      "english": "these things"
+    },
+    {
+      "japanese": "えんぎが わるい",
+      "kanji": "演技",
+      "romaji": "engi ga warui",
+      "english": "unlucky, ill-omened"
+    }
   ],
-  45: [
+  "45": [
     {
-      japanese: "あやまります",
-      romaji: "ayamarimasu",
-      english: "apologize",
+      "japanese": "あやまります",
+      "kanji": "謝ります",
+      "romaji": "ayamarimasu",
+      "english": "apologize"
     },
     {
-      japanese: "あいます",
-      romaji: "aimasu",
-      english: "encounter [an accident]",
+      "japanese": "あいます",
+      "kanji": "相摩します",
+      "romaji": "aimasu",
+      "english": "encounter [an accident]"
     },
     {
-      japanese: "しんじます",
-      romaji: "shinjimasu",
-      english: "believe, trust",
+      "japanese": "しんじます",
+      "kanji": "信じます",
+      "romaji": "shinjimasu",
+      "english": "believe, trust"
     },
     {
-      japanese: "よういします",
-      romaji: "youi shimasu",
-      english: "prepare",
+      "japanese": "よういします",
+      "kanji": "用意します",
+      "romaji": "youi shimasu",
+      "english": "prepare"
     },
     {
-      japanese: "キャンセルします",
-      romaji: "kyanseru shimasu",
-      english: "cancel",
+      "japanese": "キャンセルします",
+      "kanji": "キャンセルします",
+      "romaji": "kyanseru shimasu",
+      "english": "cancel"
     },
     {
-      japanese: "うまくいきます",
-      romaji: "umaku ikimasu",
-      english: "go well",
-    },
-
-    {
-      japanese: "ほしょうしょ",
-      romaji: "hoshousho",
-      english: "guarantee, warranty",
+      "japanese": "うまくいきます",
+      "kanji": "上手きます",
+      "romaji": "umaku ikimasu",
+      "english": "go well"
     },
     {
-      japanese: "りょうしゅうしょ",
-      romaji: "ryoushuusho",
-      english: "receipt",
+      "japanese": "ほしょうしょ",
+      "kanji": "保証書",
+      "romaji": "hoshousho",
+      "english": "guarantee, warranty"
     },
     {
-      japanese: "おくりもの",
-      romaji: "okurimono",
-      english: "gift, present",
+      "japanese": "りょうしゅうしょ",
+      "kanji": "領収書",
+      "romaji": "ryoushuusho",
+      "english": "receipt"
     },
     {
-      japanese: "まちがいでんわ",
-      romaji: "machigai denwa",
-      english: "wrong telephone number",
-    },
-
-    { japanese: "キャンプ", romaji: "kyanpu", english: "camp" },
-    { japanese: "かかり", romaji: "kakari", english: "person in charge" },
-    {
-      japanese: "ちゅうし",
-      romaji: "chuushi",
-      english: "calling off, cancellation, suspension",
-    },
-
-    { japanese: "てん", romaji: "ten", english: "point, score" },
-    { japanese: "レバー", romaji: "rebaa", english: "lever" },
-    {
-      japanese: "〜えんさつ",
-      romaji: "~ en satsu",
-      english: "~ yen note, bill",
-    },
-
-    {
-      japanese: "ちゃんと",
-      romaji: "chanto",
-      english: "properly, regularly",
-    },
-    { japanese: "きゅうに", romaji: "kyuu ni", english: "suddenly" },
-
-    {
-      japanese: "たのしみにしています",
-      romaji: "tanoshimi ni shiteimasu",
-      english: "be looking forward to",
+      "japanese": "おくりもの",
+      "kanji": "贈り物",
+      "romaji": "okurimono",
+      "english": "gift, present"
     },
     {
-      japanese: "いじょうです",
-      romaji: "ijou desu",
-      english: "That's all",
-    },
-
-    {
-      japanese: "かかりいん",
-      romaji: "kakariin",
-      english: "attendant, person in charge",
-    },
-    { japanese: "コース", romaji: "koosu", english: "course" },
-    { japanese: "スタート", romaji: "sutaato", english: "start" },
-    { japanese: "〜い", romaji: "~ i", english: "~th (ranking)" },
-    {
-      japanese: "ゆうしょうします",
-      romaji: "yuushou shimasu",
-      english: "win the championship",
-    },
-
-    { japanese: "なやみ", romaji: "nayami", english: "trouble, worry" },
-    {
-      japanese: "めざましどけい",
-      romaji: "mezamashi dokei",
-      english: "alarm clock",
-    },
-    { japanese: "ねむります", romaji: "nemurimasu", english: "sleep" },
-    {
-      japanese: "めがさめます",
-      romaji: "me ga samemasu",
-      english: "wake up",
+      "japanese": "まちがいでんわ",
+      "kanji": "間違い電話",
+      "romaji": "machigai denwa",
+      "english": "wrong telephone number"
     },
     {
-      japanese: "だいがくせい",
-      romaji: "daigakusei",
-      english: "university student",
+      "japanese": "キャンプ",
+      "kanji": "キャンプ",
+      "romaji": "kyanpu",
+      "english": "camp"
     },
-    { japanese: "かいとう", romaji: "kaitou", english: "answer, reply" },
-    { japanese: "なります", romaji: "narimasu", english: "ring" },
-    { japanese: "セットします", romaji: "setto shimasu", english: "set" },
     {
-      japanese: "それでも",
-      romaji: "sore demo",
-      english: "nevertheless, for all that",
+      "japanese": "かかり",
+      "kanji": "係",
+      "romaji": "kakari",
+      "english": "person in charge"
     },
+    {
+      "japanese": "ちゅうし",
+      "kanji": "注",
+      "romaji": "chuushi",
+      "english": "calling off, cancellation, suspension"
+    },
+    {
+      "japanese": "てん",
+      "kanji": "点",
+      "romaji": "ten",
+      "english": "point, score"
+    },
+    {
+      "japanese": "レバー",
+      "kanji": "レバー",
+      "romaji": "rebaa",
+      "english": "lever"
+    },
+    {
+      "japanese": "〜えんさつ",
+      "kanji": "〜えんさつ",
+      "romaji": "~ en satsu",
+      "english": "~ yen note, bill"
+    },
+    {
+      "japanese": "ちゃんと",
+      "kanji": "ちゃんと感",
+      "romaji": "chanto",
+      "english": "properly, regularly"
+    },
+    {
+      "japanese": "きゅうに",
+      "kanji": "急に",
+      "romaji": "kyuu ni",
+      "english": "suddenly"
+    },
+    {
+      "japanese": "たのしみにしています",
+      "kanji": "楽しみ",
+      "romaji": "tanoshimi ni shiteimasu",
+      "english": "be looking forward to"
+    },
+    {
+      "japanese": "いじょうです",
+      "kanji": "異常",
+      "romaji": "ijou desu",
+      "english": "That's all"
+    },
+    {
+      "japanese": "かかりいん",
+      "kanji": "係員",
+      "romaji": "kakariin",
+      "english": "attendant, person in charge"
+    },
+    {
+      "japanese": "コース",
+      "kanji": "コース",
+      "romaji": "koosu",
+      "english": "course"
+    },
+    {
+      "japanese": "スタート",
+      "kanji": "スタート",
+      "romaji": "sutaato",
+      "english": "start"
+    },
+    {
+      "japanese": "〜い",
+      "kanji": "〜い",
+      "romaji": "~ i",
+      "english": "~th (ranking)"
+    },
+    {
+      "japanese": "ゆうしょうします",
+      "kanji": "優勝します",
+      "romaji": "yuushou shimasu",
+      "english": "win the championship"
+    },
+    {
+      "japanese": "なやみ",
+      "kanji": "悩み",
+      "romaji": "nayami",
+      "english": "trouble, worry"
+    },
+    {
+      "japanese": "めざましどけい",
+      "kanji": "目覚まし時計",
+      "romaji": "mezamashi dokei",
+      "english": "alarm clock"
+    },
+    {
+      "japanese": "ねむります",
+      "kanji": "眠ります",
+      "romaji": "nemurimasu",
+      "english": "sleep"
+    },
+    {
+      "japanese": "めがさめます",
+      "kanji": "目",
+      "romaji": "me ga samemasu",
+      "english": "wake up"
+    },
+    {
+      "japanese": "だいがくせい",
+      "kanji": "大学生",
+      "romaji": "daigakusei",
+      "english": "university student"
+    },
+    {
+      "japanese": "かいとう",
+      "kanji": "解答",
+      "romaji": "kaitou",
+      "english": "answer, reply"
+    },
+    {
+      "japanese": "なります",
+      "kanji": "成ります",
+      "romaji": "narimasu",
+      "english": "ring"
+    },
+    {
+      "japanese": "セットします",
+      "kanji": "セットします",
+      "romaji": "setto shimasu",
+      "english": "set"
+    },
+    {
+      "japanese": "それでも",
+      "kanji": "其れでも",
+      "romaji": "sore demo",
+      "english": "nevertheless, for all that"
+    }
   ],
-  46: [
+  "46": [
     {
-      japanese: "やきます",
-      romaji: "yakimasu",
-      english: "bake, grill, roast",
+      "japanese": "やきます",
+      "kanji": "焼きます",
+      "romaji": "yakimasu",
+      "english": "bake, grill, roast"
     },
     {
-      japanese: "わたします",
-      romaji: "watashimasu",
-      english: "hand over",
+      "japanese": "わたします",
+      "kanji": "渡します",
+      "romaji": "watashimasu",
+      "english": "hand over"
     },
     {
-      japanese: "かえってきます",
-      romaji: "kaette kimasu",
-      english: "come back, return",
+      "japanese": "かえってきます",
+      "kanji": "却って",
+      "romaji": "kaette kimasu",
+      "english": "come back, return"
     },
     {
-      japanese: "でます",
-      romaji: "demasu",
-      english: "[a bus] leave, depart",
-    },
-
-    { japanese: "るす", romaji: "rusu", english: "absence" },
-    {
-      japanese: "たくはいびん",
-      romaji: "takuhaibin",
-      english: "delivery service",
-    },
-
-    { japanese: "げんいん", romaji: "genin", english: "cause" },
-    { japanese: "ちゅうしゃ", romaji: "chuusha", english: "injection" },
-    { japanese: "しょくよく", romaji: "shokuyoku", english: "appetite" },
-
-    {
-      japanese: "パンフレット",
-      romaji: "panfuretto",
-      english: "pamphlet",
-    },
-    { japanese: "ステレオ", romaji: "sutereo", english: "stereo" },
-
-    {
-      japanese: "こちら",
-      romaji: "kochira",
-      english: "my place, my side",
+      "japanese": "でます",
+      "kanji": "打",
+      "romaji": "demasu",
+      "english": "[a bus] leave, depart"
     },
     {
-      japanese: "〜のところ",
-      romaji: "~ no tokoro",
-      english: "the place around ~",
-    },
-
-    { japanese: "ちょうど", romaji: "choudo", english: "just, exactly" },
-    { japanese: "たったいま", romaji: "tatta ima", english: "just now" },
-
-    {
-      japanese: "いまいいでしょうか",
-      romaji: "ima ii deshou ka",
-      english: "May I bother you now?",
-    },
-
-    {
-      japanese: "ガスサービスセンター",
-      romaji: "gasu saabisu sentaa",
-      english: "gas service center",
+      "japanese": "るす",
+      "kanji": "留守",
+      "romaji": "rusu",
+      "english": "absence"
     },
     {
-      japanese: "ガスレンジ",
-      romaji: "gasu renji",
-      english: "gas range, gas cooker",
+      "japanese": "たくはいびん",
+      "kanji": "宅配便",
+      "romaji": "takuhaibin",
+      "english": "delivery service"
     },
-    { japanese: "ぐあい", romaji: "guai", english: "condition" },
     {
-      japanese: "どちらさまでしょうか",
-      romaji: "dochira sama deshou ka",
-      english: "Who is this, please?",
+      "japanese": "げんいん",
+      "kanji": "原因",
+      "romaji": "genin",
+      "english": "cause"
     },
-    { japanese: "むかいます", romaji: "mukaimasu", english: "head for" },
     {
-      japanese: "おまたせしました",
-      romaji: "omatase shimashita",
-      english: "Sorry to have kept you waiting",
+      "japanese": "ちゅうしゃ",
+      "kanji": "注射",
+      "romaji": "chuusha",
+      "english": "injection"
     },
-
-    { japanese: "ちしき", romaji: "chishiki", english: "knowledge" },
-    { japanese: "ほうこ", romaji: "houko", english: "treasury" },
     {
-      japanese: "てにはいります",
-      romaji: "te ni hairimasu",
-      english: "[information] come in, reach",
+      "japanese": "しょくよく",
+      "kanji": "食欲",
+      "romaji": "shokuyoku",
+      "english": "appetite"
     },
-    { japanese: "システム", romaji: "shisutemu", english: "system" },
-    { japanese: "たとえば", romaji: "tatoeba", english: "for example" },
-    { japanese: "キーワード", romaji: "kiiwaado", english: "keyword" },
-    { japanese: "いちぶぶん", romaji: "ichibubun", english: "one part" },
     {
-      japanese: "にゅうりょくします",
-      romaji: "nyuuryoku shimasu",
-      english: "input",
+      "japanese": "パンフレット",
+      "kanji": "パンフレット",
+      "romaji": "panfuretto",
+      "english": "pamphlet"
     },
-    { japanese: "びょう", romaji: "byou", english: "second" },
     {
-      japanese: "でます",
-      romaji: "demasu",
-      english: "[a book] be published",
+      "japanese": "ステレオ",
+      "kanji": "ステレオ",
+      "romaji": "sutereo",
+      "english": "stereo"
     },
+    {
+      "japanese": "こちら",
+      "kanji": "こちら",
+      "romaji": "kochira",
+      "english": "my place, my side"
+    },
+    {
+      "japanese": "〜のところ",
+      "kanji": "〜のところ",
+      "romaji": "~ no tokoro",
+      "english": "the place around ~"
+    },
+    {
+      "japanese": "ちょうど",
+      "kanji": "ちょうど",
+      "romaji": "choudo",
+      "english": "just, exactly"
+    },
+    {
+      "japanese": "たったいま",
+      "kanji": "たった今",
+      "romaji": "tatta ima",
+      "english": "just now"
+    },
+    {
+      "japanese": "いまいいでしょうか",
+      "kanji": "居間",
+      "romaji": "ima ii deshou ka",
+      "english": "May I bother you now?"
+    },
+    {
+      "japanese": "ガスサービスセンター",
+      "kanji": "ガスサービスセンター",
+      "romaji": "gasu saabisu sentaa",
+      "english": "gas service center"
+    },
+    {
+      "japanese": "ガスレンジ",
+      "kanji": "ガスレンジ",
+      "romaji": "gasu renji",
+      "english": "gas range, gas cooker"
+    },
+    {
+      "japanese": "ぐあい",
+      "kanji": "具合",
+      "romaji": "guai",
+      "english": "condition"
+    },
+    {
+      "japanese": "どちらさまでしょうか",
+      "kanji": "何方",
+      "romaji": "dochira sama deshou ka",
+      "english": "Who is this, please?"
+    },
+    {
+      "japanese": "むかいます",
+      "kanji": "向かいます",
+      "romaji": "mukaimasu",
+      "english": "head for"
+    },
+    {
+      "japanese": "おまたせしました",
+      "kanji": "お待たせしました",
+      "romaji": "omatase shimashita",
+      "english": "Sorry to have kept you waiting"
+    },
+    {
+      "japanese": "ちしき",
+      "kanji": "知識",
+      "romaji": "chishiki",
+      "english": "knowledge"
+    },
+    {
+      "japanese": "ほうこ",
+      "kanji": "宝庫",
+      "romaji": "houko",
+      "english": "treasury"
+    },
+    {
+      "japanese": "てにはいります",
+      "kanji": "手",
+      "romaji": "te ni hairimasu",
+      "english": "[information] come in, reach"
+    },
+    {
+      "japanese": "システム",
+      "kanji": "システム",
+      "romaji": "shisutemu",
+      "english": "system"
+    },
+    {
+      "japanese": "たとえば",
+      "kanji": "例えば",
+      "romaji": "tatoeba",
+      "english": "for example"
+    },
+    {
+      "japanese": "キーワード",
+      "kanji": "キーワード",
+      "romaji": "kiiwaado",
+      "english": "keyword"
+    },
+    {
+      "japanese": "いちぶぶん",
+      "kanji": "一部分",
+      "romaji": "ichibubun",
+      "english": "one part"
+    },
+    {
+      "japanese": "にゅうりょくします",
+      "kanji": "入力します",
+      "romaji": "nyuuryoku shimasu",
+      "english": "input"
+    },
+    {
+      "japanese": "びょう",
+      "kanji": "秒",
+      "romaji": "byou",
+      "english": "second"
+    },
+    {
+      "japanese": "でます",
+      "kanji": "打",
+      "romaji": "demasu",
+      "english": "[a book] be published"
+    }
   ],
-  47: [
+  "47": [
     {
-      japanese: "あつまります",
-      romaji: "atsumarimasu",
-      english: "[people] gather",
+      "japanese": "あつまります",
+      "kanji": "集まります",
+      "romaji": "atsumarimasu",
+      "english": "[people] gather"
     },
     {
-      japanese: "わかれます",
-      romaji: "wakaremasu",
-      english: "[people] part, separate",
+      "japanese": "わかれます",
+      "kanji": "別れます",
+      "romaji": "wakaremasu",
+      "english": "[people] part, separate"
     },
     {
-      japanese: "ながいきします",
-      romaji: "nagaiki shimasu",
-      english: "live long",
-    },
-
-    {
-      japanese: "します",
-      romaji: "shimasu",
-      english: "[sound/voice] be heard",
-    },
-    { japanese: "します", romaji: "shimasu", english: "taste" },
-    { japanese: "します", romaji: "shimasu", english: "smell" },
-
-    {
-      japanese: "さします",
-      romaji: "sashimasu",
-      english: "put up [an umbrella]",
-    },
-
-    { japanese: "ひどい", romaji: "hidoi", english: "terrible, severe" },
-    {
-      japanese: "こわい",
-      romaji: "kowai",
-      english: "frightening, horrible",
-    },
-
-    {
-      japanese: "てんきよほう",
-      romaji: "tenki yohou",
-      english: "weather forecast",
+      "japanese": "ながいきします",
+      "kanji": "長生きします",
+      "romaji": "nagaiki shimasu",
+      "english": "live long"
     },
     {
-      japanese: "はっぴょう",
-      romaji: "happyou",
-      english: "announcement, presentation",
-    },
-    { japanese: "じっけん", romaji: "jikken", english: "experiment" },
-    { japanese: "じんこう", romaji: "jinkou", english: "population" },
-    { japanese: "におい", romaji: "nioi", english: "smell" },
-
-    { japanese: "かがく", romaji: "kagaku", english: "science" },
-    {
-      japanese: "いがく",
-      romaji: "igaku",
-      english: "medicine, medical science",
-    },
-    { japanese: "ぶんがく", romaji: "bungaku", english: "literature" },
-
-    { japanese: "パトカー", romaji: "patokaa", english: "patrol car" },
-    {
-      japanese: "きゅうきゅうしゃ",
-      romaji: "kyuukyuusha",
-      english: "ambulance",
-    },
-
-    {
-      japanese: "さんせい",
-      romaji: "sansei",
-      english: "approval, agreement",
+      "japanese": "します",
+      "kanji": "縞スカンクします",
+      "romaji": "shimasu",
+      "english": "[sound/voice] be heard"
     },
     {
-      japanese: "はんたい",
-      romaji: "hantai",
-      english: "objection, opposition",
-    },
-
-    { japanese: "だんせい", romaji: "dansei", english: "male, man" },
-    { japanese: "じょせい", romaji: "josei", english: "female, woman" },
-
-    { japanese: "どうも", romaji: "doumo", english: "it appears that" },
-    {
-      japanese: "〜によると",
-      romaji: "~ ni yoru to",
-      english: "according to ~",
-    },
-
-    {
-      japanese: "こいびと",
-      romaji: "koibito",
-      english: "sweetheart, boyfriend, girlfriend",
+      "japanese": "します",
+      "kanji": "縞スカンクします",
+      "romaji": "shimasu",
+      "english": "taste"
     },
     {
-      japanese: "こんやくします",
-      romaji: "konyaku shimasu",
-      english: "get engaged",
-    },
-    { japanese: "あいて", romaji: "aite", english: "the other person" },
-    {
-      japanese: "しりあいます",
-      romaji: "shiriaimasu",
-      english: "get acquainted",
-    },
-
-    {
-      japanese: "へいきんじゅみょう",
-      romaji: "heikin jumyou",
-      english: "average life span",
-    },
-    { japanese: "くらべます", romaji: "kurabemasu", english: "compare" },
-    { japanese: "はかせ", romaji: "hakase", english: "doctor, PhD" },
-    { japanese: "のう", romaji: "nou", english: "brain" },
-    { japanese: "ホルモン", romaji: "horumon", english: "hormone" },
-    {
-      japanese: "けしょうひん",
-      romaji: "keshouhin",
-      english: "cosmetics",
+      "japanese": "します",
+      "kanji": "縞スカンクします",
+      "romaji": "shimasu",
+      "english": "smell"
     },
     {
-      japanese: "しらべ",
-      romaji: "shirabe",
-      english: "survey, research",
+      "japanese": "さします",
+      "kanji": "指します",
+      "romaji": "sashimasu",
+      "english": "put up [an umbrella]"
     },
-    { japanese: "けしょう", romaji: "keshou", english: "makeup" },
+    {
+      "japanese": "ひどい",
+      "kanji": "酷い",
+      "romaji": "hidoi",
+      "english": "terrible, severe"
+    },
+    {
+      "japanese": "こわい",
+      "kanji": "怖い",
+      "romaji": "kowai",
+      "english": "frightening, horrible"
+    },
+    {
+      "japanese": "てんきよほう",
+      "kanji": "天気予報",
+      "romaji": "tenki yohou",
+      "english": "weather forecast"
+    },
+    {
+      "japanese": "はっぴょう",
+      "kanji": "発表",
+      "romaji": "happyou",
+      "english": "announcement, presentation"
+    },
+    {
+      "japanese": "じっけん",
+      "kanji": "実験",
+      "romaji": "jikken",
+      "english": "experiment"
+    },
+    {
+      "japanese": "じんこう",
+      "kanji": "人口",
+      "romaji": "jinkou",
+      "english": "population"
+    },
+    {
+      "japanese": "におい",
+      "kanji": "匂い",
+      "romaji": "nioi",
+      "english": "smell"
+    },
+    {
+      "japanese": "かがく",
+      "kanji": "科学",
+      "romaji": "kagaku",
+      "english": "science"
+    },
+    {
+      "japanese": "いがく",
+      "kanji": "医学",
+      "romaji": "igaku",
+      "english": "medicine, medical science"
+    },
+    {
+      "japanese": "ぶんがく",
+      "kanji": "文学",
+      "romaji": "bungaku",
+      "english": "literature"
+    },
+    {
+      "japanese": "パトカー",
+      "kanji": "パトカー",
+      "romaji": "patokaa",
+      "english": "patrol car"
+    },
+    {
+      "japanese": "きゅうきゅうしゃ",
+      "kanji": "救急車",
+      "romaji": "kyuukyuusha",
+      "english": "ambulance"
+    },
+    {
+      "japanese": "さんせい",
+      "kanji": "賛成",
+      "romaji": "sansei",
+      "english": "approval, agreement"
+    },
+    {
+      "japanese": "はんたい",
+      "kanji": "反対",
+      "romaji": "hantai",
+      "english": "objection, opposition"
+    },
+    {
+      "japanese": "だんせい",
+      "kanji": "男性",
+      "romaji": "dansei",
+      "english": "male, man"
+    },
+    {
+      "japanese": "じょせい",
+      "kanji": "女性",
+      "romaji": "josei",
+      "english": "female, woman"
+    },
+    {
+      "japanese": "どうも",
+      "kanji": "獰猛",
+      "romaji": "doumo",
+      "english": "it appears that"
+    },
+    {
+      "japanese": "〜によると",
+      "kanji": "〜によると",
+      "romaji": "~ ni yoru to",
+      "english": "according to ~"
+    },
+    {
+      "japanese": "こいびと",
+      "kanji": "恋人",
+      "romaji": "koibito",
+      "english": "sweetheart, boyfriend, girlfriend"
+    },
+    {
+      "japanese": "こんやくします",
+      "kanji": "婚約します",
+      "romaji": "konyaku shimasu",
+      "english": "get engaged"
+    },
+    {
+      "japanese": "あいて",
+      "kanji": "相手",
+      "romaji": "aite",
+      "english": "the other person"
+    },
+    {
+      "japanese": "しりあいます",
+      "kanji": "知り合います",
+      "romaji": "shiriaimasu",
+      "english": "get acquainted"
+    },
+    {
+      "japanese": "へいきんじゅみょう",
+      "kanji": "平均寿命",
+      "romaji": "heikin jumyou",
+      "english": "average life span"
+    },
+    {
+      "japanese": "くらべます",
+      "kanji": "比べます",
+      "romaji": "kurabemasu",
+      "english": "compare"
+    },
+    {
+      "japanese": "はかせ",
+      "kanji": "博士",
+      "romaji": "hakase",
+      "english": "doctor, PhD"
+    },
+    {
+      "japanese": "のう",
+      "kanji": "能",
+      "romaji": "nou",
+      "english": "brain"
+    },
+    {
+      "japanese": "ホルモン",
+      "kanji": "ホルモン",
+      "romaji": "horumon",
+      "english": "hormone"
+    },
+    {
+      "japanese": "けしょうひん",
+      "kanji": "化粧品",
+      "romaji": "keshouhin",
+      "english": "cosmetics"
+    },
+    {
+      "japanese": "しらべ",
+      "kanji": "調べ",
+      "romaji": "shirabe",
+      "english": "survey, research"
+    },
+    {
+      "japanese": "けしょう",
+      "kanji": "化粧",
+      "romaji": "keshou",
+      "english": "makeup"
+    }
   ],
-  48: [
+  "48": [
     {
-      japanese: "おろします",
-      romaji: "oroshimasu",
-      english: "put down, lower",
+      "japanese": "おろします",
+      "kanji": "下ろします",
+      "romaji": "oroshimasu",
+      "english": "put down, lower"
     },
     {
-      japanese: "とどけます",
-      romaji: "todokemasu",
-      english: "deliver, report",
+      "japanese": "とどけます",
+      "kanji": "届けます",
+      "romaji": "todokemasu",
+      "english": "deliver, report"
     },
     {
-      japanese: "せわをします",
-      romaji: "sewa o shimasu",
-      english: "take care of ~",
-    },
-
-    { japanese: "いや", romaji: "iya", english: "unwilling, reluctant" },
-    { japanese: "きびしい", romaji: "kibishii", english: "strict, hard" },
-
-    { japanese: "じゅく", romaji: "juku", english: "cram school" },
-    {
-      japanese: "スケジュール",
-      romaji: "sukejuuru",
-      english: "schedule",
-    },
-
-    { japanese: "せいと", romaji: "seito", english: "pupil, student" },
-    {
-      japanese: "もの",
-      romaji: "mono",
-      english: "person (one's relative or subordinate)",
-    },
-
-    {
-      japanese: "にゅうかん",
-      romaji: "nyuukan",
-      english: "Immigration Bureau",
+      "japanese": "せわをします",
+      "kanji": "世話します",
+      "romaji": "sewa o shimasu",
+      "english": "take care of ~"
     },
     {
-      japanese: "さいにゅうこくビザ",
-      romaji: "sainyuukoku biza",
-      english: "re-entry visa",
-    },
-
-    { japanese: "じゆうに", romaji: "jiyuu ni", english: "freely" },
-    { japanese: "〜かん", romaji: "~kan", english: "for ~ (duration)" },
-
-    {
-      japanese: "ひさしぶり",
-      romaji: "hisashiburi",
-      english: "after a long time",
+      "japanese": "いや",
+      "kanji": "嫌",
+      "romaji": "iya",
+      "english": "unwilling, reluctant"
     },
     {
-      japanese: "えいぎょう",
-      romaji: "eigyou",
-      english: "business, sales",
+      "japanese": "きびしい",
+      "kanji": "厳しい",
+      "romaji": "kibishii",
+      "english": "strict, hard"
     },
     {
-      japanese: "それまでに",
-      romaji: "sore made ni",
-      english: "by that time",
+      "japanese": "じゅく",
+      "kanji": "塾",
+      "romaji": "juku",
+      "english": "cram school"
     },
     {
-      japanese: "かまいません",
-      romaji: "kamaimasen",
-      english: "it's all right, it doesn't matter",
+      "japanese": "スケジュール",
+      "kanji": "スケジュール",
+      "romaji": "sukejuuru",
+      "english": "schedule"
     },
     {
-      japanese: "たのしみます",
-      romaji: "tanoshimimasu",
-      english: "enjoy oneself",
-    },
-
-    { japanese: "もともと", romaji: "motomoto", english: "originally" },
-    { japanese: "いっせいき", romaji: "isseiki", english: "-th century" },
-
-    {
-      japanese: "かわりをします",
-      romaji: "kawari o shimasu",
-      english: "be a substitute, replacement",
-    },
-    { japanese: "スピード", romaji: "supiido", english: "speed" },
-    {
-      japanese: "きょうそうします",
-      romaji: "kyousou shimasu",
-      english: "race, compete",
-    },
-    { japanese: "サーカス", romaji: "saakasu", english: "circus" },
-    { japanese: "げい", romaji: "gei", english: "performance, trick" },
-
-    {
-      japanese: "うつくしい",
-      romaji: "utsukushii",
-      english: "beautiful",
+      "japanese": "せいと",
+      "kanji": "姓",
+      "romaji": "seito",
+      "english": "pupil, student"
     },
     {
-      japanese: "すがた",
-      romaji: "sugata",
-      english: "figure, appearance",
+      "japanese": "もの",
+      "kanji": "物",
+      "romaji": "mono",
+      "english": "person (one's relative or subordinate)"
     },
-    { japanese: "こころ", romaji: "kokoro", english: "heart, mind" },
-
-    { japanese: "とらえます", romaji: "toraemasu", english: "catch" },
-    { japanese: "〜にとって", romaji: "~ ni totte", english: "for ~" },
+    {
+      "japanese": "にゅうかん",
+      "kanji": "入館",
+      "romaji": "nyuukan",
+      "english": "Immigration Bureau"
+    },
+    {
+      "japanese": "さいにゅうこくビザ",
+      "kanji": "さいにゅうこくビザ",
+      "romaji": "sainyuukoku biza",
+      "english": "re-entry visa"
+    },
+    {
+      "japanese": "じゆうに",
+      "kanji": "自由に",
+      "romaji": "jiyuu ni",
+      "english": "freely"
+    },
+    {
+      "japanese": "〜かん",
+      "kanji": "〜かん",
+      "romaji": "~kan",
+      "english": "for ~ (duration)"
+    },
+    {
+      "japanese": "ひさしぶり",
+      "kanji": "久しぶり",
+      "romaji": "hisashiburi",
+      "english": "after a long time"
+    },
+    {
+      "japanese": "えいぎょう",
+      "kanji": "営業",
+      "romaji": "eigyou",
+      "english": "business, sales"
+    },
+    {
+      "japanese": "それまでに",
+      "kanji": "其れまで",
+      "romaji": "sore made ni",
+      "english": "by that time"
+    },
+    {
+      "japanese": "かまいません",
+      "kanji": "構いません",
+      "romaji": "kamaimasen",
+      "english": "it's all right, it doesn't matter"
+    },
+    {
+      "japanese": "たのしみます",
+      "kanji": "楽しみます",
+      "romaji": "tanoshimimasu",
+      "english": "enjoy oneself"
+    },
+    {
+      "japanese": "もともと",
+      "kanji": "元々",
+      "romaji": "motomoto",
+      "english": "originally"
+    },
+    {
+      "japanese": "いっせいき",
+      "kanji": "一世紀",
+      "romaji": "isseiki",
+      "english": "-th century"
+    },
+    {
+      "japanese": "かわりをします",
+      "kanji": "代わりします",
+      "romaji": "kawari o shimasu",
+      "english": "be a substitute, replacement"
+    },
+    {
+      "japanese": "スピード",
+      "kanji": "スピード",
+      "romaji": "supiido",
+      "english": "speed"
+    },
+    {
+      "japanese": "きょうそうします",
+      "kanji": "競争します",
+      "romaji": "kyousou shimasu",
+      "english": "race, compete"
+    },
+    {
+      "japanese": "サーカス",
+      "kanji": "サーカス",
+      "romaji": "saakasu",
+      "english": "circus"
+    },
+    {
+      "japanese": "げい",
+      "kanji": "芸",
+      "romaji": "gei",
+      "english": "performance, trick"
+    },
+    {
+      "japanese": "うつくしい",
+      "kanji": "美しい",
+      "romaji": "utsukushii",
+      "english": "beautiful"
+    },
+    {
+      "japanese": "すがた",
+      "kanji": "姿",
+      "romaji": "sugata",
+      "english": "figure, appearance"
+    },
+    {
+      "japanese": "こころ",
+      "kanji": "心",
+      "romaji": "kokoro",
+      "english": "heart, mind"
+    },
+    {
+      "japanese": "とらえます",
+      "kanji": "捉えます",
+      "romaji": "toraemasu",
+      "english": "catch"
+    },
+    {
+      "japanese": "〜にとって",
+      "kanji": "〜にとって",
+      "romaji": "~ ni totte",
+      "english": "for ~"
+    }
   ],
-  49: [
+  "49": [
     {
-      japanese: "つとめます",
-      romaji: "tsutomemasu",
-      english: "work [for a company]",
+      "japanese": "つとめます",
+      "kanji": "勤めます",
+      "romaji": "tsutomemasu",
+      "english": "work [for a company]"
     },
     {
-      japanese: "やすみます",
-      romaji: "yasumimasu",
-      english: "go to bed, sleep",
+      "japanese": "やすみます",
+      "kanji": "休みます",
+      "romaji": "yasumimasu",
+      "english": "go to bed, sleep"
     },
     {
-      japanese: "かけます",
-      romaji: "kakemasu",
-      english: "sit on [a chair]",
+      "japanese": "かけます",
+      "kanji": "掛けます",
+      "romaji": "kakemasu",
+      "english": "sit on [a chair]"
     },
     {
-      japanese: "すごします",
-      romaji: "sugoshimasu",
-      english: "spend (time), pass (time)",
+      "japanese": "すごします",
+      "kanji": "過ごします",
+      "romaji": "sugoshimasu",
+      "english": "spend (time), pass (time)"
     },
     {
-      japanese: "よります",
-      romaji: "yorimasu",
-      english: "drop in [at a bank]",
-    },
-
-    {
-      japanese: "いらっしゃいます",
-      romaji: "irasshaimasu",
-      english: "be, go, come (respectful)",
+      "japanese": "よります",
+      "kanji": "夜",
+      "romaji": "yorimasu",
+      "english": "drop in [at a bank]"
     },
     {
-      japanese: "めしあがります",
-      romaji: "meshiagarimasu",
-      english: "eat, drink (respectful)",
+      "japanese": "いらっしゃいます",
+      "kanji": "いらっしゃいます",
+      "romaji": "irasshaimasu",
+      "english": "be, go, come (respectful)"
     },
     {
-      japanese: "おっしゃいます",
-      romaji: "osshaimasu",
-      english: "say (respectful)",
+      "japanese": "めしあがります",
+      "kanji": "召し上がります",
+      "romaji": "meshiagarimasu",
+      "english": "eat, drink (respectful)"
     },
     {
-      japanese: "なさいます",
-      romaji: "nasaimasu",
-      english: "do (respectful)",
+      "japanese": "おっしゃいます",
+      "kanji": "仰ます",
+      "romaji": "osshaimasu",
+      "english": "say (respectful)"
     },
     {
-      japanese: "ごらんになります",
-      romaji: "goran ni narimasu",
-      english: "see, look at (respectful)",
+      "japanese": "なさいます",
+      "kanji": "なさいます",
+      "romaji": "nasaimasu",
+      "english": "do (respectful)"
     },
     {
-      japanese: "ごぞんじです",
-      romaji: "gozonji desu",
-      english: "know (respectful)",
-    },
-
-    {
-      japanese: "あいさつ",
-      romaji: "aisatsu",
-      english: "greeting, address",
-    },
-
-    { japanese: "はいざら", romaji: "haizara", english: "ashtray" },
-    {
-      japanese: "りょかん",
-      romaji: "ryokan",
-      english: "Japanese-style inn",
+      "japanese": "ごらんになります",
+      "kanji": "ご覧",
+      "romaji": "goran ni narimasu",
+      "english": "see, look at (respectful)"
     },
     {
-      japanese: "かいじょう",
-      romaji: "kaijou",
-      english: "meeting place, hall",
-    },
-    { japanese: "バスてい", romaji: "basu tei", english: "bus stop" },
-    { japanese: "ぼうえき", romaji: "boueki", english: "trade" },
-
-    {
-      japanese: "〜さま",
-      romaji: "~sama",
-      english: "respectful equivalent of ~san",
-    },
-
-    {
-      japanese: "かえりに",
-      romaji: "kaeri ni",
-      english: "on the way back",
-    },
-    { japanese: "たまに", romaji: "tamani", english: "once in a while" },
-    {
-      japanese: "ちっとも",
-      romaji: "chittomo",
-      english: "not at all (with negatives)",
+      "japanese": "ごぞんじです",
+      "kanji": "五",
+      "romaji": "gozonji desu",
+      "english": "know (respectful)"
     },
     {
-      japanese: "えんりょなく",
-      romaji: "enryo naku",
-      english: "without reserve, without hesitation",
-    },
-
-    {
-      japanese: "いちねんいちくみ",
-      romaji: "ichinen ichikumi",
-      english: "Class 1 of Grade 1",
-    },
-    { japanese: "では", romaji: "dewa", english: "well, then" },
-    {
-      japanese: "だします",
-      romaji: "dashimasu",
-      english: "run [a fever]",
+      "japanese": "あいさつ",
+      "kanji": "挨拶",
+      "romaji": "aisatsu",
+      "english": "greeting, address"
     },
     {
-      japanese: "よろしくおつたえください",
-      romaji: "yoroshiku otsutae kudasai",
-      english: "Please give my best regards",
+      "japanese": "はいざら",
+      "kanji": "灰皿",
+      "romaji": "haizara",
+      "english": "ashtray"
     },
     {
-      japanese: "しつれいいたします",
-      romaji: "shitsurei itashimasu",
-      english: "Good-bye / Excuse me (humble)",
-    },
-
-    { japanese: "こうし", romaji: "koushi", english: "lecturer" },
-    {
-      japanese: "たくの〜",
-      romaji: "taku no ~",
-      english: "many ~, much ~",
+      "japanese": "りょかん",
+      "kanji": "旅館",
+      "romaji": "ryokan",
+      "english": "Japanese-style inn"
     },
     {
-      japanese: "さくひん",
-      romaji: "sakuhin",
-      english: "work (of art, etc.)",
+      "japanese": "かいじょう",
+      "kanji": "会場",
+      "romaji": "kaijou",
+      "english": "meeting place, hall"
     },
     {
-      japanese: "じゅしょうします",
-      romaji: "jushou shimasu",
-      english: "be awarded a prize",
+      "japanese": "バスてい",
+      "kanji": "バスてい",
+      "romaji": "basu tei",
+      "english": "bus stop"
     },
     {
-      japanese: "せかいてきに",
-      romaji: "sekaiteki ni",
-      english: "world-wide",
-    },
-    { japanese: "さっか", romaji: "sakka", english: "novelist, writer" },
-    {
-      japanese: "〜でいらっしゃいます",
-      romaji: "~ de irasshaimasu",
-      english: "be (respectful equivalent of desu)",
-    },
-    { japanese: "ちょうなん", romaji: "chounan", english: "eldest son" },
-    {
-      japanese: "しょうがい",
-      romaji: "shougai",
-      english: "handicap, defect",
+      "japanese": "ぼうえき",
+      "kanji": "貿易",
+      "romaji": "boueki",
+      "english": "trade"
     },
     {
-      japanese: "おもちです",
-      romaji: "omochi desu",
-      english: "have (respectful)",
+      "japanese": "〜さま",
+      "kanji": "〜さま",
+      "romaji": "~sama",
+      "english": "respectful equivalent of ~san"
     },
     {
-      japanese: "さっきょく",
-      romaji: "sakkyoku",
-      english: "composition (music)",
+      "japanese": "かえりに",
+      "kanji": "帰り荷",
+      "romaji": "kaeri ni",
+      "english": "on the way back"
     },
-    { japanese: "かつどう", romaji: "katsudou", english: "activity" },
     {
-      japanese: "それでは",
-      romaji: "soredewa",
-      english: "well then, so",
+      "japanese": "たまに",
+      "kanji": "偶に",
+      "romaji": "tamani",
+      "english": "once in a while"
     },
+    {
+      "japanese": "ちっとも",
+      "kanji": "些とも",
+      "romaji": "chittomo",
+      "english": "not at all (with negatives)"
+    },
+    {
+      "japanese": "えんりょなく",
+      "kanji": "遠慮なく",
+      "romaji": "enryo naku",
+      "english": "without reserve, without hesitation"
+    },
+    {
+      "japanese": "いちねんいちくみ",
+      "kanji": "一年",
+      "romaji": "ichinen ichikumi",
+      "english": "Class 1 of Grade 1"
+    },
+    {
+      "japanese": "では",
+      "kanji": "出端",
+      "romaji": "dewa",
+      "english": "well, then"
+    },
+    {
+      "japanese": "だします",
+      "kanji": "出します",
+      "romaji": "dashimasu",
+      "english": "run [a fever]"
+    },
+    {
+      "japanese": "よろしくおつたえください",
+      "kanji": "宜しく",
+      "romaji": "yoroshiku otsutae kudasai",
+      "english": "Please give my best regards"
+    },
+    {
+      "japanese": "しつれいいたします",
+      "kanji": "しつれいいたします",
+      "romaji": "shitsurei itashimasu",
+      "english": "Good-bye / Excuse me (humble)"
+    },
+    {
+      "japanese": "こうし",
+      "kanji": "講師",
+      "romaji": "koushi",
+      "english": "lecturer"
+    },
+    {
+      "japanese": "たくの〜",
+      "kanji": "宅",
+      "romaji": "taku no ~",
+      "english": "many ~, much ~"
+    },
+    {
+      "japanese": "さくひん",
+      "kanji": "作品",
+      "romaji": "sakuhin",
+      "english": "work (of art, etc.)"
+    },
+    {
+      "japanese": "じゅしょうします",
+      "kanji": "受賞します",
+      "romaji": "jushou shimasu",
+      "english": "be awarded a prize"
+    },
+    {
+      "japanese": "せかいてきに",
+      "kanji": "世界的",
+      "romaji": "sekaiteki ni",
+      "english": "world-wide"
+    },
+    {
+      "japanese": "さっか",
+      "kanji": "作家",
+      "romaji": "sakka",
+      "english": "novelist, writer"
+    },
+    {
+      "japanese": "〜でいらっしゃいます",
+      "kanji": "〜でいらっしゃいます",
+      "romaji": "~ de irasshaimasu",
+      "english": "be (respectful equivalent of desu)"
+    },
+    {
+      "japanese": "ちょうなん",
+      "kanji": "長男",
+      "romaji": "chounan",
+      "english": "eldest son"
+    },
+    {
+      "japanese": "しょうがい",
+      "kanji": "障害",
+      "romaji": "shougai",
+      "english": "handicap, defect"
+    },
+    {
+      "japanese": "おもちです",
+      "kanji": "尾",
+      "romaji": "omochi desu",
+      "english": "have (respectful)"
+    },
+    {
+      "japanese": "さっきょく",
+      "kanji": "作曲",
+      "romaji": "sakkyoku",
+      "english": "composition (music)"
+    },
+    {
+      "japanese": "かつどう",
+      "kanji": "活動",
+      "romaji": "katsudou",
+      "english": "activity"
+    },
+    {
+      "japanese": "それでは",
+      "kanji": "それでは",
+      "romaji": "soredewa",
+      "english": "well then, so"
+    }
   ],
-  50: [
+  "50": [
     {
-      japanese: "まいります",
-      romaji: "mairimasu",
-      english: "go, come (humble)",
-    },
-    { japanese: "おります", romaji: "orimasu", english: "be (humble)" },
-    {
-      japanese: "いただきます",
-      romaji: "itadakimasu",
-      english: "eat, drink, receive (humble)",
-    },
-
-    {
-      japanese: "もうします",
-      romaji: "moushimasu",
-      english: "say (humble)",
+      "japanese": "まいります",
+      "kanji": "参ります",
+      "romaji": "mairimasu",
+      "english": "go, come (humble)"
     },
     {
-      japanese: "いたします",
-      romaji: "itashimasu",
-      english: "do (humble)",
+      "japanese": "おります",
+      "kanji": "降りります",
+      "romaji": "orimasu",
+      "english": "be (humble)"
     },
     {
-      japanese: "はいけんします",
-      romaji: "haiken shimasu",
-      english: "see (humble)",
+      "japanese": "いただきます",
+      "kanji": "頂きます",
+      "romaji": "itadakimasu",
+      "english": "eat, drink, receive (humble)"
     },
     {
-      japanese: "ぞんじます",
-      romaji: "zonjimasu",
-      english: "know (humble)",
+      "japanese": "もうします",
+      "kanji": "猛します",
+      "romaji": "moushimasu",
+      "english": "say (humble)"
     },
     {
-      japanese: "うかがいます",
-      romaji: "ukagaimasu",
-      english: "ask, hear, visit (humble)",
-    },
-
-    {
-      japanese: "おめにかかります",
-      romaji: "ome ni kakarimasu",
-      english: "meet (humble)",
+      "japanese": "いたします",
+      "kanji": "致します",
+      "romaji": "itashimasu",
+      "english": "do (humble)"
     },
     {
-      japanese: "ございます",
-      romaji: "gozaimasu",
-      english: "be (polite)",
+      "japanese": "はいけんします",
+      "kanji": "拝見します",
+      "romaji": "haiken shimasu",
+      "english": "see (humble)"
     },
     {
-      japanese: "〜でございます",
-      romaji: "~ de gozaimasu",
-      english: "be (polite equivalent of desu)",
-    },
-
-    { japanese: "わたくし", romaji: "watakushi", english: "I (humble)" },
-    { japanese: "ガイド", romaji: "gaido", english: "guide" },
-
-    {
-      japanese: "おたく",
-      romaji: "otaku",
-      english: "(someone else's) house",
-    },
-    { japanese: "こうがい", romaji: "kougai", english: "suburbs" },
-
-    { japanese: "アルバム", romaji: "arubamu", english: "album" },
-
-    {
-      japanese: "さらいしゅう",
-      romaji: "saraishuu",
-      english: "the week after next",
+      "japanese": "ぞんじます",
+      "kanji": "存じます",
+      "romaji": "zonjimasu",
+      "english": "know (humble)"
     },
     {
-      japanese: "さらいげつ",
-      romaji: "saraigetsu",
-      english: "the month after next",
+      "japanese": "うかがいます",
+      "kanji": "伺います",
+      "romaji": "ukagaimasu",
+      "english": "ask, hear, visit (humble)"
     },
     {
-      japanese: "さらいねん",
-      romaji: "sarainen",
-      english: "the year after next",
-    },
-    { japanese: "はんとし", romaji: "hantoshi", english: "half a year" },
-
-    {
-      japanese: "さいしょに",
-      romaji: "saisho ni",
-      english: "first of all",
-    },
-    { japanese: "さいごに", romaji: "saigo ni", english: "lastly" },
-    { japanese: "ただいま", romaji: "tadaima", english: "now" },
-
-    {
-      japanese: "きんちょうします",
-      romaji: "kinchou shimasu",
-      english: "become tense, be strained",
+      "japanese": "おめにかかります",
+      "kanji": "お目にかかります",
+      "romaji": "ome ni kakarimasu",
+      "english": "meet (humble)"
     },
     {
-      japanese: "ほうそうします",
-      romaji: "housou shimasu",
-      english: "broadcast",
+      "japanese": "ございます",
+      "kanji": "御座います",
+      "romaji": "gozaimasu",
+      "english": "be (polite)"
     },
     {
-      japanese: "とります",
-      romaji: "torimasu",
-      english: "record on video",
-    },
-
-    { japanese: "しょうきん", romaji: "shoukin", english: "prize money" },
-    { japanese: "しぜん", romaji: "shizen", english: "nature" },
-    { japanese: "きりん", romaji: "kirin", english: "giraffe" },
-    { japanese: "ぞう", romaji: "zou", english: "elephant" },
-    { japanese: "ころ", romaji: "koro", english: "times, days" },
-
-    {
-      japanese: "かないます",
-      romaji: "kanaimasu",
-      english: "[dream] be realized",
+      "japanese": "〜でございます",
+      "kanji": "〜でございます",
+      "romaji": "~ de gozaimasu",
+      "english": "be (polite equivalent of desu)"
     },
     {
-      japanese: "ひとことよろしいでしょうか",
-      romaji: "hitokoto yoroshii deshou ka",
-      english: "May I say one word?",
-    },
-
-    {
-      japanese: "きょうりょくします",
-      romaji: "kyouryoku shimasu",
-      english: "cooperate",
+      "japanese": "わたくし",
+      "kanji": "私",
+      "romaji": "watakushi",
+      "english": "I (humble)"
     },
     {
-      japanese: "こころから",
-      romaji: "kokoro kara",
-      english: "from my heart",
+      "japanese": "ガイド",
+      "kanji": "ガイド",
+      "romaji": "gaido",
+      "english": "guide"
     },
     {
-      japanese: "かんしゃします",
-      romaji: "kansha shimasu",
-      english: "be grateful, be thankful",
-    },
-
-    { japanese: "おれい", romaji: "orei", english: "gratitude, thanks" },
-    { japanese: "はいけい", romaji: "haikei", english: "Dear ~" },
-    {
-      japanese: "うつくしい",
-      romaji: "utsukushii",
-      english: "beautiful",
-    },
-
-    {
-      japanese: "めいわく",
-      romaji: "meiwaku",
-      english: "trouble, annoyance, inconvenience",
+      "japanese": "おたく",
+      "kanji": "お宅",
+      "romaji": "otaku",
+      "english": "(someone else's) house"
     },
     {
-      japanese: "いかします",
-      romaji: "ikashimasu",
-      english: "make good use of",
+      "japanese": "こうがい",
+      "kanji": "郊外",
+      "romaji": "kougai",
+      "english": "suburbs"
     },
-    { japanese: "おしろ", romaji: "oshiro", english: "castle" },
-    { japanese: "けいぐ", romaji: "keigu", english: "Sincerely yours" },
-  ],
+    {
+      "japanese": "アルバム",
+      "kanji": "アルバム",
+      "romaji": "arubamu",
+      "english": "album"
+    },
+    {
+      "japanese": "さらいしゅう",
+      "kanji": "再来週",
+      "romaji": "saraishuu",
+      "english": "the week after next"
+    },
+    {
+      "japanese": "さらいげつ",
+      "kanji": "再来月",
+      "romaji": "saraigetsu",
+      "english": "the month after next"
+    },
+    {
+      "japanese": "さらいねん",
+      "kanji": "再来年",
+      "romaji": "sarainen",
+      "english": "the year after next"
+    },
+    {
+      "japanese": "はんとし",
+      "kanji": "半年",
+      "romaji": "hantoshi",
+      "english": "half a year"
+    },
+    {
+      "japanese": "さいしょに",
+      "kanji": "最初",
+      "romaji": "saisho ni",
+      "english": "first of all"
+    },
+    {
+      "japanese": "さいごに",
+      "kanji": "最後",
+      "romaji": "saigo ni",
+      "english": "lastly"
+    },
+    {
+      "japanese": "ただいま",
+      "kanji": "只今",
+      "romaji": "tadaima",
+      "english": "now"
+    },
+    {
+      "japanese": "きんちょうします",
+      "kanji": "緊張します",
+      "romaji": "kinchou shimasu",
+      "english": "become tense, be strained"
+    },
+    {
+      "japanese": "ほうそうします",
+      "kanji": "放送します",
+      "romaji": "housou shimasu",
+      "english": "broadcast"
+    },
+    {
+      "japanese": "とります",
+      "kanji": "撮ります",
+      "romaji": "torimasu",
+      "english": "record on video"
+    },
+    {
+      "japanese": "しょうきん",
+      "kanji": "賞金",
+      "romaji": "shoukin",
+      "english": "prize money"
+    },
+    {
+      "japanese": "しぜん",
+      "kanji": "自然",
+      "romaji": "shizen",
+      "english": "nature"
+    },
+    {
+      "japanese": "きりん",
+      "kanji": "麒麟",
+      "romaji": "kirin",
+      "english": "giraffe"
+    },
+    {
+      "japanese": "ぞう",
+      "kanji": "象",
+      "romaji": "zou",
+      "english": "elephant"
+    },
+    {
+      "japanese": "ころ",
+      "kanji": "頃",
+      "romaji": "koro",
+      "english": "times, days"
+    },
+    {
+      "japanese": "かないます",
+      "kanji": "叶います",
+      "romaji": "kanaimasu",
+      "english": "[dream] be realized"
+    },
+    {
+      "japanese": "ひとことよろしいでしょうか",
+      "kanji": "一言よろしいでしょうか",
+      "romaji": "hitokoto yoroshii deshou ka",
+      "english": "May I say one word?"
+    },
+    {
+      "japanese": "きょうりょくします",
+      "kanji": "協力します",
+      "romaji": "kyouryoku shimasu",
+      "english": "cooperate"
+    },
+    {
+      "japanese": "こころから",
+      "kanji": "心から",
+      "romaji": "kokoro kara",
+      "english": "from my heart"
+    },
+    {
+      "japanese": "かんしゃします",
+      "kanji": "感謝します",
+      "romaji": "kansha shimasu",
+      "english": "be grateful, be thankful"
+    },
+    {
+      "japanese": "おれい",
+      "kanji": "お礼",
+      "romaji": "orei",
+      "english": "gratitude, thanks"
+    },
+    {
+      "japanese": "はいけい",
+      "kanji": "背景",
+      "romaji": "haikei",
+      "english": "Dear ~"
+    },
+    {
+      "japanese": "うつくしい",
+      "kanji": "美しい",
+      "romaji": "utsukushii",
+      "english": "beautiful"
+    },
+    {
+      "japanese": "めいわく",
+      "kanji": "迷惑",
+      "romaji": "meiwaku",
+      "english": "trouble, annoyance, inconvenience"
+    },
+    {
+      "japanese": "いかします",
+      "kanji": "生かします",
+      "romaji": "ikashimasu",
+      "english": "make good use of"
+    },
+    {
+      "japanese": "おしろ",
+      "kanji": "お城",
+      "romaji": "oshiro",
+      "english": "castle"
+    },
+    {
+      "japanese": "けいぐ",
+      "kanji": "敬具",
+      "romaji": "keigu",
+      "english": "Sincerely yours"
+    }
+  ]
 };
 
 export default n4Vocab;

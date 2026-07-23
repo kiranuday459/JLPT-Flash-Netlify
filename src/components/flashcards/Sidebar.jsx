@@ -4,7 +4,6 @@ import {
   Menu,
   X,
   Zap,
-  ChevronDown,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -30,36 +29,30 @@ function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle 
 
   const glowShadow = isOpen
     ? isViolet
-      ? "shadow-[0_0_25px_rgba(139,92,246,0.25)] border-violet-500/60 bg-white/[0.08]"
+      ? "shadow-[0_0_25px_rgba(139,92,246,0.25)] border-violet-400/60 bg-white/[0.12]"
       : isPink
-      ? "shadow-[0_0_25px_rgba(236,72,153,0.25)] border-pink-500/60 bg-white/[0.08]"
+      ? "shadow-[0_0_25px_rgba(236,72,153,0.25)] border-pink-400/60 bg-white/[0.12]"
       : isEmerald
-      ? "shadow-[0_0_25px_rgba(16,185,129,0.25)] border-emerald-500/60 bg-white/[0.08]"
-      : "shadow-[0_0_20px_rgba(255,255,255,0.1)] border-white/30 bg-white/[0.08]"
-    : "shadow-[0_4px_12px_rgba(0,0,0,0.15)] border-white/10 hover:border-white/20 hover:bg-white/[0.06]";
+      ? "shadow-[0_0_25px_rgba(16,185,129,0.25)] border-emerald-400/60 bg-white/[0.12]"
+      : "shadow-[0_0_20px_rgba(255,255,255,0.15)] border-white/40 bg-white/[0.12]"
+    : "shadow-[0_4px_12px_rgba(0,0,0,0.15)] border-white/15 hover:border-white/25 hover:bg-white/[0.08]";
 
   const neonGlowContainer = isViolet
-    ? "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(139,92,246,0.12)] border-violet-500/25"
+    ? "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(139,92,246,0.2)] border-violet-400/30"
     : isPink
-    ? "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(236,72,153,0.12)] border-pink-500/25"
+    ? "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(236,72,153,0.2)] border-pink-400/30"
     : isEmerald
-    ? "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(16,185,129,0.12)] border-emerald-500/25"
-    : "shadow-[0_20px_50px_rgba(0,0,0,0.6),_0_0_20px_rgba(255,255,255,0.05)] border-white/15";
+    ? "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(16,185,129,0.2)] border-emerald-400/30"
+    : "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(38,204,255,0.15)] border-cyan-400/20";
 
   return (
     <div className="relative w-full" ref={containerRef}>
       <button
         type="button"
         onClick={() => onToggle(!isOpen)}
-        className={`w-full bg-white/[0.03] border text-white/90 py-2.5 px-4 rounded-xl text-sm font-semibold cursor-pointer focus:outline-none transition-all duration-300 backdrop-blur-lg flex justify-between items-center ${glowShadow}`}
+        className={`w-full bg-white/[0.05] border text-white/90 py-2.5 px-4 rounded-xl text-sm font-semibold cursor-pointer focus:outline-none transition-all duration-300 backdrop-blur-xl flex justify-center items-center text-center ${glowShadow}`}
       >
-        <span className="truncate pr-2">{displayLabel}</span>
-        <ChevronDown
-          size={16}
-          className={`text-white/40 flex-shrink-0 transition-transform duration-300 ${
-            isOpen ? "rotate-180 text-white/80" : ""
-          }`}
-        />
+        <span className="truncate">{displayLabel}</span>
       </button>
 
       <AnimatePresence>
@@ -69,26 +62,14 @@ function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle 
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.96 }}
             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className={`absolute top-[calc(100%+8px)] left-0 right-0 bg-gradient-to-b from-[#0f1130]/90 to-[#07081e]/95 border rounded-2xl overflow-y-auto max-h-80 scrollbar-hide z-50 backdrop-blur-2xl ${neonGlowContainer}`}
+            className={`absolute top-[calc(100%+8px)] left-0 right-0 bg-gradient-to-br from-[#1b3d68]/90 via-[#13446b]/85 to-[#0b213b]/95 backdrop-blur-2xl border border-cyan-400/20 border-t-white/30 rounded-2xl overflow-y-auto max-h-80 scrollbar-hide z-50 shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(38,204,255,0.15)] ${neonGlowContainer}`}
           >
             <div className="py-1 px-1">
               {options.map((opt) => {
                 const isSelected = opt.value === value;
                 const optionActiveStyle = isSelected
-                  ? isViolet
-                    ? "bg-violet-500/20 text-violet-200 border-l-2 border-violet-400 pl-4 font-bold"
-                    : isPink
-                    ? "bg-pink-500/20 text-pink-200 border-l-2 border-pink-400 pl-4 font-bold"
-                    : isEmerald
-                    ? "bg-emerald-500/20 text-emerald-200 border-l-2 border-emerald-400 pl-4 font-bold"
-                    : "bg-white/15 text-white pl-4 font-bold"
-                  : isViolet
-                  ? "text-white/70 hover:text-white hover:bg-violet-500/10 hover:pl-5 font-semibold"
-                  : isPink
-                  ? "text-white/70 hover:text-white hover:bg-pink-500/10 hover:pl-5 font-semibold"
-                  : isEmerald
-                  ? "text-white/70 hover:text-white hover:bg-emerald-500/10 hover:pl-5 font-semibold"
-                  : "text-white/70 hover:text-white hover:bg-white/5 hover:pl-5 font-semibold";
+                  ? "bg-gradient-to-r from-[#394d8f] via-[#4158a6] to-[#2e3e78] text-white font-extrabold border-2 border-[#758de8] shadow-[0_4px_18px_rgba(65,88,166,0.6),_0_0_12px_rgba(117,141,232,0.35)] rounded-xl scale-[1.02]"
+                  : "text-white/75 hover:text-white hover:bg-white/10 font-semibold rounded-xl hover:scale-[1.01]";
 
                 return (
                   <div
@@ -97,7 +78,7 @@ function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle 
                       onChange({ target: { value: opt.value } });
                       onToggle(false);
                     }}
-                    className={`w-full py-2.5 px-3 rounded-lg text-left text-sm cursor-pointer transition-all duration-200 mb-0.5 last:mb-0 ${optionActiveStyle}`}
+                    className={`w-full py-2.5 px-3 text-center text-sm cursor-pointer transition-all duration-200 mb-1 last:mb-0 ${optionActiveStyle}`}
                   >
                     {opt.label}
                   </div>

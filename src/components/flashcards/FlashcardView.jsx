@@ -1,5 +1,6 @@
-import React, { useEffect } from "react";
-import { ChevronLeft, ChevronRight, RotateCw, Volume2, VolumeX, Shuffle, RotateCcw } from "lucide-react";
+import React, { useEffect, useState, useRef } from "react";
+import { ChevronLeft, ChevronRight, RotateCw, Volume2, VolumeX, Shuffle, RotateCcw, Settings, X } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
 
 export default function FlashcardView({
   vocab,
@@ -20,6 +21,20 @@ export default function FlashcardView({
   totalCards,
   activeDeck,
 }) {
+  const [applyKanji, setApplyKanji] = useState(true);
+  const [showSettings, setShowSettings] = useState(false);
+  const settingsRef = useRef(null);
+
+  useEffect(() => {
+    function handleClickOutside(event) {
+      if (settingsRef.current && !settingsRef.current.contains(event.target)) {
+        setShowSettings(false);
+      }
+    }
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.code === "Space" || e.code === "Enter") {
@@ -53,12 +68,18 @@ export default function FlashcardView({
     );
   }
 
-  const frontText = mode === "japanese" ? current.japanese : current.english;
-  const frontSub = (mode === "japanese" && studyType !== "kanji") ? current.romaji : "";
-  const backText = mode === "japanese" ? current.english : current.japanese;
-  const backSub = mode === "japanese" ? "" : current.romaji;
-
   const progress = totalCards > 0 ? ((currentIndex + 1) / totalCards) * 100 : 0;
+
+  const renderJapaneseView = (item) => {
+    const displayText = (applyKanji && item.kanji) ? item.kanji : item.japanese;
+    return (
+      <div className="flex flex-col items-center justify-center">
+        <div className="font-heading font-bold text-gray-900 text-center text-4xl md:text-5xl leading-tight mb-2">
+          {displayText}
+        </div>
+      </div>
+    );
+  };
 
   return (
     <div className="flex-1 md:ml-[260px] flex flex-col h-screen overflow-hidden relative">
@@ -69,35 +90,145 @@ export default function FlashcardView({
         </p>
       </div>
 
-      {/* Top Right Controls */}
-      <div className="absolute top-4 right-4 flex flex-col md:flex-row items-end md:items-center gap-3 z-10">
-        {/* Study Mode Toggle */}
-        <div className="flex items-center gap-2 bg-white/5 p-1.5 rounded-full backdrop-blur-md border border-white/10 shadow-sm">
-          <span className={`text-[9px] font-bold pl-1 transition-colors duration-300 cursor-pointer ${mode === 'japanese' ? 'text-white' : 'text-white/40'}`} onClick={() => setMode('japanese')}>JP</span>
-          <button
-            onClick={() => setMode(mode === 'japanese' ? 'english' : 'japanese')}
-            className={`relative w-7 h-3.5 rounded-full shadow-inner transition-colors duration-300 focus:outline-none ${mode === 'english' ? 'bg-indigo-500/80' : 'bg-black/40'}`}
-            aria-label="Toggle Study Mode"
-          >
-            <div className={`absolute top-[2px] left-[2px] w-2.5 h-2.5 bg-white rounded-full shadow-md transition-transform duration-300 ease-out ${mode === 'english' ? 'translate-x-3.5' : 'translate-x-0'}`} />
-          </button>
-          <span className={`text-[9px] font-bold pr-1 transition-colors duration-300 cursor-pointer ${mode === 'english' ? 'text-white' : 'text-white/40'}`} onClick={() => setMode('english')}>EN</span>
-        </div>
+      {/* Top Right Controls - Single Settings Button & Ultra-Thin Glass Popup */}
+      <div className="absolute top-4 right-4 z-50" ref={settingsRef}>
+        <button
+          onClick={() => setShowSettings(!showSettings)}
+          className="flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-white/10 hover:bg-white/20 text-white backdrop-blur-xl border border-white/20 shadow-lg shadow-black/20 transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer"
+          title="Open Settings"
+        >
+          <Settings
+            size={18}
+            className={`transition-transform duration-500 ${
+              showSettings ? "rotate-90 text-amber-400" : "text-white/90"
+            }`}
+          />
+          <span className="text-xs font-bold tracking-wide">Settings</span>
+        </button>
 
-        {/* Audio Toggle */}
-        <div className="flex items-center gap-2 bg-white/5 p-1.5 rounded-full backdrop-blur-md border border-white/10 shadow-sm">
-          <span className={`text-[9px] font-bold pl-1 transition-colors duration-300 cursor-pointer ${!isMuted ? 'text-white' : 'text-white/40'}`} onClick={toggleMute}>AUDIO</span>
-          <button
-            onClick={toggleMute}
-            className={`relative w-7 h-3.5 rounded-full shadow-inner transition-colors duration-300 focus:outline-none ${!isMuted ? 'bg-pink-500/80' : 'bg-black/40'}`}
-            aria-label="Toggle Audio"
-          >
-            <div className={`absolute top-[2px] left-[2px] w-2.5 h-2.5 bg-white rounded-full shadow-md transition-transform duration-300 ease-out ${!isMuted ? 'translate-x-3.5' : 'translate-x-0'}`} />
-          </button>
-          <div className="pr-1 cursor-pointer" onClick={toggleMute}>
-            {isMuted ? <VolumeX size={15} className="text-white/40 transition-colors duration-300" /> : <Volume2 size={15} className="text-white transition-colors duration-300" />}
-          </div>
-        </div>
+        <AnimatePresence>
+          {showSettings && (
+            <motion.div
+              initial={{ opacity: 0, scale: 0.92, y: -10 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.92, y: -10 }}
+              transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
+              className="absolute right-0 top-12 w-64 p-4 rounded-[28px] bg-gradient-to-br from-[#1b3d68]/90 via-[#13446b]/85 to-[#0b213b]/95 backdrop-blur-2xl border border-cyan-400/20 border-t-white/30 shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(38,204,255,0.15)] flex flex-col gap-3.5 text-white z-50 select-none"
+            >
+              {/* Header */}
+              <div className="flex items-center justify-between border-b border-white/15 pb-2.5 px-1">
+                <span className="text-xs font-bold text-white/90 uppercase tracking-wider flex items-center gap-2">
+                  <Settings size={14} className="text-amber-400" /> Card Settings
+                </span>
+                <button
+                  onClick={() => setShowSettings(false)}
+                  className="text-white/40 hover:text-white transition-colors cursor-pointer"
+                >
+                  <X size={16} />
+                </button>
+              </div>
+
+              {/* 1. JP / EN Mode */}
+              <div className="flex items-center justify-between px-1 py-0.5">
+                <span className="text-xs font-semibold text-white/90">Language</span>
+                <div className="flex items-center gap-2 bg-black/40 p-1.5 rounded-full border border-white/10 shadow-inner">
+                  <span
+                    className={`text-[9px] font-bold pl-1 transition-colors cursor-pointer ${
+                      mode === 'japanese' ? 'text-white' : 'text-white/40'
+                    }`}
+                    onClick={() => setMode('japanese')}
+                  >
+                    JP
+                  </span>
+                  <button
+                    onClick={() => setMode(mode === 'japanese' ? 'english' : 'japanese')}
+                    className={`relative w-7 h-3.5 rounded-full shadow-inner transition-colors duration-300 focus:outline-none cursor-pointer ${
+                      mode === 'english' ? 'bg-indigo-500/80' : 'bg-black/50'
+                    }`}
+                    aria-label="Toggle Study Mode"
+                  >
+                    <div
+                      className={`absolute top-[2px] left-[2px] w-2.5 h-2.5 bg-white rounded-full shadow-md transition-transform duration-300 ease-out ${
+                        mode === 'english' ? 'translate-x-3.5' : 'translate-x-0'
+                      }`}
+                    />
+                  </button>
+                  <span
+                    className={`text-[9px] font-bold pr-1 transition-colors cursor-pointer ${
+                      mode === 'english' ? 'text-white' : 'text-white/40'
+                    }`}
+                    onClick={() => setMode('english')}
+                  >
+                    EN
+                  </span>
+                </div>
+              </div>
+
+              {/* 2. Apply Khanji */}
+              <div className="flex items-center justify-between px-1 py-0.5">
+                <span className="text-xs font-semibold text-white/90">Apply Khanji</span>
+                <div className="flex items-center gap-2 bg-black/40 p-1.5 rounded-full border border-white/10 shadow-inner">
+                  <span
+                    className={`text-[9px] font-bold px-1 transition-colors cursor-pointer ${
+                      applyKanji ? 'text-white' : 'text-white/40'
+                    }`}
+                    onClick={() => setApplyKanji(!applyKanji)}
+                  >
+                    KHANJI
+                  </span>
+                  <button
+                    onClick={() => setApplyKanji(!applyKanji)}
+                    className={`relative w-7 h-3.5 rounded-full shadow-inner transition-colors duration-300 focus:outline-none cursor-pointer ${
+                      applyKanji ? 'bg-emerald-500/80' : 'bg-black/50'
+                    }`}
+                    aria-label="Toggle Apply Khanji"
+                  >
+                    <div
+                      className={`absolute top-[2px] left-[2px] w-2.5 h-2.5 bg-white rounded-full shadow-md transition-transform duration-300 ease-out ${
+                        applyKanji ? 'translate-x-3.5' : 'translate-x-0'
+                      }`}
+                    />
+                  </button>
+                </div>
+              </div>
+
+              {/* 3. Audio Toggle */}
+              <div className="flex items-center justify-between px-1 py-0.5">
+                <span className="text-xs font-semibold text-white/90">Audio Speech</span>
+                <div className="flex items-center gap-2 bg-black/40 p-1.5 rounded-full border border-white/10 shadow-inner">
+                  <span
+                    className={`text-[9px] font-bold pl-1 transition-colors cursor-pointer ${
+                      !isMuted ? 'text-white' : 'text-white/40'
+                    }`}
+                    onClick={toggleMute}
+                  >
+                    AUDIO
+                  </span>
+                  <button
+                    onClick={toggleMute}
+                    className={`relative w-7 h-3.5 rounded-full shadow-inner transition-colors duration-300 focus:outline-none cursor-pointer ${
+                      !isMuted ? 'bg-pink-500/80' : 'bg-black/50'
+                    }`}
+                    aria-label="Toggle Audio"
+                  >
+                    <div
+                      className={`absolute top-[2px] left-[2px] w-2.5 h-2.5 bg-white rounded-full shadow-md transition-transform duration-300 ease-out ${
+                        !isMuted ? 'translate-x-3.5' : 'translate-x-0'
+                      }`}
+                    />
+                  </button>
+                  <div className="pr-1 cursor-pointer" onClick={toggleMute}>
+                    {isMuted ? (
+                      <VolumeX size={14} className="text-white/40 transition-colors" />
+                    ) : (
+                      <Volume2 size={14} className="text-white transition-colors" />
+                    )}
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </div>
 
       {/* Stats Bar - transparent */}
@@ -142,12 +273,23 @@ export default function FlashcardView({
                     : "linear-gradient(135deg, rgba(86,171,47,0.95), rgba(168,230,207,0.95), rgba(79,172,254,0.95))",
               }}
             >
-              <div className={`font-heading font-bold text-gray-900 text-center leading-tight mb-4 ${studyType === "kanji" ? "text-7xl md:text-8xl" : "text-4xl md:text-5xl"}`}>
-                {frontText}
-              </div>
-              {frontSub && (
-                <div className="font-body text-base text-gray-700/80">
-                  {frontSub}
+              {mode === "japanese" ? (
+                studyType === "kanji" ? (
+                  <div className="font-heading font-bold text-gray-900 text-center leading-tight mb-4 text-7xl md:text-8xl">
+                    {current.japanese}
+                  </div>
+                ) : (
+                  renderJapaneseView(current)
+                )
+              ) : (
+                <div className="font-heading font-bold text-gray-900 text-center leading-tight mb-4 text-4xl md:text-5xl">
+                  {current.english}
+                </div>
+              )}
+
+              {mode === "japanese" && studyType !== "kanji" && current.romaji && (
+                <div className="font-body text-base text-gray-700/80 mt-1">
+                  {current.romaji}
                 </div>
               )}
               <div className="mt-4 text-xs text-gray-600/70 font-body">
@@ -252,12 +394,16 @@ export default function FlashcardView({
                     "linear-gradient(135deg, rgba(255,154,158,0.95), rgba(254,207,239,0.95), rgba(254,207,239,0.95))",
                 }}
               >
-                <div className="font-heading text-4xl md:text-5xl font-bold text-gray-900 text-center leading-tight mb-4">
-                  {backText}
-                </div>
-                {backSub && (
-                  <div className="font-body text-base text-gray-700/80">
-                    {backSub}
+                {mode === "japanese" ? (
+                  <div className="font-heading text-4xl md:text-5xl font-bold text-gray-900 text-center leading-tight mb-4">
+                    {current.english}
+                  </div>
+                ) : (
+                  renderJapaneseView(current)
+                )}
+                {current.romaji && (
+                  <div className="font-body text-base text-gray-700/80 mt-1">
+                    {current.romaji}
                   </div>
                 )}
               </div>
