@@ -117,13 +117,17 @@ export default function Home() {
   }, []);
 
   const speakText = useCallback((text, lang) => {
-    if (typeof window === "undefined" || !window.speechSynthesis) return;
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang;
-    u.rate = 0.9;
-    u.volume = 0.8;
-    speechSynthesis.speak(u);
+    if (typeof window === "undefined" || !window.speechSynthesis || !text) return;
+    try {
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = lang;
+      u.rate = 0.9;
+      u.volume = 0.8;
+      speechSynthesis.speak(u);
+    } catch {
+      // Ignore speech synthesis errors gracefully
+    }
   }, []);
 
   const autoSpeak = useCallback(

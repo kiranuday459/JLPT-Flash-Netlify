@@ -23,8 +23,13 @@ export const AuthProvider = ({ children }) => {
       setIsLoadingPublicSettings(true);
       setAuthError(null);
 
-      // First, check app public settings (with token if available)
-      // This will tell us if auth is required, user not registered, etc.
+      if (!appParams.appId) {
+        setIsLoadingPublicSettings(false);
+        setIsLoadingAuth(false);
+        setAuthChecked(true);
+        return;
+      }
+
       const appClient = createAxiosClient({
         baseURL: `/api/apps/public`,
         headers: {
@@ -40,7 +45,6 @@ export const AuthProvider = ({ children }) => {
         );
         setAppPublicSettings(publicSettings);
 
-        // If we got the app public settings successfully, check if user is authenticated
         if (appParams.token) {
           await checkUserAuth();
         } else {
@@ -50,11 +54,6 @@ export const AuthProvider = ({ children }) => {
         }
         setIsLoadingPublicSettings(false);
       } catch (appError) {
-        if (appError.status !== 404) {
-          console.error("App state check failed:", appError);
-        }
-
-        // Handle app-level errors
         if (appError.status === 403 && appError.data?.extra_data?.reason) {
           const reason = appError.data.extra_data.reason;
           if (reason === "auth_required") {
@@ -73,29 +72,20 @@ export const AuthProvider = ({ children }) => {
               message: appError.message,
             });
           }
-        } else {
-          setAuthError({
-            type: "unknown",
-            message: appError.message || "Failed to load app",
-          });
         }
         setIsLoadingPublicSettings(false);
         setIsLoadingAuth(false);
+        setAuthChecked(true);
       }
-    } catch (error) {
-      console.error("Unexpected error:", error);
-      setAuthError({
-        type: "unknown",
-        message: error.message || "An unexpected error occurred",
-      });
+    } catch {
       setIsLoadingPublicSettings(false);
       setIsLoadingAuth(false);
+      setAuthChecked(true);
     }
   };
 
   const checkUserAuth = async () => {
     try {
-      // Now check if the user is authenticated
       setIsLoadingAuth(true);
       const currentUser = await base44.auth.me();
       setUser(currentUser);
@@ -103,12 +93,10 @@ export const AuthProvider = ({ children }) => {
       setIsLoadingAuth(false);
       setAuthChecked(true);
     } catch (error) {
-      console.error("User auth check failed:", error);
       setIsLoadingAuth(false);
       setIsAuthenticated(false);
       setAuthChecked(true);
 
-      // If user auth fails, it might be an expired token
       if (error.status === 401 || error.status === 403) {
         setAuthError({
           type: "auth_required",

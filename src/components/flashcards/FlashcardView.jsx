@@ -287,7 +287,7 @@ export default function FlashcardView({
                 </div>
               )}
 
-              {mode === "japanese" && studyType !== "kanji" && current.romaji && (
+              {mode === "japanese" && studyType !== "kanji" && !applyKanji && current.romaji && (
                 <div className="font-body text-base text-gray-700/80 mt-1">
                   {current.romaji}
                 </div>
@@ -320,6 +320,11 @@ export default function FlashcardView({
                     <div className="text-white/80 text-base md:text-lg font-semibold capitalize">
                       {current.english}
                     </div>
+                    {current.romaji && (
+                      <div className="text-[#00e5a3]/80 text-xs font-semibold tracking-wide">
+                        {current.romaji}
+                      </div>
+                    )}
                   </div>
 
                   {/* Emoji Container - centers emoji in the remaining space */}
@@ -395,15 +400,24 @@ export default function FlashcardView({
                 }}
               >
                 {mode === "japanese" ? (
-                  <div className="font-heading text-4xl md:text-5xl font-bold text-gray-900 text-center leading-tight mb-4">
-                    {current.english}
+                  <div className="flex flex-col items-center justify-center">
+                    <div className="font-heading text-4xl md:text-5xl font-bold text-gray-900 text-center leading-tight">
+                      {current.english}
+                    </div>
+                    {current.romaji && (
+                      <div className="font-body text-xs md:text-sm font-semibold text-gray-700/80 mt-4 tracking-wide">
+                        {current.romaji}
+                      </div>
+                    )}
                   </div>
                 ) : (
-                  renderJapaneseView(current)
-                )}
-                {current.romaji && (
-                  <div className="font-body text-base text-gray-700/80 mt-1">
-                    {current.romaji}
+                  <div className="flex flex-col items-center justify-center">
+                    {renderJapaneseView(current)}
+                    {current.romaji && (
+                      <div className="font-body text-xs md:text-sm font-semibold text-gray-700/80 mt-4 tracking-wide">
+                        {current.romaji}
+                      </div>
+                    )}
                   </div>
                 )}
               </div>
