@@ -4,6 +4,8 @@ import {
   Menu,
   X,
   Zap,
+  Search,
+  SlidersHorizontal,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -104,6 +106,8 @@ export default function Sidebar({
   selectedJukugo,
   setSelectedJukugo,
   onPracticeAll,
+  onOpenSearch,
+  onOpenCustomPractice,
 }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openSelect, setOpenSelect] = useState(null);
@@ -259,8 +263,28 @@ export default function Sidebar({
         </p>
 
         <button
+          onClick={() => {
+            if (onOpenCustomPractice) onOpenCustomPractice();
+            setMobileOpen(false);
+          }}
+          className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-purple-500 to-indigo-600 text-white shadow-md shadow-purple-500/25 hover:shadow-lg hover:shadow-purple-500/35 hover:-translate-y-0.5 transition-all duration-200 cursor-pointer"
+        >
+          <SlidersHorizontal size={16} /> Custom Practice
+        </button>
+
+        <button
+          onClick={() => {
+            if (onOpenSearch) onOpenSearch();
+            setMobileOpen(false);
+          }}
+          className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-md shadow-cyan-500/25 hover:shadow-lg hover:shadow-cyan-500/35 hover:-translate-y-0.5 transition-all duration-200 cursor-pointer"
+        >
+          <Search size={16} /> Search Dictionary
+        </button>
+
+        <button
           onClick={onPracticeAll}
-          className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-md shadow-emerald-500/25 hover:shadow-lg hover:shadow-emerald-500/35 hover:-translate-y-0.5 transition-all duration-200"
+          className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-md shadow-emerald-500/25 hover:shadow-lg hover:shadow-emerald-500/35 hover:-translate-y-0.5 transition-all duration-200 cursor-pointer"
         >
           <Library size={16} /> Practice All
         </button>

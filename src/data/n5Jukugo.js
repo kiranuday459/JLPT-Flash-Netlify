@@ -1,0 +1,136 @@
+const n5Jukugo = [
+  { japanese: "日曜日", hiragana: "にちようび", romaji: "nichiyoubi", english: "Sunday" },
+  { japanese: "日本", hiragana: "にほん", romaji: "nihon", english: "Japan" },
+  { japanese: "月曜日", hiragana: "げつようび", romaji: "getsuyoubi", english: "Monday" },
+  { japanese: "一月", hiragana: "いちがつ", romaji: "ichigatsu", english: "January" },
+  { japanese: "今月", hiragana: "こんげつ", romaji: "kongetsu", english: "This month" },
+  { japanese: "火曜日", hiragana: "かようび", romaji: "kayoubi", english: "Tuesday" },
+  { japanese: "水曜日", hiragana: "すいようび", romaji: "suiyoubi", english: "Wednesday" },
+  { japanese: "木曜日", hiragana: "もくようび", romaji: "mokuyoubi", english: "Thursday" },
+  { japanese: "金曜日", hiragana: "きんようび", romaji: "kinyoubi", english: "Friday" },
+  { japanese: "土曜日", hiragana: "どようび", romaji: "doyoubi", english: "Saturday" },
+
+  // ===== Lesson 2 =====
+  { japanese: "一日", hiragana: "ついたち", romaji: "tsuitachi", english: "1st day of the month" },
+  { japanese: "一日", hiragana: "いちにち", romaji: "ichinichi", english: "One day" },
+  { japanese: "二月", hiragana: "にがつ", romaji: "nigatsu", english: "February" },
+  { japanese: "二日", hiragana: "ふつか", romaji: "futsuka", english: "2nd day of the month" },
+  { japanese: "二人", hiragana: "ふたり", romaji: "futari", english: "Two people" },
+  { japanese: "三月", hiragana: "さんがつ", romaji: "sangatsu", english: "March" },
+  { japanese: "三日", hiragana: "みっか", romaji: "mikka", english: "3rd day of the month" },
+  { japanese: "四月", hiragana: "しがつ", romaji: "shigatsu", english: "April" },
+  { japanese: "四日", hiragana: "よっか", romaji: "yokka", english: "4th day of the month" },
+  { japanese: "五月", hiragana: "ごがつ", romaji: "gogatsu", english: "May" },
+  { japanese: "五日", hiragana: "いつか", romaji: "itsuka", english: "5th day of the month" },
+  { japanese: "五円", hiragana: "ごえん", romaji: "goen", english: "Five yen" },
+  { japanese: "六月", hiragana: "ろくがつ", romaji: "rokugatsu", english: "June" },
+  { japanese: "六日", hiragana: "むいか", romaji: "muika", english: "6th day of the month" },
+  { japanese: "七月", hiragana: "しちがつ", romaji: "shichigatsu", english: "July" },
+  { japanese: "七日", hiragana: "なのか", romaji: "nanoka", english: "7th day of the month" },
+  { japanese: "八月", hiragana: "はちがつ", romaji: "hachigatsu", english: "August" },
+  { japanese: "八日", hiragana: "ようか", romaji: "youka", english: "8th day of the month" },
+  { japanese: "八百屋", hiragana: "やおや", romaji: "yaoya", english: "Vegetable shop" },
+  { japanese: "九月", hiragana: "くがつ", romaji: "kugatsu", english: "September" },
+  { japanese: "九日", hiragana: "ここのか", romaji: "kokonoka", english: "9th day of the month" },
+  { japanese: "十月", hiragana: "じゅうがつ", romaji: "juugatsu", english: "October" },
+  { japanese: "十日", hiragana: "とおか", romaji: "tooka", english: "10th day of the month" },
+
+  // ===== Lesson 3 =====
+  { japanese: "三百", hiragana: "さんびゃく", romaji: "sanbyaku", english: "300" },
+  { japanese: "六百", hiragana: "ろっぴゃく", romaji: "roppyaku", english: "600" },
+  { japanese: "二千", hiragana: "にせん", romaji: "nisen", english: "2,000" },
+  { japanese: "三千", hiragana: "さんぜん", romaji: "sanzen", english: "3,000" },
+  { japanese: "万年筆", hiragana: "まんねんひつ", romaji: "mannenhitsu", english: "Fountain pen" },
+  { japanese: "四万円", hiragana: "よんまんえん", romaji: "yonmanen", english: "40,000 yen" },
+  { japanese: "二千年", hiragana: "にせんねん", romaji: "nisennen", english: "The year 2000" },
+  { japanese: "来年", hiragana: "らいねん", romaji: "rainen", english: "Next year" },
+  { japanese: "上着", hiragana: "うわぎ", romaji: "uwagi", english: "Jacket" },
+  { japanese: "地下鉄", hiragana: "ちかてつ", romaji: "chikatetsu", english: "Subway" },
+  { japanese: "一日中", hiragana: "いちにちじゅう", romaji: "ichinichijuu", english: "All day long" },
+  { japanese: "半分", hiragana: "はんぶん", romaji: "hanbun", english: "Half" },
+  { japanese: "四時半", hiragana: "よじはん", romaji: "yojihan", english: "4:30" },
+  { japanese: "十分", hiragana: "じゅっぷん", romaji: "juppun", english: "10 minutes" },
+
+  // ===== Lesson 4 =====
+  { japanese: "一人", hiragana: "ひとり", romaji: "hitori", english: "One person" },
+  { japanese: "三人", hiragana: "さんにん", romaji: "sannin", english: "Three people" },
+  { japanese: "日本人", hiragana: "にほんじん", romaji: "nihonjin", english: "Japanese (person)" },
+  { japanese: "上手", hiragana: "じょうず", romaji: "jouzu", english: "Skillful" },
+  { japanese: "下手", hiragana: "へた", romaji: "heta", english: "Unskillful" },
+  { japanese: "手紙", hiragana: "てがみ", romaji: "tegami", english: "Letter" },
+
+  // ===== Lesson 5 =====
+  { japanese: "先月", hiragana: "せんげつ", romaji: "sengetsu", english: "Last month" },
+  { japanese: "先生", hiragana: "せんせい", romaji: "sensei", english: "Teacher" },
+  { japanese: "学生", hiragana: "がくせい", romaji: "gakusei", english: "Student" },
+  { japanese: "大学", hiragana: "だいがく", romaji: "daigaku", english: "University" },
+  { japanese: "学校", hiragana: "がっこう", romaji: "gakkou", english: "School" },
+  { japanese: "本屋", hiragana: "ほんや", romaji: "honya", english: "Book shop" },
+  { japanese: "毎日", hiragana: "まいにち", romaji: "mainichi", english: "Every day" },
+  { japanese: "毎月", hiragana: "まいつき", romaji: "maitsuki", english: "Every month" },
+  { japanese: "毎年", hiragana: "まいとし", romaji: "maitoshi", english: "Every year" },
+  { japanese: "毎朝", hiragana: "まいあさ", romaji: "maiasa", english: "Every morning" },
+  { japanese: "何月", hiragana: "なんがつ", romaji: "nangatsu", english: "What month" },
+  { japanese: "何人", hiragana: "なんにん", romaji: "nannin", english: "How many people" },
+  { japanese: "何時", hiragana: "なんじ", romaji: "nanji", english: "What time" },
+
+  // ===== Lesson 6 =====
+  { japanese: "三日前", hiragana: "みっかまえ", romaji: "mikkamae", english: "Three days ago" },
+  { japanese: "最後", hiragana: "さいご", romaji: "saigo", english: "The last" },
+  { japanese: "外国", hiragana: "がいこく", romaji: "gaikoku", english: "Foreign country" },
+  { japanese: "左手", hiragana: "ひだりて", romaji: "hidarite", english: "Left hand" },
+  { japanese: "左側", hiragana: "ひだりがわ", romaji: "hidarigawa", english: "Left side" },
+  { japanese: "右手", hiragana: "みぎて", romaji: "migite", english: "Right hand" },
+  { japanese: "右側", hiragana: "みぎがわ", romaji: "migigawa", english: "Right side" },
+  { japanese: "東口", hiragana: "ひがしぐち", romaji: "higashiguchi", english: "East exit/gate" },
+  { japanese: "西口", hiragana: "にしぐち", romaji: "nishiguchi", english: "West exit/gate" },
+  { japanese: "南口", hiragana: "みなみぐち", romaji: "minamiguchi", english: "South exit/gate" },
+  { japanese: "北口", hiragana: "きたぐち", romaji: "kitaguchi", english: "North exit/gate" },
+  { japanese: "名前", hiragana: "なまえ", romaji: "namae", english: "Name" },
+  { japanese: "有名", hiragana: "ゆうめい", romaji: "yuumei", english: "Famous" },
+
+  // ===== Lesson 7 =====
+  { japanese: "牛肉", hiragana: "ぎゅうにく", romaji: "gyuuniku", english: "Beef" },
+  { japanese: "牛乳", hiragana: "ぎゅうにゅう", romaji: "gyuunyuu", english: "Cow's milk" },
+  { japanese: "天気", hiragana: "てんき", romaji: "tenki", english: "Weather" },
+  { japanese: "電車", hiragana: "でんしゃ", romaji: "densha", english: "Train" },
+  { japanese: "自動車", hiragana: "じどうしゃ", romaji: "jidousha", english: "Automobile" },
+  { japanese: "午前", hiragana: "ごぜん", romaji: "gozen", english: "Morning (a.m.)" },
+  { japanese: "午後", hiragana: "ごご", romaji: "gogo", english: "Afternoon (p.m.)" },
+
+  // ===== Lesson 8 =====
+  { japanese: "大人", hiragana: "おとな", romaji: "otona", english: "Adult" },
+  { japanese: "新聞", hiragana: "しんぶん", romaji: "shinbun", english: "Newspaper" },
+
+  // ===== Lesson 9 =====
+  { japanese: "銀行", hiragana: "ぎんこう", romaji: "ginkou", english: "Bank" },
+  { japanese: "来週", hiragana: "らいしゅう", romaji: "raishuu", english: "Next week" },
+  { japanese: "食堂", hiragana: "しょくどう", romaji: "shokudou", english: "Dining hall" },
+  { japanese: "出口", hiragana: "でぐち", romaji: "deguchi", english: "Exit" },
+  { japanese: "辞書", hiragana: "じしょ", romaji: "jisho", english: "Dictionary" },
+
+  // ===== Lesson 10 =====
+  { japanese: "電話", hiragana: "でんわ", romaji: "denwa", english: "Telephone" },
+  { japanese: "日本語", hiragana: "にほんご", romaji: "nihongo", english: "Japanese language" },
+  { japanese: "中国語", hiragana: "ちゅうごくご", romaji: "chuugokugo", english: "Chinese language" },
+  { japanese: "外国語", hiragana: "がいこくご", romaji: "gaikokugo", english: "Foreign language" },
+  { japanese: "四時", hiragana: "よじ", romaji: "yoji", english: "4 o'clock" },
+  { japanese: "一時間", hiragana: "いちじかん", romaji: "ichijikan", english: "One hour" },
+  { japanese: "時計", hiragana: "とけい", romaji: "tokei", english: "Clock" },
+  { japanese: "一週間", hiragana: "いっしゅうかん", romaji: "isshuukan", english: "One week" },
+  { japanese: "先週", hiragana: "せんしゅう", romaji: "senshuu", english: "Last week" },
+  { japanese: "今週", hiragana: "こんしゅう", romaji: "konshuu", english: "This week" },
+  { japanese: "時間", hiragana: "じかん", romaji: "jikan", english: "Time" },
+  { japanese: "一年間", hiragana: "いちねんかん", romaji: "ichinenkan", english: "For a year" },
+
+  // ===== Lesson 11 =====
+  { japanese: "今年", hiragana: "ことし", romaji: "kotoshi", english: "This year" },
+  { japanese: "今日", hiragana: "きょう", romaji: "kyou", english: "Today" },
+  { japanese: "会社", hiragana: "かいしゃ", romaji: "kaisha", english: "Company" },
+  { japanese: "駅前", hiragana: "えきまえ", romaji: "ekimae", english: "Around the station" },
+  { japanese: "花屋", hiragana: "はなや", romaji: "hanaya", english: "Florist" },
+  { japanese: "電気", hiragana: "でんき", romaji: "denki", english: "Electricity" }
+  
+];
+
+export default n5Jukugo;

@@ -8,8 +8,11 @@ import n3Vocab from "@/data/n3Vocab";
 import n5Kanji from "@/data/n5Kanji";
 import n4Kanji from "@/data/n4Kanji";
 import n3Kanji from "@/data/n3Kanji";
+import { n5Jukugo, n4Jukugo, n3Jukugo, n2Jukugo, n1Jukugo } from "@/data/jukugo";
 import { X } from "lucide-react";
 import confetti from "canvas-confetti";
+import DictionarySearchModal from "@/components/search/DictionarySearchModal";
+import CustomPracticeModal from "@/components/flashcards/CustomPracticeModal";
 
 function shuffle(arr) {
   const a = [...arr];
@@ -65,7 +68,10 @@ export default function Home() {
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
   const [showWelcomePopup, setShowWelcomePopup] = useState(true);
+  const [showSearchModal, setShowSearchModal] = useState(false);
+  const [showCustomPracticeModal, setShowCustomPracticeModal] = useState(false);
   const speakTimeoutRef = useRef(null);
+  const searchNavigationRef = useRef(false);
 
   useEffect(() => {
     confetti({
@@ -86,34 +92,62 @@ export default function Home() {
   }, [activeDeck, studyType]);
 
   const getJukugoData = useCallback((level) => {
-    let kanjiSource;
-    if (level === "n5") kanjiSource = n5Kanji;
-    else if (level === "n4") kanjiSource = n4Kanji;
-    else if (level === "n3") kanjiSource = n3Kanji;
-    else return [];
+    let source;
+    if (level === "n5") source = n5Jukugo;
+    else if (level === "n4") source = n4Jukugo;
+    else if (level === "n3") source = n3Jukugo;
+    else if (level === "n2") source = n2Jukugo;
+    else if (level === "n1") source = n1Jukugo;
 
-    if (!kanjiSource) return [];
-
-    const allKanji = Object.values(kanjiSource).flat();
-    const examples = [];
+    const result = [];
     const seen = new Set();
 
-    allKanji.forEach(k => {
-      if (k.examples) {
-        k.examples.forEach(ex => {
-          if (ex.kanji && !seen.has(ex.kanji)) {
-            seen.add(ex.kanji);
-            examples.push({
-              japanese: ex.kanji,
-              hiragana: ex.kana,
-              romaji: ex.romaji || "",
-              english: ex.english
+    if (source) {
+      const items = Array.isArray(source) ? source : Object.values(source).flat();
+      items.forEach((item) => {
+        if (!item) return;
+        const kw = item.japanese || item.kanji || "";
+        if (kw && !seen.has(kw)) {
+          seen.add(kw);
+          result.push({
+            japanese: kw,
+            hiragana: item.hiragana || item.kana || "",
+            romaji: item.romaji || "",
+            english: item.english || "",
+          });
+        }
+      });
+    }
+
+    // Fallback to kanji examples if dedicated file is empty for N5/N4/N3
+    if (result.length === 0) {
+      let kanjiSource;
+      if (level === "n5") kanjiSource = n5Kanji;
+      else if (level === "n4") kanjiSource = n4Kanji;
+      else if (level === "n3") kanjiSource = n3Kanji;
+
+      if (kanjiSource) {
+        const allKanji = Object.values(kanjiSource).flat();
+        allKanji.forEach((k) => {
+          if (k && k.examples) {
+            k.examples.forEach((ex) => {
+              const kw = ex.kanji || ex.japanese || "";
+              if (kw && !seen.has(kw)) {
+                seen.add(kw);
+                result.push({
+                  japanese: kw,
+                  hiragana: ex.kana || ex.hiragana || "",
+                  romaji: ex.romaji || "",
+                  english: ex.english || "",
+                });
+              }
             });
           }
         });
       }
-    });
-    return examples;
+    }
+
+    return result;
   }, []);
 
   const speakText = useCallback((text, lang) => {
@@ -191,6 +225,10 @@ export default function Home() {
   useEffect(() => {
     if (deckSwitchedRef.current) {
       deckSwitchedRef.current = false;
+      return;
+    }
+    if (searchNavigationRef.current) {
+      searchNavigationRef.current = false;
       return;
     }
     if (studyType === "jukugo") {
@@ -299,6 +337,93 @@ export default function Home() {
     setStreak(0);
   };
 
+  const handleStartCustomPractice = useCallback(({ level, category, selectedLessons }) => {
+    setActiveDeck(level);
+    setStudyType(category);
+
+    let source = {};
+    if (category === "jukugo") {
+      if (level === "n5") source = { "1": n5Jukugo };
+      else if (level === "n4") source = { "1": n4Jukugo };
+      else if (level === "n3") source = { "1": n3Jukugo };
+      else if (level === "n2") source = { "1": n2Jukugo };
+      else if (level === "n1") source = { "1": n1Jukugo };
+    } else if (category === "kanji") {
+      if (level === "n5") source = n5Kanji;
+      else if (level === "n4") source = n4Kanji;
+      else if (level === "n3") source = n3Kanji;
+    } else {
+      if (level === "n5") source = n5Vocab;
+      else if (level === "n4") source = n4Vocab;
+      else if (level === "n3") source = n3Vocab;
+    }
+
+    const combined = [];
+    selectedLessons.forEach((key) => {
+      if (source[key] && Array.isArray(source[key])) {
+        combined.push(...source[key]);
+      }
+    });
+
+    const shuffled = shuffle(combined);
+    setCurrentVocab(shuffled);
+    setCurrentIndex(0);
+    setIsFlipped(false);
+    setScore(0);
+    setStreak(0);
+    setSelectedLesson("none");
+    setSelectedKanjiLesson("none");
+    setSelectedJukugo("none");
+  }, []);
+
+  // Handle selecting a card from the Dictionary Search Modal
+  const handleSelectSearchResult = useCallback((searchItem) => {
+    const { deck, studyType, lessonKey, itemIndex } = searchItem;
+    searchNavigationRef.current = true;
+    deckSwitchedRef.current = true;
+
+    setActiveDeck(deck);
+    setStudyType(studyType);
+
+    let source;
+    if (studyType === "kanji") {
+      source = deck === "n3" ? n3Kanji : deck === "n5" ? n5Kanji : n4Kanji;
+      setSelectedKanjiLesson(lessonKey);
+      setSelectedLesson("none");
+      setSelectedJukugo("none");
+    } else {
+      source = deck === "n3" ? n3Vocab : deck === "n5" ? n5Vocab : n4Vocab;
+      setSelectedLesson(lessonKey);
+      setSelectedKanjiLesson("none");
+      setSelectedJukugo("none");
+    }
+
+    const lessonData = (source && source[lessonKey]) || [];
+    setCurrentVocab(lessonData);
+    setCurrentIndex(itemIndex >= 0 && itemIndex < lessonData.length ? itemIndex : 0);
+    setIsFlipped(false);
+    setScore(0);
+    setStreak(0);
+  }, []);
+
+  // Global Shortcuts: Ctrl+D / Ctrl+K (Dictionary Search), Ctrl+P (Custom Practice)
+  useEffect(() => {
+    const handleShortcut = (e) => {
+      if (e.ctrlKey || e.metaKey) {
+        const key = e.key.toLowerCase();
+        if (key === "d" || key === "k") {
+          e.preventDefault();
+          setShowSearchModal((prev) => !prev);
+        } else if (key === "p") {
+          e.preventDefault();
+          setShowCustomPracticeModal((prev) => !prev);
+        }
+      }
+    };
+    window.addEventListener("keydown", handleShortcut);
+    return () => window.removeEventListener("keydown", handleShortcut);
+  }, []);
+
   // Keyboard shortcuts
   useEffect(() => {
     const onKeyDown = (e) => {
@@ -355,6 +480,8 @@ export default function Home() {
           }
         }}
         onPracticeAll={handlePracticeAll}
+        onOpenSearch={() => setShowSearchModal(true)}
+        onOpenCustomPractice={() => setShowCustomPracticeModal(true)}
       />
       <FlashcardView
         vocab={currentVocab}
@@ -374,6 +501,18 @@ export default function Home() {
         streak={streak}
         totalCards={currentVocab.length}
         activeDeck={activeDeck}
+        onOpenSearch={() => setShowSearchModal(true)}
+        onOpenCustomPractice={() => setShowCustomPracticeModal(true)}
+      />
+      <DictionarySearchModal
+        isOpen={showSearchModal}
+        onClose={() => setShowSearchModal(false)}
+        onSelectResult={handleSelectSearchResult}
+      />
+      <CustomPracticeModal
+        isOpen={showCustomPracticeModal}
+        onClose={() => setShowCustomPracticeModal(false)}
+        onStartPractice={handleStartCustomPractice}
       />
       {/* Welcome Popup */}
       {showWelcomePopup && (
