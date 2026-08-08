@@ -75,11 +75,17 @@ export default function Home() {
 
   useEffect(() => {
     confetti({
-        particleCount: 150,
-        spread: 70,
-        origin: { y: 0.6 },
-        colors: ['#26ccff', '#a25afd', '#ff5e7e', '#88ff5a', '#fcff42', '#ffa62d', '#ff36ff']
-      });
+      particleCount: 150,
+      spread: 70,
+      origin: { y: 0.6 },
+      colors: ['#26ccff', '#a25afd', '#ff5e7e', '#88ff5a', '#fcff42', '#ffa62d', '#ff36ff']
+    });
+
+    const timer = setTimeout(() => {
+      setShowWelcomePopup(false);
+    }, 5000);
+
+    return () => clearTimeout(timer);
   }, []);
 
   const getDataSource = useCallback(() => {
@@ -91,7 +97,12 @@ export default function Home() {
     return activeDeck === "n5" ? n5Vocab : n4Vocab;
   }, [activeDeck, studyType]);
 
+  const jukugoCacheRef = useRef({});
+
   const getJukugoData = useCallback((level) => {
+    if (jukugoCacheRef.current[level]) {
+      return jukugoCacheRef.current[level];
+    }
     let source;
     if (level === "n5") source = n5Jukugo;
     else if (level === "n4") source = n4Jukugo;
@@ -114,6 +125,7 @@ export default function Home() {
             hiragana: item.hiragana || item.kana || "",
             romaji: item.romaji || "",
             english: item.english || "",
+            isJukugo: true,
           });
         }
       });
@@ -139,6 +151,7 @@ export default function Home() {
                   hiragana: ex.kana || ex.hiragana || "",
                   romaji: ex.romaji || "",
                   english: ex.english || "",
+                  isJukugo: true,
                 });
               }
             });
@@ -147,6 +160,7 @@ export default function Home() {
       }
     }
 
+    jukugoCacheRef.current[level] = result;
     return result;
   }, []);
 
@@ -168,12 +182,13 @@ export default function Home() {
     (vocab, idx, currentMode, muted) => {
       if (muted || !vocab[idx]) return;
       const v = vocab[idx];
-      const text = currentMode === "japanese" ? v.japanese : v.english;
-      const lang = currentMode === "japanese" ? "ja-JP" : "en-US";
+      const isJukugoCard = studyType === "jukugo" || v.isJukugo;
+      const text = currentMode === "japanese" ? v.japanese : (isJukugoCard ? (v.hiragana || v.english) : v.english);
+      const lang = currentMode === "japanese" ? "ja-JP" : (isJukugoCard ? "ja-JP" : "en-US");
       if (speakTimeoutRef.current) clearTimeout(speakTimeoutRef.current);
       speakTimeoutRef.current = setTimeout(() => speakText(text, lang), 300);
     },
-    [speakText],
+    [speakText, studyType],
   );
 
   const initLesson = useCallback((lessonKey, source) => {
@@ -188,79 +203,99 @@ export default function Home() {
 
   const deckSwitchedRef = useRef(false);
 
-  // Initialize on deck change
-  useEffect(() => {
-    deckSwitchedRef.current = true;
+  // Synchronized single-pass selection handlers
+  const handleSelectDeck = useCallback((newDeck) => {
+    setActiveDeck(newDeck);
     if (studyType === "kanji") {
-      const source = getDataSource();
-      const keys = Object.keys(source);
+      const source = newDeck === "n3" ? n3Kanji : newDeck === "n5" ? n5Kanji : n4Kanji;
+      const keys = Object.keys(source || {});
       const defaultLesson = keys[0] || "1";
       setSelectedKanjiLesson(defaultLesson);
       setSelectedLesson("none");
       setSelectedJukugo("none");
-      initLesson(defaultLesson, source);
+      const data = source[defaultLesson] || [];
+      setCurrentVocab(shuffle(data));
     } else if (studyType === "jukugo") {
-      setSelectedJukugo(activeDeck);
+      setSelectedJukugo(newDeck);
       setSelectedLesson("none");
       setSelectedKanjiLesson("none");
-      const data = getJukugoData(activeDeck);
-      const shuffled = shuffle(data);
-      setCurrentVocab(shuffled);
-      setCurrentIndex(0);
-      setIsFlipped(false);
-      setScore(0);
-      setStreak(0);
+      const data = getJukugoData(newDeck);
+      setCurrentVocab(shuffle(data));
     } else {
-      const source = getDataSource();
-      const keys = Object.keys(source);
+      setStudyType("vocab");
+      const source = newDeck === "n3" ? n3Vocab : newDeck === "n5" ? n5Vocab : n4Vocab;
+      const keys = Object.keys(source || {});
       const defaultLesson = keys[0] || "1";
       setSelectedLesson(defaultLesson);
       setSelectedKanjiLesson("none");
       setSelectedJukugo("none");
-      initLesson(defaultLesson, source);
+      const data = source[defaultLesson] || [];
+      setCurrentVocab(shuffle(data));
     }
+    setCurrentIndex(0);
+    setIsFlipped(false);
+    setScore(0);
+    setStreak(0);
+  }, [studyType, getJukugoData]);
+
+  const handleSelectVocabLesson = useCallback((val) => {
+    setSelectedLesson(val);
+    if (val !== "none") {
+      setStudyType("vocab");
+      setSelectedKanjiLesson("none");
+      setSelectedJukugo("none");
+      const source = activeDeck === "n3" ? n3Vocab : activeDeck === "n5" ? n5Vocab : n4Vocab;
+      const data = source[val] || [];
+      setCurrentVocab(shuffle(data));
+    } else {
+      setCurrentVocab([]);
+    }
+    setCurrentIndex(0);
+    setIsFlipped(false);
+    setScore(0);
+    setStreak(0);
   }, [activeDeck]);
 
-  // Initialize on lesson change (skip if triggered by deck switch)
-  useEffect(() => {
-    if (deckSwitchedRef.current) {
-      deckSwitchedRef.current = false;
-      return;
-    }
-    if (searchNavigationRef.current) {
-      searchNavigationRef.current = false;
-      return;
-    }
-    if (studyType === "jukugo") {
-      if (selectedJukugo === "none") {
-        setCurrentVocab([]);
-        setCurrentIndex(0);
-        setIsFlipped(false);
-        setScore(0);
-        setStreak(0);
-      } else {
-        const data = getJukugoData(selectedJukugo);
-        const shuffled = shuffle(data);
-        setCurrentVocab(shuffled);
-        setCurrentIndex(0);
-        setIsFlipped(false);
-        setScore(0);
-        setStreak(0);
-      }
+  const handleSelectKanjiLesson = useCallback((val) => {
+    setSelectedKanjiLesson(val);
+    if (val !== "none") {
+      setStudyType("kanji");
+      setSelectedLesson("none");
+      setSelectedJukugo("none");
+      const source = activeDeck === "n3" ? n3Kanji : activeDeck === "n5" ? n5Kanji : n4Kanji;
+      const data = source[val] || [];
+      setCurrentVocab(shuffle(data));
     } else {
-      const source = getDataSource();
-      const currentSelection = studyType === "kanji" ? selectedKanjiLesson : selectedLesson;
-      if (currentSelection === "none") {
-        setCurrentVocab([]);
-        setCurrentIndex(0);
-        setIsFlipped(false);
-        setScore(0);
-        setStreak(0);
-      } else if (source[currentSelection]) {
-        initLesson(currentSelection, source);
-      }
+      setCurrentVocab([]);
     }
-  }, [selectedLesson, selectedKanjiLesson, selectedJukugo, studyType]);
+    setCurrentIndex(0);
+    setIsFlipped(false);
+    setScore(0);
+    setStreak(0);
+  }, [activeDeck]);
+
+  const handleSelectJukugo = useCallback((val) => {
+    setSelectedJukugo(val);
+    if (val !== "none") {
+      setStudyType("jukugo");
+      setSelectedLesson("none");
+      setSelectedKanjiLesson("none");
+      const data = getJukugoData(val);
+      setCurrentVocab(shuffle(data));
+    } else {
+      setCurrentVocab([]);
+    }
+    setCurrentIndex(0);
+    setIsFlipped(false);
+    setScore(0);
+    setStreak(0);
+  }, [getJukugoData]);
+
+  // Initial load
+  useEffect(() => {
+    const data = n5Vocab["1"] || [];
+    setCurrentVocab(shuffle(data));
+  }, []);
 
   // Auto-speak on card change
   useEffect(() => {
@@ -361,7 +396,10 @@ export default function Home() {
     const combined = [];
     selectedLessons.forEach((key) => {
       if (source[key] && Array.isArray(source[key])) {
-        combined.push(...source[key]);
+        const mapped = source[key].map((item) =>
+          category === "jukugo" ? { ...item, isJukugo: true } : item
+        );
+        combined.push(...mapped);
       }
     });
 
@@ -449,36 +487,15 @@ export default function Home() {
       <SkyBackground />
       <Sidebar
         activeDeck={activeDeck}
-        setActiveDeck={setActiveDeck}
+        onSelectDeck={handleSelectDeck}
         lessonOptions={lessonOptions}
         selectedLesson={selectedLesson}
-        setSelectedLesson={(val) => {
-          setSelectedLesson(val);
-          if (val !== "none") {
-            setStudyType("vocab");
-            setSelectedKanjiLesson("none");
-            setSelectedJukugo("none");
-          }
-        }}
+        onSelectVocabLesson={handleSelectVocabLesson}
         kanjiLessons={kanjiLessons}
         selectedKanjiLesson={selectedKanjiLesson}
-        setSelectedKanjiLesson={(val) => {
-          setSelectedKanjiLesson(val);
-          if (val !== "none") {
-            setStudyType("kanji");
-            setSelectedLesson("none");
-            setSelectedJukugo("none");
-          }
-        }}
+        onSelectKanjiLesson={handleSelectKanjiLesson}
         selectedJukugo={selectedJukugo}
-        setSelectedJukugo={(val) => {
-          setSelectedJukugo(val);
-          if (val !== "none") {
-            setStudyType("jukugo");
-            setSelectedLesson("none");
-            setSelectedKanjiLesson("none");
-          }
-        }}
+        onSelectJukugo={handleSelectJukugo}
         onPracticeAll={handlePracticeAll}
         onOpenSearch={() => setShowSearchModal(true)}
         onOpenCustomPractice={() => setShowCustomPracticeModal(true)}
@@ -526,10 +543,10 @@ export default function Home() {
             </button>
             <div className="text-6xl mb-6 animate-bounce">🎉</div>
             <h3 className="text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500 mb-6 font-heading drop-shadow-lg tracking-tight">
-              Hi Folks...
+              Welcome Folks !
             </h3>
             <p className="text-2xl text-blue-100 font-medium mb-3 drop-shadow">
-              <span className="text-yellow-400 font-bold">N5, N4 Kanji</span> is out !
+              <span className="text-yellow-400 font-bold">N5, N4 Kanji & Jukugo</span> is out !
             </p>
             <p className="text-xl text-white/80 font-semibold italic tracking-wide">
               Enjoy Learning 🚀

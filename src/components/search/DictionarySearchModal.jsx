@@ -138,6 +138,13 @@ export default function DictionarySearchModal({ isOpen, onClose, onSelectResult 
         if (!item) return;
         const kw = item.japanese || item.kanji || "";
         if (!kw) return;
+        const searchKey = [
+          kw,
+          item.hiragana || item.kana || "",
+          item.romaji || "",
+          item.english || "",
+        ].filter(Boolean).join(" ").toLowerCase();
+
         items.push({
           id: `${deckName}-jukugo-${idx}`,
           deck: deckName,
@@ -150,18 +157,97 @@ export default function DictionarySearchModal({ isOpen, onClose, onSelectResult 
           hiragana: item.hiragana || item.kana || "",
           romaji: item.romaji || "",
           english: item.english || "",
+          isJukugo: true,
+          searchKey,
           raw: item,
         });
       });
     };
 
-    processVocabDeck(n5Vocab, "n5");
-    processVocabDeck(n4Vocab, "n4");
-    processVocabDeck(n3Vocab, "n3");
+    const processVocabDeckHelper = (vocabObj, deckName) => {
+      if (!vocabObj) return;
+      Object.entries(vocabObj).forEach(([lessonKey, list]) => {
+        if (!Array.isArray(list)) return;
+        const lessonLabel =
+          deckName === "n5" && lessonKey === "26"
+            ? "WH-Questions"
+            : deckName === "n3" && n3LessonNames[lessonKey]
+            ? n3LessonNames[lessonKey]
+            : `Lesson ${lessonKey}`;
 
-    processKanjiDeck(n5Kanji, "n5");
-    processKanjiDeck(n4Kanji, "n4");
-    processKanjiDeck(n3Kanji, "n3");
+        list.forEach((item, idx) => {
+          const searchKey = [
+            item.japanese || "",
+            item.kanji || "",
+            item.romaji || "",
+            item.english || "",
+          ].filter(Boolean).join(" ").toLowerCase();
+
+          items.push({
+            id: `${deckName}-vocab-${lessonKey}-${idx}`,
+            deck: deckName,
+            studyType: "vocab",
+            lessonKey,
+            lessonLabel,
+            itemIndex: idx,
+            japanese: item.japanese || "",
+            kanji: item.kanji || "",
+            hiragana: item.japanese || "",
+            romaji: item.romaji || "",
+            english: item.english || "",
+            searchKey,
+            raw: item,
+          });
+        });
+      });
+    };
+
+    const processKanjiDeckHelper = (kanjiObj, deckName) => {
+      if (!kanjiObj) return;
+      Object.entries(kanjiObj).forEach(([lessonKey, list]) => {
+        if (!Array.isArray(list)) return;
+        list.forEach((item, idx) => {
+          const exStr = item.examples ? item.examples.map(ex => `${ex.kanji || ''} ${ex.kana || ''} ${ex.english || ''}`).join(" ") : "";
+          const searchKey = [
+            item.japanese || "",
+            item.hiragana || item.kunyomiJa || item.onyomiJa || "",
+            item.romaji || item.kunyomiRomaji || item.onyomiRomaji || "",
+            item.english || "",
+            item.onyomiJa || "",
+            item.kunyomiJa || "",
+            exStr
+          ].filter(Boolean).join(" ").toLowerCase();
+
+          items.push({
+            id: `${deckName}-kanji-${lessonKey}-${idx}`,
+            deck: deckName,
+            studyType: "kanji",
+            lessonKey,
+            lessonLabel: `Lesson ${lessonKey}`,
+            itemIndex: idx,
+            japanese: item.japanese || "",
+            kanji: item.japanese || "",
+            hiragana: item.hiragana || item.kunyomiJa || item.onyomiJa || "",
+            romaji: item.romaji || item.kunyomiRomaji || item.onyomiRomaji || "",
+            english: item.english || "",
+            onyomiJa: item.onyomiJa || "",
+            kunyomiJa: item.kunyomiJa || "",
+            icon: item.icon || "",
+            examples: item.examples || [],
+            searchKey,
+            raw: item,
+          });
+        });
+      });
+    };
+
+    processVocabDeckHelper(n5Vocab, "n5");
+    processVocabDeckHelper(n4Vocab, "n4");
+    processVocabDeckHelper(n3Vocab, "n3");
+
+    processKanjiDeckHelper(n5Kanji, "n5");
+    processKanjiDeckHelper(n4Kanji, "n4");
+    processKanjiDeckHelper(n3Kanji, "n3");
 
     processJukugoDeck(n5Jukugo, "n5");
     processJukugoDeck(n4Jukugo, "n4");
@@ -184,24 +270,7 @@ export default function DictionarySearchModal({ isOpen, onClose, onSelectResult 
         if (["n5", "n4", "n3"].includes(selectedFilter) && item.deck !== selectedFilter) return false;
       }
 
-      if (item.japanese.toLowerCase().includes(q)) return true;
-      if (item.kanji && item.kanji.toLowerCase().includes(q)) return true;
-      if (item.hiragana && item.hiragana.toLowerCase().includes(q)) return true;
-      if (item.romaji && item.romaji.toLowerCase().includes(q)) return true;
-      if (item.english && item.english.toLowerCase().includes(q)) return true;
-      if (item.onyomiJa && item.onyomiJa.toLowerCase().includes(q)) return true;
-      if (item.kunyomiJa && item.kunyomiJa.toLowerCase().includes(q)) return true;
-
-      if (item.examples && item.examples.length > 0) {
-        return item.examples.some(
-          (ex) =>
-            (ex.kanji && ex.kanji.toLowerCase().includes(q)) ||
-            (ex.kana && ex.kana.toLowerCase().includes(q)) ||
-            (ex.english && ex.english.toLowerCase().includes(q))
-        );
-      }
-
-      return false;
+      return item.searchKey.includes(q);
     }).slice(0, 40);
   }, [query, selectedFilter, dictionaryIndex]);
 
@@ -404,7 +473,11 @@ export default function DictionarySearchModal({ isOpen, onClose, onSelectResult 
                             "linear-gradient(135deg, rgba(86,171,47,0.95), rgba(168,230,207,0.95), rgba(79,172,254,0.95))",
                         }}
                       >
-                        <div className="font-heading font-bold text-gray-900 text-center leading-tight mb-2 text-5xl md:text-6xl">
+                        <div className={`font-heading font-bold text-gray-900 text-center leading-tight mb-2 ${
+                          selectedCard.studyType === "jukugo" || selectedCard.isJukugo
+                            ? (selectedCard.japanese && selectedCard.japanese.length > 3 ? "text-5xl md:text-6xl" : "text-6xl md:text-7xl")
+                            : "text-5xl md:text-6xl"
+                        }`}>
                           {selectedCard.kanji || selectedCard.japanese}
                         </div>
 
@@ -414,7 +487,7 @@ export default function DictionarySearchModal({ isOpen, onClose, onSelectResult 
                           </div>
                         )}
 
-                        {selectedCard.romaji && (
+                        {selectedCard.studyType !== "vocab" && selectedCard.romaji && (
                           <div className="font-body text-xs md:text-sm font-semibold text-gray-700/80 mt-3 tracking-wide">
                             {selectedCard.romaji}
                           </div>
@@ -498,9 +571,11 @@ export default function DictionarySearchModal({ isOpen, onClose, onSelectResult 
                           }}
                         >
                           <div className="font-heading text-3xl md:text-4xl font-bold text-gray-900 text-center leading-tight">
-                            {selectedCard.english}
+                            {selectedCard.studyType === "jukugo" || selectedCard.isJukugo
+                              ? selectedCard.hiragana || selectedCard.english
+                              : selectedCard.english}
                           </div>
-                          {selectedCard.romaji && (
+                          {selectedCard.studyType !== "vocab" && selectedCard.romaji && (
                             <div className="font-body text-xs md:text-sm font-semibold text-gray-700/80 mt-4 tracking-wide">
                               {selectedCard.romaji}
                             </div>
@@ -635,16 +710,18 @@ export default function DictionarySearchModal({ isOpen, onClose, onSelectResult 
                               ({item.japanese})
                             </span>
                           )}
-                          {item.romaji && (
+                          {item.studyType !== "vocab" && item.romaji && (
                             <span className="text-white/60 text-xs font-mono">
                               {item.romaji}
                             </span>
                           )}
                         </div>
 
-                        {/* English Meaning */}
+                        {/* English Meaning / Hiragana */}
                         <p className="text-amber-300/90 text-xs md:text-sm font-medium truncate">
-                          {item.english}
+                          {item.studyType === "jukugo" || item.isJukugo
+                            ? item.hiragana || item.english
+                            : item.english}
                         </p>
 
                         {/* Onyomi / Kunyomi for Kanji */}

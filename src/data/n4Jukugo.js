@@ -1,11 +1,5 @@
 const n4Jukugo = [
   {
-    "japanese": "住む",
-    "hiragana": "すむ",
-    "romaji": "sumu",
-    "english": "to live"
-  },
-  {
     "japanese": "住民",
     "hiragana": "じゅうみん",
     "romaji": "juumin",
@@ -32,37 +26,31 @@ const n4Jukugo = [
   {
     "japanese": "東京",
     "hiragana": "とうきょう",
-    "romaji": "Toukyou",
+    "romaji": "toukyou",
     "english": "Tokyo"
   },
   {
     "japanese": "東京都",
     "hiragana": "とうきょうと",
-    "romaji": "Toukyou-to",
-    "english": "Tokyo Metropolis"
+    "romaji": "toukyouto",
+    "english": "metropolis of Tokyo"
   },
   {
-    "japanese": "都会",
-    "hiragana": "とかい",
-    "romaji": "tokai",
-    "english": "city"
-  },
-  {
-    "japanese": "首都",
-    "hiragana": "しゅと",
-    "romaji": "shuto",
-    "english": "capital city"
+    "japanese": "都合",
+    "hiragana": "つごう",
+    "romaji": "tsugou",
+    "english": "convenient"
   },
   {
     "japanese": "京都府",
     "hiragana": "きょうとふ",
-    "romaji": "Kyouto-fu",
+    "romaji": "kyoutofu",
     "english": "Kyoto Prefecture"
   },
   {
     "japanese": "大阪府",
     "hiragana": "おおさかふ",
-    "romaji": "Oosaka-fu",
+    "romaji": "oosakafu",
     "english": "Osaka Prefecture"
   },
   {
@@ -74,7 +62,7 @@ const n4Jukugo = [
   {
     "japanese": "山口県",
     "hiragana": "やまぐちけん",
-    "romaji": "Yamaguchi-ken",
+    "romaji": "yamaguchiken",
     "english": "Yamaguchi Prefecture"
   },
   {
@@ -86,7 +74,7 @@ const n4Jukugo = [
   {
     "japanese": "京都市",
     "hiragana": "きょうとし",
-    "romaji": "Kyouto-shi",
+    "romaji": "kyoutoshi",
     "english": "Kyoto City"
   },
   {
@@ -104,13 +92,13 @@ const n4Jukugo = [
   {
     "japanese": "北区",
     "hiragana": "きたく",
-    "romaji": "Kitaku",
+    "romaji": "kitaku",
     "english": "Kita Ward"
   },
   {
     "japanese": "文京区",
     "hiragana": "ぶんきょうく",
-    "romaji": "Bunkyou-ku",
+    "romaji": "bunkyouku",
     "english": "Bunkyo Ward"
   },
   {
@@ -141,7 +129,7 @@ const n4Jukugo = [
     "japanese": "村長",
     "hiragana": "そんちょう",
     "romaji": "sonchou",
-    "english": "village chief"
+    "english": "village leader"
   },
   {
     "japanese": "明日",
@@ -188,26 +176,26 @@ const n4Jukugo = [
   {
     "japanese": "勉強する",
     "hiragana": "べんきょうする",
-    "romaji": "benkyou suru",
+    "romaji": "benkyousuru",
     "english": "to study"
   },
   {
     "japanese": "強風",
     "hiragana": "きょうふう",
     "romaji": "kyoufuu",
-    "english": "strong wind"
+    "english": "big wind"
   },
   {
     "japanese": "強弱",
     "hiragana": "きょうじゃく",
     "romaji": "kyoujaku",
-    "english": "strengths and weaknesses"
+    "english": "strong and weak"
   },
   {
     "japanese": "重大な",
     "hiragana": "じゅうだいな",
-    "romaji": "juudai na",
-    "english": "important, serious"
+    "romaji": "juudaina",
+    "english": "important"
   },
   {
     "japanese": "体重",
@@ -219,7 +207,7 @@ const n4Jukugo = [
     "japanese": "軽食",
     "hiragana": "けいしょく",
     "romaji": "keishoku",
-    "english": "light meal / snack"
+    "english": "snack"
   },
   {
     "japanese": "太陽",
@@ -228,16 +216,10 @@ const n4Jukugo = [
     "english": "sun"
   },
   {
-    "japanese": "細かい",
-    "hiragana": "こまかい",
-    "romaji": "komakai",
-    "english": "fine, detailed"
-  },
-  {
     "japanese": "細工",
     "hiragana": "さいく",
     "romaji": "saiku",
-    "english": "craftsmanship"
+    "english": "craftmanship"
   },
   {
     "japanese": "特に",
@@ -248,7 +230,7 @@ const n4Jukugo = [
   {
     "japanese": "特別な",
     "hiragana": "とくべつな",
-    "romaji": "tokubetsu na",
+    "romaji": "tokubetsuna",
     "english": "special"
   },
   {
@@ -258,52 +240,34 @@ const n4Jukugo = [
     "english": "limited express"
   },
   {
-    "japanese": "別れる",
-    "hiragana": "わかれる",
-    "romaji": "wakareru",
-    "english": "to separate"
-  },
-  {
     "japanese": "別々に",
     "hiragana": "べつべつに",
-    "romaji": "betsubetsu ni",
+    "romaji": "betsubetsuni",
     "english": "separately"
   },
   {
     "japanese": "区別する",
     "hiragana": "くべつする",
-    "romaji": "kubetsu suru",
-    "english": "to distinguish"
+    "romaji": "kubetsusuru",
+    "english": "distinguish"
   },
   {
-    "japanese": "分類する",
-    "hiragana": "ぶんるいする",
-    "romaji": "bunrui suru",
-    "english": "to classify"
-  },
-  {
-    "japanese": "有る",
-    "hiragana": "ある",
-    "romaji": "aru",
-    "english": "to exist, to have"
+    "japanese": "分別する",
+    "hiragana": "ぶんべつする",
+    "romaji": "bunbetsusuru",
+    "english": "classify"
   },
   {
     "japanese": "有名な",
     "hiragana": "ゆうめいな",
-    "romaji": "yuumei na",
+    "romaji": "yuumeina",
     "english": "famous"
   },
   {
     "japanese": "有料",
     "hiragana": "ゆうりょう",
     "romaji": "yuuryou",
-    "english": "paid, toll"
-  },
-  {
-    "japanese": "便り",
-    "hiragana": "たより",
-    "romaji": "tayori",
-    "english": "letter, news"
+    "english": "pay toll"
   },
   {
     "japanese": "郵便局",
@@ -320,56 +284,50 @@ const n4Jukugo = [
   {
     "japanese": "便利な",
     "hiragana": "べんりな",
-    "romaji": "benri na",
+    "romaji": "benrina",
     "english": "convenient"
   },
   {
     "japanese": "利用する",
     "hiragana": "りようする",
-    "romaji": "riyou suru",
+    "romaji": "riyousuru",
     "english": "to use"
   },
   {
-    "japanese": "利益",
-    "hiragana": "りえき",
-    "romaji": "rieki",
-    "english": "profit, interest"
+    "japanese": "利子",
+    "hiragana": "りし",
+    "romaji": "rishi",
+    "english": "interest"
   },
   {
     "japanese": "有利な",
     "hiragana": "ゆうりな",
-    "romaji": "yuuri na",
+    "romaji": "yuurina",
     "english": "advantageous"
   },
   {
     "japanese": "不便な",
     "hiragana": "ふべんな",
-    "romaji": "fuben na",
+    "romaji": "fubenna",
     "english": "inconvenient"
   },
   {
     "japanese": "不足する",
     "hiragana": "ふそくする",
-    "romaji": "fusoku suru",
-    "english": "to run short"
+    "romaji": "fusokusuru",
+    "english": "run short"
   },
   {
-    "japanese": "不安な",
-    "hiragana": "ふあんな",
-    "romaji": "fuan na",
+    "japanese": "不安",
+    "hiragana": "ふあん",
+    "romaji": "fuan",
     "english": "anxious"
   },
   {
     "japanese": "不運な",
     "hiragana": "ふうんな",
-    "romaji": "fuun na",
+    "romaji": "fuunna",
     "english": "unfortunate"
-  },
-  {
-    "japanese": "切る",
-    "hiragana": "きる",
-    "romaji": "kiru",
-    "english": "to cut"
   },
   {
     "japanese": "切手",
@@ -380,20 +338,20 @@ const n4Jukugo = [
   {
     "japanese": "大切な",
     "hiragana": "たいせつな",
-    "romaji": "taisetsu na",
+    "romaji": "taisetsuna",
     "english": "important"
   },
   {
     "japanese": "親切な",
     "hiragana": "しんせつな",
-    "romaji": "shinsetsu na",
+    "romaji": "shinsetsuna",
     "english": "kind"
   },
   {
     "japanese": "元気な",
     "hiragana": "げんきな",
-    "romaji": "genki na",
-    "english": "healthy, energetic"
+    "romaji": "genkina",
+    "english": "fine, active"
   },
   {
     "japanese": "元日",
@@ -405,13 +363,7 @@ const n4Jukugo = [
     "japanese": "紀元前",
     "hiragana": "きげんぜん",
     "romaji": "kigenzen",
-    "english": "B.C. (Before Christ)"
-  },
-  {
-    "japanese": "好きな",
-    "hiragana": "すきな",
-    "romaji": "suki na",
-    "english": "favorite"
+    "english": "before Christ"
   },
   {
     "japanese": "好意",
@@ -423,19 +375,7 @@ const n4Jukugo = [
     "japanese": "好物",
     "hiragana": "こうぶつ",
     "romaji": "koubutsu",
-    "english": "favorite food"
-  },
-  {
-    "japanese": "急に",
-    "hiragana": "きゅうに",
-    "romaji": "kyuu ni",
-    "english": "suddenly"
-  },
-  {
-    "japanese": "急ぐ",
-    "hiragana": "いそぐ",
-    "romaji": "isogu",
-    "english": "to hurry"
+    "english": "favorite dish"
   },
   {
     "japanese": "急用",
@@ -444,28 +384,16 @@ const n4Jukugo = [
     "english": "urgent business"
   },
   {
-    "japanese": "低い",
-    "hiragana": "ひくい",
-    "romaji": "hikui",
-    "english": "low"
-  },
-  {
     "japanese": "低下する",
     "hiragana": "ていかする",
-    "romaji": "teika suru",
-    "english": "to fall, decline"
+    "romaji": "teikasuru",
+    "english": "to fall"
   },
   {
     "japanese": "低気圧",
     "hiragana": "ていきあつ",
     "romaji": "teikiatsu",
     "english": "low pressure"
-  },
-  {
-    "japanese": "広い",
-    "hiragana": "ひろい",
-    "romaji": "hiroi",
-    "english": "spacious, wide"
   },
   {
     "japanese": "広場",
@@ -476,14 +404,8 @@ const n4Jukugo = [
   {
     "japanese": "広大な",
     "hiragana": "こうだいな",
-    "romaji": "koudai na",
+    "romaji": "koudaina",
     "english": "vast"
-  },
-  {
-    "japanese": "短い",
-    "hiragana": "みじかい",
-    "romaji": "mijikai",
-    "english": "short"
   },
   {
     "japanese": "短時間",
@@ -492,22 +414,10 @@ const n4Jukugo = [
     "english": "short time"
   },
   {
-    "japanese": "良い",
-    "hiragana": "よい",
-    "romaji": "yoi",
-    "english": "good"
-  },
-  {
     "japanese": "良心",
     "hiragana": "りょうしん",
     "romaji": "ryoushin",
     "english": "conscience"
-  },
-  {
-    "japanese": "悪い",
-    "hiragana": "わるい",
-    "romaji": "warui",
-    "english": "bad"
   },
   {
     "japanese": "悪人",
@@ -516,16 +426,10 @@ const n4Jukugo = [
     "english": "bad person"
   },
   {
-    "japanese": "正しい",
-    "hiragana": "ただしい",
-    "romaji": "tadashii",
-    "english": "correct"
-  },
-  {
     "japanese": "正月",
     "hiragana": "しょうがつ",
     "romaji": "shougatsu",
-    "english": "New Year"
+    "english": "the New Year"
   },
   {
     "japanese": "正門",
@@ -534,40 +438,10 @@ const n4Jukugo = [
     "english": "main gate"
   },
   {
-    "japanese": "変わる",
-    "hiragana": "かわる",
-    "romaji": "kawaru",
-    "english": "to change"
-  },
-  {
-    "japanese": "変な",
-    "hiragana": "へんな",
-    "romaji": "hen na",
-    "english": "strange"
-  },
-  {
-    "japanese": "天気が変わる",
-    "hiragana": "てんきがかわる",
-    "romaji": "tenki ga kawaru",
-    "english": "the weather changes"
-  },
-  {
-    "japanese": "変化する",
-    "hiragana": "へんかする",
-    "romaji": "henka suru",
-    "english": "to change"
-  },
-  {
-    "japanese": "赤い",
-    "hiragana": "あかい",
-    "romaji": "akai",
-    "english": "red"
-  },
-  {
-    "japanese": "赤ちゃん",
-    "hiragana": "あかちゃん",
-    "romaji": "akachan",
-    "english": "baby"
+    "japanese": "大変な",
+    "hiragana": "たいへんな",
+    "romaji": "taihenna",
+    "english": "hard, serious"
   },
   {
     "japanese": "赤信号",
@@ -582,12 +456,6 @@ const n4Jukugo = [
     "english": "equator"
   },
   {
-    "japanese": "青い",
-    "hiragana": "あおい",
-    "romaji": "aoi",
-    "english": "blue"
-  },
-  {
     "japanese": "青空",
     "hiragana": "あおぞら",
     "romaji": "aozora",
@@ -600,22 +468,16 @@ const n4Jukugo = [
     "english": "youth"
   },
   {
-    "japanese": "黒い",
-    "hiragana": "くろい",
-    "romaji": "kuroi",
-    "english": "black"
-  },
-  {
     "japanese": "真っ黒",
     "hiragana": "まっくろ",
     "romaji": "makkuro",
     "english": "pitch black"
   },
   {
-    "japanese": "映す",
-    "hiragana": "うつす",
-    "romaji": "utsusu",
-    "english": "to reflect"
+    "japanese": "趣味",
+    "hiragana": "しゅみ",
+    "romaji": "shumi",
+    "english": "hobby"
   },
   {
     "japanese": "映画",
@@ -648,12 +510,6 @@ const n4Jukugo = [
     "english": "Japanese painting"
   },
   {
-    "japanese": "音",
-    "hiragana": "おと",
-    "romaji": "oto",
-    "english": "sound"
-  },
-  {
     "japanese": "発音",
     "hiragana": "はつおん",
     "romaji": "hatsuon",
@@ -666,12 +522,6 @@ const n4Jukugo = [
     "english": "high note"
   },
   {
-    "japanese": "楽しい",
-    "hiragana": "たのしい",
-    "romaji": "tanoshii",
-    "english": "enjoyable"
-  },
-  {
     "japanese": "音楽",
     "hiragana": "おんがく",
     "romaji": "ongaku",
@@ -680,14 +530,8 @@ const n4Jukugo = [
   {
     "japanese": "楽な",
     "hiragana": "らくな",
-    "romaji": "raku na",
+    "romaji": "rakuna",
     "english": "easy"
-  },
-  {
-    "japanese": "歌う",
-    "hiragana": "うたう",
-    "romaji": "utau",
-    "english": "to sing"
   },
   {
     "japanese": "歌手",
@@ -699,19 +543,13 @@ const n4Jukugo = [
     "japanese": "写真",
     "hiragana": "しゃしん",
     "romaji": "shashin",
-    "english": "photograph"
-  },
-  {
-    "japanese": "写す",
-    "hiragana": "うつす",
-    "romaji": "utsusu",
-    "english": "to copy"
+    "english": "a photograph"
   },
   {
     "japanese": "真ん中",
     "hiragana": "まんなか",
     "romaji": "mannaka",
-    "english": "middle"
+    "english": "midmost"
   },
   {
     "japanese": "真っ白",
@@ -728,7 +566,7 @@ const n4Jukugo = [
   {
     "japanese": "旅行する",
     "hiragana": "りょこうする",
-    "romaji": "ryokou suru",
+    "romaji": "ryokousuru",
     "english": "to take a trip"
   },
   {
@@ -738,15 +576,9 @@ const n4Jukugo = [
     "english": "Japanese-style hotel"
   },
   {
-    "japanese": "旅",
-    "hiragana": "たび",
-    "romaji": "tabi",
-    "english": "trip"
-  },
-  {
     "japanese": "世話をする",
     "hiragana": "せわをする",
-    "romaji": "sewa o suru",
+    "romaji": "sewawosuru",
     "english": "to take care of"
   },
   {
@@ -782,7 +614,7 @@ const n4Jukugo = [
   {
     "japanese": "仕方がない",
     "hiragana": "しかたがない",
-    "romaji": "shikata ga nai",
+    "romaji": "shikataganai",
     "english": "there is no choice"
   },
   {
@@ -795,19 +627,13 @@ const n4Jukugo = [
     "japanese": "用事",
     "hiragana": "ようじ",
     "romaji": "youji",
-    "english": "business, errand"
+    "english": "business"
   },
   {
     "japanese": "大事な",
     "hiragana": "だいじな",
-    "romaji": "daiji na",
+    "romaji": "daijina",
     "english": "important"
-  },
-  {
-    "japanese": "事",
-    "hiragana": "こと",
-    "romaji": "koto",
-    "english": "matter"
   },
   {
     "japanese": "銀行",
@@ -816,22 +642,16 @@ const n4Jukugo = [
     "english": "bank"
   },
   {
-    "japanese": "銀",
-    "hiragana": "ぎん",
-    "romaji": "gin",
-    "english": "silver"
-  },
-  {
     "japanese": "銀座",
     "hiragana": "ぎんざ",
     "romaji": "ginza",
-    "english": "Ginza"
+    "english": "Ginza (place)"
   },
   {
     "japanese": "会社員",
     "hiragana": "かいしゃいん",
     "romaji": "kaishain",
-    "english": "company employee"
+    "english": "employee of a company"
   },
   {
     "japanese": "銀行員",
@@ -842,14 +662,14 @@ const n4Jukugo = [
   {
     "japanese": "店員",
     "hiragana": "てんいん",
-    "romaji": "tenin",
-    "english": "store clerk"
+    "romaji": "ten'in",
+    "english": "clerk"
   },
   {
     "japanese": "会員",
     "hiragana": "かいいん",
     "romaji": "kaiin",
-    "english": "membership member"
+    "english": "membership"
   },
   {
     "japanese": "医者",
@@ -888,16 +708,10 @@ const n4Jukugo = [
     "english": "author"
   },
   {
-    "japanese": "働く",
-    "hiragana": "はたらく",
-    "romaji": "hataraku",
-    "english": "to work"
-  },
-  {
     "japanese": "労働者",
     "hiragana": "ろうどうしゃ",
     "romaji": "roudousha",
-    "english": "worker, laborer"
+    "english": "laborer, worker"
   },
   {
     "japanese": "本屋",
@@ -909,13 +723,13 @@ const n4Jukugo = [
     "japanese": "屋上",
     "hiragana": "おくじょう",
     "romaji": "okujou",
-    "english": "rooftop"
+    "english": "roof, housetop"
   },
   {
     "japanese": "八百屋",
     "hiragana": "やおや",
     "romaji": "yaoya",
-    "english": "greengrocer"
+    "english": "grocery"
   },
   {
     "japanese": "部屋",
@@ -924,22 +738,16 @@ const n4Jukugo = [
     "english": "room"
   },
   {
-    "japanese": "産む",
-    "hiragana": "うむ",
-    "romaji": "umu",
-    "english": "to give birth"
-  },
-  {
     "japanese": "生産する",
     "hiragana": "せいさんする",
-    "romaji": "seisan suru",
+    "romaji": "seisansuru",
     "english": "to produce"
   },
   {
     "japanese": "財産",
     "hiragana": "ざいさん",
     "romaji": "zaisan",
-    "english": "fortune, property"
+    "english": "fortune"
   },
   {
     "japanese": "産業",
@@ -951,7 +759,7 @@ const n4Jukugo = [
     "japanese": "工業",
     "hiragana": "こうぎょう",
     "romaji": "kougyou",
-    "english": "manufacturing industry"
+    "english": "manufacture"
   },
   {
     "japanese": "授業",
@@ -962,38 +770,20 @@ const n4Jukugo = [
   {
     "japanese": "本日休業",
     "hiragana": "ほんじつきゅうぎょう",
-    "romaji": "honjitsu kyuugyou",
+    "romaji": "honjitsukyuugyou",
     "english": "closed today"
   },
   {
-    "japanese": "林",
-    "hiragana": "はやし",
-    "romaji": "hayashi",
-    "english": "woods, grove"
-  },
-  {
-    "japanese": "小林さん",
-    "hiragana": "こばやしさん",
-    "romaji": "Kobayashi-san",
-    "english": "Mr./Ms. Kobayashi"
+    "japanese": "自然",
+    "hiragana": "しぜん",
+    "romaji": "shizen",
+    "english": "nature"
   },
   {
     "japanese": "林道",
     "hiragana": "りんどう",
     "romaji": "rindou",
     "english": "forest road"
-  },
-  {
-    "japanese": "森",
-    "hiragana": "もり",
-    "romaji": "mori",
-    "english": "forest"
-  },
-  {
-    "japanese": "森さん",
-    "hiragana": "もりさん",
-    "romaji": "Mori-san",
-    "english": "Mr./Ms. Mori"
   },
   {
     "japanese": "森林",
@@ -1026,22 +816,10 @@ const n4Jukugo = [
     "english": "earthquake"
   },
   {
-    "japanese": "池",
-    "hiragana": "いけ",
-    "romaji": "ike",
-    "english": "pond"
-  },
-  {
     "japanese": "電池",
     "hiragana": "でんち",
     "romaji": "denchi",
     "english": "battery"
-  },
-  {
-    "japanese": "海",
-    "hiragana": "うみ",
-    "romaji": "umi",
-    "english": "sea"
   },
   {
     "japanese": "海外",
@@ -1052,7 +830,7 @@ const n4Jukugo = [
   {
     "japanese": "北海道",
     "hiragana": "ほっかいどう",
-    "romaji": "Hokkaidou",
+    "romaji": "hokkaidou",
     "english": "Hokkaido"
   },
   {
@@ -1071,19 +849,13 @@ const n4Jukugo = [
     "japanese": "洋服",
     "hiragana": "ようふく",
     "romaji": "youfuku",
-    "english": "Western clothes"
+    "english": "clothes"
   },
   {
     "japanese": "大西洋",
     "hiragana": "たいせいよう",
     "romaji": "taiseiyou",
-    "english": "Atlantic Ocean"
-  },
-  {
-    "japanese": "雪",
-    "hiragana": "ゆき",
-    "romaji": "yuki",
-    "english": "snow"
+    "english": "the Atlantic Ocean"
   },
   {
     "japanese": "大雪",
@@ -1098,18 +870,6 @@ const n4Jukugo = [
     "english": "fresh snow"
   },
   {
-    "japanese": "光",
-    "hiragana": "ひかり",
-    "romaji": "hikari",
-    "english": "light"
-  },
-  {
-    "japanese": "光る",
-    "hiragana": "ひかる",
-    "romaji": "hikaru",
-    "english": "to shine"
-  },
-  {
     "japanese": "日光",
     "hiragana": "にっこう",
     "romaji": "nikkou",
@@ -1122,22 +882,10 @@ const n4Jukugo = [
     "english": "sightseeing"
   },
   {
-    "japanese": "〜台",
-    "hiragana": "〜だい",
-    "romaji": "~dai",
-    "english": "counter for machines and vehicles"
-  },
-  {
     "japanese": "土台",
     "hiragana": "どだい",
     "romaji": "dodai",
     "english": "foundation"
-  },
-  {
-    "japanese": "風",
-    "hiragana": "かぜ",
-    "romaji": "kaze",
-    "english": "wind"
   },
   {
     "japanese": "台風",
@@ -1149,7 +897,7 @@ const n4Jukugo = [
     "japanese": "洋風",
     "hiragana": "ようふう",
     "romaji": "youfuu",
-    "english": "Western style"
+    "english": "western style"
   },
   {
     "japanese": "風景",
@@ -1158,43 +906,31 @@ const n4Jukugo = [
     "english": "scenery"
   },
   {
-    "japanese": "四季",
-    "hiragana": "しき",
-    "romaji": "shiki",
-    "english": "four seasons"
-  },
-  {
     "japanese": "季節",
     "hiragana": "きせつ",
     "romaji": "kisetsu",
     "english": "season"
   },
   {
+    "japanese": "四季",
+    "hiragana": "しき",
+    "romaji": "shiki",
+    "english": "four seasons"
+  },
+  {
     "japanese": "節分",
     "hiragana": "せつぶん",
     "romaji": "setsubun",
-    "english": "traditional end of winter festival"
-  },
-  {
-    "japanese": "春",
-    "hiragana": "はる",
-    "romaji": "haru",
-    "english": "spring"
-  },
-  {
-    "japanese": "夏",
-    "hiragana": "なつ",
-    "romaji": "natsu",
-    "english": "summer"
+    "english": "the traditional end of winter"
   },
   {
     "japanese": "夏休み",
     "hiragana": "なつやすみ",
     "romaji": "natsuyasumi",
-    "english": "summer vacation"
+    "english": "summer holidays"
   },
   {
-    "japanese": "夏祭り",
+    "japanese": "夏まつり",
     "hiragana": "なつまつり",
     "romaji": "natsumatsuri",
     "english": "summer festival"
@@ -1206,46 +942,28 @@ const n4Jukugo = [
     "english": "summer clothes"
   },
   {
-    "japanese": "秋",
-    "hiragana": "あき",
-    "romaji": "aki",
-    "english": "autumn"
-  },
-  {
     "japanese": "秋田県",
     "hiragana": "あきたけん",
-    "romaji": "Akita-ken",
+    "romaji": "akitaken",
     "english": "Akita Prefecture"
   },
   {
     "japanese": "秋分の日",
     "hiragana": "しゅうぶんのひ",
-    "romaji": "shuubun no hi",
+    "romaji": "shuubunnohi",
     "english": "Autumnal Equinox Day"
-  },
-  {
-    "japanese": "冬",
-    "hiragana": "ふゆ",
-    "romaji": "fuyu",
-    "english": "winter"
   },
   {
     "japanese": "冬休み",
     "hiragana": "ふゆやすみ",
     "romaji": "fuyuyasumi",
-    "english": "winter vacation"
+    "english": "winter holidays"
   },
   {
     "japanese": "春夏秋冬",
     "hiragana": "しゅんかしゅうとう",
     "romaji": "shunkashuutou",
-    "english": "the four seasons"
-  },
-  {
-    "japanese": "暑い",
-    "hiragana": "あつい",
-    "romaji": "atsui",
-    "english": "hot"
+    "english": "spring, summer, autumn, winter"
   },
   {
     "japanese": "残暑",
@@ -1254,22 +972,10 @@ const n4Jukugo = [
     "english": "late-summer heat"
   },
   {
-    "japanese": "寒い",
-    "hiragana": "さむい",
-    "romaji": "samui",
-    "english": "cold"
-  },
-  {
     "japanese": "寒波",
     "hiragana": "かんぱ",
     "romaji": "kanpa",
     "english": "cold wave"
-  },
-  {
-    "japanese": "暖かい",
-    "hiragana": "あたたかい",
-    "romaji": "atatakai",
-    "english": "warm"
   },
   {
     "japanese": "暖冬",
@@ -1287,13 +993,7 @@ const n4Jukugo = [
     "japanese": "温暖化",
     "hiragana": "おんだんか",
     "romaji": "ondanka",
-    "english": "global warming"
-  },
-  {
-    "japanese": "涼しい",
-    "hiragana": "すずしい",
-    "romaji": "suzushii",
-    "english": "cool"
+    "english": "warming"
   },
   {
     "japanese": "涼風",
@@ -1302,27 +1002,15 @@ const n4Jukugo = [
     "english": "cool breeze"
   },
   {
-    "japanese": "体",
-    "hiragana": "からだ",
-    "romaji": "karada",
-    "english": "body"
-  },
-  {
     "japanese": "体力",
     "hiragana": "たいりょく",
     "romaji": "tairyoku",
     "english": "physical strength"
   },
   {
-    "japanese": "頭",
-    "hiragana": "あたま",
-    "romaji": "atama",
-    "english": "head"
-  },
-  {
     "japanese": "頭がいい",
     "hiragana": "あたまがいい",
-    "romaji": "atama ga ii",
+    "romaji": "atamagaii",
     "english": "smart"
   },
   {
@@ -1332,22 +1020,16 @@ const n4Jukugo = [
     "english": "headache"
   },
   {
-    "japanese": "顔",
-    "hiragana": "かお",
-    "romaji": "kao",
-    "english": "face"
-  },
-  {
     "japanese": "顔色",
     "hiragana": "かおいろ",
     "romaji": "kaoiro",
     "english": "complexion"
   },
   {
-    "japanese": "首",
-    "hiragana": "くび",
-    "romaji": "kubi",
-    "english": "neck"
+    "japanese": "首都",
+    "hiragana": "しゅと",
+    "romaji": "shuto",
+    "english": "capital"
   },
   {
     "japanese": "手首",
@@ -1364,13 +1046,13 @@ const n4Jukugo = [
   {
     "japanese": "安心する",
     "hiragana": "あんしんする",
-    "romaji": "anshin suru",
+    "romaji": "anshinsuru",
     "english": "to be relieved"
   },
   {
     "japanese": "心配する",
     "hiragana": "しんぱいする",
-    "romaji": "shinpai suru",
+    "romaji": "shinpaisuru",
     "english": "to worry"
   },
   {
@@ -1378,12 +1060,6 @@ const n4Jukugo = [
     "hiragana": "ちゅうしん",
     "romaji": "chuushin",
     "english": "center"
-  },
-  {
-    "japanese": "声",
-    "hiragana": "こえ",
-    "romaji": "koe",
-    "english": "voice"
   },
   {
     "japanese": "大声",
@@ -1416,22 +1092,16 @@ const n4Jukugo = [
     "english": "sudden illness"
   },
   {
-    "japanese": "薬",
-    "hiragana": "くすり",
-    "romaji": "kusuri",
-    "english": "medicine"
-  },
-  {
     "japanese": "目薬",
     "hiragana": "めぐすり",
     "romaji": "megusuri",
-    "english": "eye drops"
+    "english": "eye lotion"
   },
   {
     "japanese": "薬品",
     "hiragana": "やくひん",
     "romaji": "yakuhin",
-    "english": "medicine, chemical"
+    "english": "medicine"
   },
   {
     "japanese": "科学",
@@ -1467,12 +1137,12 @@ const n4Jukugo = [
     "japanese": "車内",
     "hiragana": "しゃない",
     "romaji": "shanai",
-    "english": "inside a car"
+    "english": "in the car"
   },
   {
     "japanese": "案内する",
     "hiragana": "あんないする",
-    "romaji": "annai suru",
+    "romaji": "annaisuru",
     "english": "to guide"
   },
   {
@@ -1485,19 +1155,13 @@ const n4Jukugo = [
     "japanese": "朝日",
     "hiragana": "あさひ",
     "romaji": "asahi",
-    "english": "morning sun"
+    "english": "the morning sun"
   },
   {
     "japanese": "朝食",
     "hiragana": "ちょうしょく",
     "romaji": "choushoku",
     "english": "breakfast"
-  },
-  {
-    "japanese": "昼",
-    "hiragana": "ひる",
-    "romaji": "hiru",
-    "english": "noon"
   },
   {
     "japanese": "昼休み",
@@ -1545,19 +1209,19 @@ const n4Jukugo = [
     "japanese": "夕食",
     "hiragana": "ゆうしょく",
     "romaji": "yuushoku",
-    "english": "dinner"
+    "english": "supper"
   },
   {
     "japanese": "七夕",
     "hiragana": "たなばた",
-    "romaji": "Tanabata",
+    "romaji": "tanabata",
     "english": "Star Festival"
   },
   {
     "japanese": "読み方",
     "hiragana": "よみかた",
     "romaji": "yomikata",
-    "english": "way of reading"
+    "english": "how to read"
   },
   {
     "japanese": "夕方",
@@ -1568,8 +1232,8 @@ const n4Jukugo = [
   {
     "japanese": "あの方",
     "hiragana": "あのかた",
-    "romaji": "ano kata",
-    "english": "that person (polite)"
+    "romaji": "anokata",
+    "english": "that person"
   },
   {
     "japanese": "方法",
@@ -1602,12 +1266,6 @@ const n4Jukugo = [
     "english": "watch, clock"
   },
   {
-    "japanese": "計る",
-    "hiragana": "はかる",
-    "romaji": "hakaru",
-    "english": "to measure"
-  },
-  {
     "japanese": "合計",
     "hiragana": "ごうけい",
     "romaji": "goukei",
@@ -1628,7 +1286,7 @@ const n4Jukugo = [
   {
     "japanese": "何曜日",
     "hiragana": "なんようび",
-    "romaji": "nanyoubi",
+    "romaji": "nan'youbi",
     "english": "what day of the week"
   },
   {
@@ -1665,12 +1323,12 @@ const n4Jukugo = [
     "japanese": "今度",
     "hiragana": "こんど",
     "romaji": "kondo",
-    "english": "next time / this time"
+    "english": "next time"
   },
   {
     "japanese": "25度",
     "hiragana": "にじゅうごど",
-    "romaji": "nijuu go do",
+    "romaji": "nijuugodo",
     "english": "25 degrees"
   },
   {
@@ -1680,64 +1338,46 @@ const n4Jukugo = [
     "english": "temperature"
   },
   {
-    "japanese": "止まる",
-    "hiragana": "とまる",
-    "romaji": "tomaru",
-    "english": "to stop"
+    "japanese": "月曜日",
+    "hiragana": "げつようび",
+    "romaji": "getsuyoubi",
+    "english": "Monday"
   },
   {
     "japanese": "中止する",
     "hiragana": "ちゅうしする",
-    "romaji": "chuushi suru",
-    "english": "to cancel"
+    "romaji": "chuushisuru",
+    "english": "to call off"
   },
   {
     "japanese": "一時停止",
     "hiragana": "いちじていし",
     "romaji": "ichijiteishi",
-    "english": "stop sign / temporary stop"
-  },
-  {
-    "japanese": "歩く",
-    "hiragana": "あるく",
-    "romaji": "aruku",
-    "english": "to walk"
+    "english": "stop sign"
   },
   {
     "japanese": "散歩する",
     "hiragana": "さんぽする",
-    "romaji": "sanpo suru",
+    "romaji": "sanposuru",
     "english": "to take a walk"
   },
   {
     "japanese": "進歩する",
     "hiragana": "しんぽする",
-    "romaji": "shinpo suru",
+    "romaji": "shinposuru",
     "english": "to make progress"
   },
   {
     "japanese": "横断歩道",
     "hiragana": "おうだんほどう",
-    "romaji": "oudan hodou",
+    "romaji": "oudanhodou",
     "english": "crosswalk"
-  },
-  {
-    "japanese": "走る",
-    "hiragana": "はしる",
-    "romaji": "hashiru",
-    "english": "to run"
   },
   {
     "japanese": "力走する",
     "hiragana": "りきそうする",
-    "romaji": "rikisou suru",
+    "romaji": "rikisousuru",
     "english": "to run as fast as possible"
-  },
-  {
-    "japanese": "起きる",
-    "hiragana": "おきる",
-    "romaji": "okiru",
-    "english": "to get up"
   },
   {
     "japanese": "早起き",
@@ -1749,13 +1389,7 @@ const n4Jukugo = [
     "japanese": "起業家",
     "hiragana": "きぎょうか",
     "romaji": "kigyouka",
-    "english": "entrepreneur"
-  },
-  {
-    "japanese": "持つ",
-    "hiragana": "もつ",
-    "romaji": "motsu",
-    "english": "to hold"
+    "english": "enterpreneur"
   },
   {
     "japanese": "気持ち",
@@ -1772,38 +1406,26 @@ const n4Jukugo = [
   {
     "japanese": "支持する",
     "hiragana": "しじする",
-    "romaji": "shiji suru",
+    "romaji": "shijisuru",
     "english": "to support"
-  },
-  {
-    "japanese": "待つ",
-    "hiragana": "まつ",
-    "romaji": "matsu",
-    "english": "to wait"
   },
   {
     "japanese": "待ち合わせ",
     "hiragana": "まちあわせ",
     "romaji": "machiawase",
-    "english": "meeting / rendezvous"
+    "english": "to wait, rendezvous"
   },
   {
     "japanese": "招待する",
     "hiragana": "しょうたいする",
-    "romaji": "shoutai suru",
+    "romaji": "shoutaisuru",
     "english": "to invite"
   },
   {
     "japanese": "期待する",
     "hiragana": "きたいする",
-    "romaji": "kitai suru",
-    "english": "to expect"
-  },
-  {
-    "japanese": "借りる",
-    "hiragana": "かりる",
-    "romaji": "kariru",
-    "english": "to borrow"
+    "romaji": "kitaisuru",
+    "english": "to hope"
   },
   {
     "japanese": "借金",
@@ -1812,33 +1434,21 @@ const n4Jukugo = [
     "english": "debt"
   },
   {
-    "japanese": "貸す",
-    "hiragana": "かす",
-    "romaji": "kasu",
-    "english": "to lend"
-  },
-  {
     "japanese": "貸家",
     "hiragana": "かしや",
     "romaji": "kashiya",
     "english": "house for rent"
   },
   {
-    "japanese": "貸しマンション",
-    "hiragana": "かしマンション",
-    "romaji": "kashi manshon",
+    "japanese": "賃貸マンション",
+    "hiragana": "ちんたいマンション",
+    "romaji": "chintai manshon",
     "english": "rented apartment"
-  },
-  {
-    "japanese": "始める",
-    "hiragana": "はじめる",
-    "romaji": "hajimeru",
-    "english": "to begin"
   },
   {
     "japanese": "開始する",
     "hiragana": "かいしする",
-    "romaji": "kaishi suru",
+    "romaji": "kaishisuru",
     "english": "to start"
   },
   {
@@ -1846,12 +1456,6 @@ const n4Jukugo = [
     "hiragana": "しはつ",
     "romaji": "shihatsu",
     "english": "first train"
-  },
-  {
-    "japanese": "終わる",
-    "hiragana": "おわる",
-    "romaji": "owaru",
-    "english": "to end"
   },
   {
     "japanese": "終電",
@@ -1866,12 +1470,6 @@ const n4Jukugo = [
     "english": "final episode"
   },
   {
-    "japanese": "家",
-    "hiragana": "いえ",
-    "romaji": "ie",
-    "english": "house"
-  },
-  {
     "japanese": "家内",
     "hiragana": "かない",
     "romaji": "kanai",
@@ -1881,7 +1479,7 @@ const n4Jukugo = [
     "japanese": "家庭",
     "hiragana": "かてい",
     "romaji": "katei",
-    "english": "family, home"
+    "english": "family"
   },
   {
     "japanese": "家族",
@@ -1893,7 +1491,7 @@ const n4Jukugo = [
     "japanese": "民族",
     "hiragana": "みんぞく",
     "romaji": "minzoku",
-    "english": "race, ethnic group"
+    "english": "race"
   },
   {
     "japanese": "水族館",
@@ -1902,15 +1500,9 @@ const n4Jukugo = [
     "english": "aquarium"
   },
   {
-    "japanese": "私",
-    "hiragana": "わたし",
-    "romaji": "watashi",
-    "english": "I"
-  },
-  {
     "japanese": "私立大学",
     "hiragana": "しりつだいがく",
-    "romaji": "shiritsu daigaku",
+    "romaji": "shiritsudaigaku",
     "english": "private university"
   },
   {
@@ -1926,28 +1518,16 @@ const n4Jukugo = [
     "english": "oneself"
   },
   {
-    "japanese": "自動車",
-    "hiragana": "じどうしゃ",
-    "romaji": "jidousha",
-    "english": "automobile"
+    "japanese": "自動ドア",
+    "hiragana": "じどうドア",
+    "romaji": "jidou doa",
+    "english": "automatic door"
   },
   {
     "japanese": "自由",
     "hiragana": "じゆう",
     "romaji": "jiyuu",
     "english": "freedom"
-  },
-  {
-    "japanese": "自然",
-    "hiragana": "しぜん",
-    "romaji": "shizen",
-    "english": "nature"
-  },
-  {
-    "japanese": "親",
-    "hiragana": "おや",
-    "romaji": "oya",
-    "english": "parent"
   },
   {
     "japanese": "母親",
@@ -1986,46 +1566,22 @@ const n4Jukugo = [
     "english": "money exchange"
   },
   {
-    "japanese": "兄",
-    "hiragana": "あに",
-    "romaji": "ani",
-    "english": "one's elder brother"
-  },
-  {
     "japanese": "お兄さん",
     "hiragana": "おにいさん",
     "romaji": "oniisan",
     "english": "elder brother"
   },
   {
-    "japanese": "弟",
-    "hiragana": "おとうと",
-    "romaji": "otouto",
-    "english": "one's younger brother"
-  },
-  {
     "japanese": "兄弟",
     "hiragana": "きょうだい",
     "romaji": "kyoudai",
-    "english": "brothers / siblings"
-  },
-  {
-    "japanese": "姉",
-    "hiragana": "あね",
-    "romaji": "ane",
-    "english": "one's elder sister"
+    "english": "brothers"
   },
   {
     "japanese": "お姉さん",
     "hiragana": "おねえさん",
     "romaji": "oneesan",
     "english": "elder sister"
-  },
-  {
-    "japanese": "妹",
-    "hiragana": "いもうと",
-    "romaji": "imouto",
-    "english": "one's younger sister"
   },
   {
     "japanese": "姉妹",
@@ -2040,10 +1596,22 @@ const n4Jukugo = [
     "english": "sister city"
   },
   {
+    "japanese": "父親",
+    "hiragana": "ちちおや",
+    "romaji": "chichioya",
+    "english": "father"
+  },
+  {
+    "japanese": "土曜日",
+    "hiragana": "どようび",
+    "romaji": "doyoubi",
+    "english": "Saturday"
+  },
+  {
     "japanese": "生活",
     "hiragana": "せいかつ",
     "romaji": "seikatsu",
-    "english": "daily life"
+    "english": "living"
   },
   {
     "japanese": "活動",
@@ -2054,14 +1622,8 @@ const n4Jukugo = [
   {
     "japanese": "活発な",
     "hiragana": "かっぱつな",
-    "romaji": "kappatsu na",
-    "english": "active, energetic"
-  },
-  {
-    "japanese": "回す",
-    "hiragana": "まわす",
-    "romaji": "mawasu",
-    "english": "to turn"
+    "romaji": "kappatsuna",
+    "english": "active"
   },
   {
     "japanese": "一回",
@@ -2073,7 +1635,7 @@ const n4Jukugo = [
     "japanese": "前回",
     "hiragana": "ぜんかい",
     "romaji": "zenkai",
-    "english": "last time"
+    "english": "the last time"
   },
   {
     "japanese": "回転ずし",
@@ -2106,12 +1668,6 @@ const n4Jukugo = [
     "english": "owner"
   },
   {
-    "japanese": "色",
-    "hiragana": "いろ",
-    "romaji": "iro",
-    "english": "color"
-  },
-  {
     "japanese": "茶色",
     "hiragana": "ちゃいろ",
     "romaji": "chairo",
@@ -2130,12 +1686,6 @@ const n4Jukugo = [
     "english": "scenery"
   },
   {
-    "japanese": "形",
-    "hiragana": "かたち",
-    "romaji": "katachi",
-    "english": "shape"
-  },
-  {
     "japanese": "人形",
     "hiragana": "にんぎょう",
     "romaji": "ningyou",
@@ -2151,7 +1701,7 @@ const n4Jukugo = [
     "japanese": "図形",
     "hiragana": "ずけい",
     "romaji": "zukei",
-    "english": "figure, diagram"
+    "english": "figure"
   },
   {
     "japanese": "品物",
@@ -2196,12 +1746,6 @@ const n4Jukugo = [
     "english": "democracy"
   },
   {
-    "japanese": "服",
-    "hiragana": "ふく",
-    "romaji": "fuku",
-    "english": "clothes"
-  },
-  {
     "japanese": "和服",
     "hiragana": "わふく",
     "romaji": "wafuku",
@@ -2212,12 +1756,6 @@ const n4Jukugo = [
     "hiragana": "せいふく",
     "romaji": "seifuku",
     "english": "uniform"
-  },
-  {
-    "japanese": "犬",
-    "hiragana": "いぬ",
-    "romaji": "inu",
-    "english": "dog"
   },
   {
     "japanese": "子犬",
@@ -2232,15 +1770,9 @@ const n4Jukugo = [
     "english": "Japanese dog"
   },
   {
-    "japanese": "同じ",
-    "hiragana": "おなじ",
-    "romaji": "onaji",
-    "english": "same"
-  },
-  {
     "japanese": "同時に",
     "hiragana": "どうじに",
-    "romaji": "douji ni",
+    "romaji": "doujini",
     "english": "at the same time"
   },
   {
@@ -2250,16 +1782,16 @@ const n4Jukugo = [
     "english": "classmate"
   },
   {
-    "japanese": "米",
-    "hiragana": "こめ",
-    "romaji": "kome",
-    "english": "rice"
+    "japanese": "料理",
+    "hiragana": "りょうり",
+    "romaji": "ryouri",
+    "english": "cooking"
   },
   {
     "japanese": "米国",
     "hiragana": "べいこく",
     "romaji": "beikoku",
-    "english": "U.S.A."
+    "english": "U.S.A"
   },
   {
     "japanese": "白米",
@@ -2283,13 +1815,7 @@ const n4Jukugo = [
     "japanese": "材料",
     "hiragana": "ざいりょう",
     "romaji": "zairyou",
-    "english": "materials, ingredients"
-  },
-  {
-    "japanese": "料理",
-    "hiragana": "りょうり",
-    "romaji": "ryouri",
-    "english": "cooking"
+    "english": "materials"
   },
   {
     "japanese": "地理",
@@ -2300,7 +1826,7 @@ const n4Jukugo = [
   {
     "japanese": "無理な",
     "hiragana": "むりな",
-    "romaji": "muri na",
+    "romaji": "murina",
     "english": "impossible"
   },
   {
@@ -2308,12 +1834,6 @@ const n4Jukugo = [
     "hiragana": "りゆう",
     "romaji": "riyuu",
     "english": "reason"
-  },
-  {
-    "japanese": "肉",
-    "hiragana": "にく",
-    "romaji": "niku",
-    "english": "meat"
   },
   {
     "japanese": "牛肉",
@@ -2334,12 +1854,6 @@ const n4Jukugo = [
     "english": "muscle"
   },
   {
-    "japanese": "鳥",
-    "hiragana": "とり",
-    "romaji": "tori",
-    "english": "bird"
-  },
-  {
     "japanese": "小鳥",
     "hiragana": "ことり",
     "romaji": "kotori",
@@ -2355,7 +1869,7 @@ const n4Jukugo = [
     "japanese": "野原",
     "hiragana": "のはら",
     "romaji": "nohara",
-    "english": "field"
+    "english": "fields"
   },
   {
     "japanese": "野鳥",
@@ -2366,8 +1880,8 @@ const n4Jukugo = [
   {
     "japanese": "分野",
     "hiragana": "ぶんや",
-    "romaji": "bunya",
-    "english": "genre, field"
+    "romaji": "bun'ya",
+    "english": "genre, area"
   },
   {
     "japanese": "野菜",
@@ -2424,22 +1938,10 @@ const n4Jukugo = [
     "english": "lunch"
   },
   {
-    "japanese": "味",
-    "hiragana": "あじ",
-    "romaji": "aji",
-    "english": "taste"
-  },
-  {
     "japanese": "意味",
     "hiragana": "いみ",
     "romaji": "imi",
     "english": "meaning"
-  },
-  {
-    "japanese": "趣味",
-    "hiragana": "しゅみ",
-    "romaji": "shumi",
-    "english": "hobby"
   },
   {
     "japanese": "興味",
@@ -2448,34 +1950,28 @@ const n4Jukugo = [
     "english": "interest"
   },
   {
-    "japanese": "代わる",
-    "hiragana": "かわる",
-    "romaji": "kawaru",
-    "english": "to take somebody's place"
+    "japanese": "鳥肉",
+    "hiragana": "とりにく",
+    "romaji": "toriniku",
+    "english": "chicken meat"
   },
   {
     "japanese": "代わりに",
     "hiragana": "かわりに",
-    "romaji": "kawari ni",
+    "romaji": "kawarini",
     "english": "instead"
   },
   {
     "japanese": "時代",
     "hiragana": "じだい",
     "romaji": "jidai",
-    "english": "age, era"
+    "english": "age"
   },
   {
     "japanese": "ガス代",
     "hiragana": "ガスだい",
-    "romaji": "gasu dai",
+    "romaji": "gasudai",
     "english": "gas charge"
-  },
-  {
-    "japanese": "使う",
-    "hiragana": "つかう",
-    "romaji": "tsukau",
-    "english": "to use"
   },
   {
     "japanese": "大使館",
@@ -2487,13 +1983,7 @@ const n4Jukugo = [
     "japanese": "使用中",
     "hiragana": "しようちゅう",
     "romaji": "shiyouchuu",
-    "english": "be engaged / in use"
-  },
-  {
-    "japanese": "作る",
-    "hiragana": "つくる",
-    "romaji": "tsukuru",
-    "english": "to make"
+    "english": "be engaged on something"
   },
   {
     "japanese": "作文",
@@ -2511,7 +2001,13 @@ const n4Jukugo = [
     "japanese": "作業",
     "hiragana": "さぎょう",
     "romaji": "sagyou",
-    "english": "operation, work"
+    "english": "operation"
+  },
+  {
+    "japanese": "変化する",
+    "hiragana": "へんかする",
+    "romaji": "henkasuru",
+    "english": "to change"
   },
   {
     "japanese": "文化",
@@ -2532,16 +2028,10 @@ const n4Jukugo = [
     "english": "making into a movie"
   },
   {
-    "japanese": "信じる",
-    "hiragana": "しんじる",
-    "romaji": "shinjiru",
-    "english": "to believe"
-  },
-  {
     "japanese": "信号",
     "hiragana": "しんごう",
     "romaji": "shingou",
-    "english": "traffic signal"
+    "english": "signal"
   },
   {
     "japanese": "自信",
@@ -2553,31 +2043,13 @@ const n4Jukugo = [
     "japanese": "通信",
     "hiragana": "つうしん",
     "romaji": "tsuushin",
-    "english": "correspondence, telecommunication"
-  },
-  {
-    "japanese": "進む",
-    "hiragana": "すすむ",
-    "romaji": "susumu",
-    "english": "to proceed"
-  },
-  {
-    "japanese": "進歩",
-    "hiragana": "しんぽ",
-    "romaji": "shinpo",
-    "english": "progress"
+    "english": "correspondence"
   },
   {
     "japanese": "先進国",
     "hiragana": "せんしんこく",
     "romaji": "senshinkoku",
     "english": "advanced nation"
-  },
-  {
-    "japanese": "送る",
-    "hiragana": "おくる",
-    "romaji": "okuru",
-    "english": "to send"
   },
   {
     "japanese": "送金",
@@ -2595,37 +2067,25 @@ const n4Jukugo = [
     "japanese": "送信",
     "hiragana": "そうしん",
     "romaji": "soushin",
-    "english": "send (email)"
-  },
-  {
-    "japanese": "返す",
-    "hiragana": "かえす",
-    "romaji": "kaesu",
-    "english": "to return"
+    "english": "send (e-mail)"
   },
   {
     "japanese": "返事",
     "hiragana": "へんじ",
     "romaji": "henji",
-    "english": "answer, reply"
+    "english": "answer"
   },
   {
     "japanese": "返信",
     "hiragana": "へんしん",
     "romaji": "henshin",
-    "english": "reply (email)"
+    "english": "reply (e-mail)"
   },
   {
     "japanese": "くり返す",
     "hiragana": "くりかえす",
     "romaji": "kurikaesu",
     "english": "to repeat"
-  },
-  {
-    "japanese": "洗う",
-    "hiragana": "あらう",
-    "romaji": "arau",
-    "english": "to wash"
   },
   {
     "japanese": "手洗い",
@@ -2637,24 +2097,24 @@ const n4Jukugo = [
     "japanese": "お手洗い",
     "hiragana": "おてあらい",
     "romaji": "otearai",
-    "english": "restroom"
+    "english": "rest room"
   },
   {
-    "japanese": "洗濯",
+    "japanese": "洗たく",
     "hiragana": "せんたく",
     "romaji": "sentaku",
-    "english": "washing, laundry"
+    "english": "washing"
   },
   {
     "japanese": "注意する",
     "hiragana": "ちゅういする",
-    "romaji": "chuui suru",
+    "romaji": "chuuisuru",
     "english": "to pay attention"
   },
   {
     "japanese": "注文する",
     "hiragana": "ちゅうもんする",
-    "romaji": "chuumon suru",
+    "romaji": "chuumonsuru",
     "english": "to order"
   },
   {
@@ -2664,10 +2124,34 @@ const n4Jukugo = [
     "english": "injection"
   },
   {
+    "japanese": "図書館",
+    "hiragana": "としょかん",
+    "romaji": "toshokan",
+    "english": "library"
+  },
+  {
+    "japanese": "教室",
+    "hiragana": "きょうしつ",
+    "romaji": "kyoushitsu",
+    "english": "classroom"
+  },
+  {
+    "japanese": "1号館",
+    "hiragana": "いちごうかん",
+    "romaji": "ichigoukan",
+    "english": "building No.1"
+  },
+  {
     "japanese": "工場",
     "hiragana": "こうじょう",
     "romaji": "koujou",
     "english": "factory"
+  },
+  {
+    "japanese": "食堂",
+    "hiragana": "しょくどう",
+    "romaji": "shokudou",
+    "english": "dining room"
   },
   {
     "japanese": "運動場",
@@ -2676,34 +2160,16 @@ const n4Jukugo = [
     "english": "playground"
   },
   {
-    "japanese": "建てる",
-    "hiragana": "たてる",
-    "romaji": "tateru",
-    "english": "to build"
-  },
-  {
     "japanese": "建物",
     "hiragana": "たてもの",
     "romaji": "tatemono",
     "english": "building"
   },
   {
-    "japanese": "建設",
-    "hiragana": "けんせつ",
-    "romaji": "kensetsu",
-    "english": "construction"
-  },
-  {
     "japanese": "建築",
     "hiragana": "けんちく",
     "romaji": "kenchiku",
-    "english": "architecture"
-  },
-  {
-    "japanese": "物",
-    "hiragana": "もの",
-    "romaji": "mono",
-    "english": "thing"
+    "english": "construction"
   },
   {
     "japanese": "買い物",
@@ -2726,7 +2192,7 @@ const n4Jukugo = [
   {
     "japanese": "入院する",
     "hiragana": "にゅういんする",
-    "romaji": "nyuuin suru",
+    "romaji": "nyuuinsuru",
     "english": "to be hospitalized"
   },
   {
@@ -2739,25 +2205,13 @@ const n4Jukugo = [
     "japanese": "美術館",
     "hiragana": "びじゅつかん",
     "romaji": "bijutsukan",
-    "english": "art museum"
-  },
-  {
-    "japanese": "食堂",
-    "hiragana": "しょくどう",
-    "romaji": "shokudou",
-    "english": "dining room, cafeteria"
+    "english": "art musium"
   },
   {
     "japanese": "講堂",
     "hiragana": "こうどう",
     "romaji": "koudou",
     "english": "auditorium"
-  },
-  {
-    "japanese": "教室",
-    "hiragana": "きょうしつ",
-    "romaji": "kyoushitsu",
-    "english": "classroom"
   },
   {
     "japanese": "地下室",
@@ -2781,25 +2235,13 @@ const n4Jukugo = [
     "japanese": "工事",
     "hiragana": "こうじ",
     "romaji": "kouji",
-    "english": "construction work"
+    "english": "construction"
   },
   {
     "japanese": "工作",
     "hiragana": "こうさく",
     "romaji": "kousaku",
     "english": "handicraft"
-  },
-  {
-    "japanese": "図",
-    "hiragana": "ず",
-    "romaji": "zu",
-    "english": "figure"
-  },
-  {
-    "japanese": "図書館",
-    "hiragana": "としょかん",
-    "romaji": "toshokan",
-    "english": "library"
   },
   {
     "japanese": "合図",
@@ -2810,14 +2252,14 @@ const n4Jukugo = [
   {
     "japanese": "電話番号",
     "hiragana": "でんわばんごう",
-    "romaji": "denwa bangou",
+    "romaji": "denwabangou",
     "english": "telephone number"
   },
   {
-    "japanese": "３号室",
+    "japanese": "3号室",
     "hiragana": "さんごうしつ",
-    "romaji": "san-goushitsu",
-    "english": "Room No. 3"
+    "romaji": "sangoushitsu",
+    "english": "room No.3"
   },
   {
     "japanese": "号令",
@@ -2829,13 +2271,13 @@ const n4Jukugo = [
     "japanese": "交通",
     "hiragana": "こうつう",
     "romaji": "koutsuu",
-    "english": "traffic, transportation"
+    "english": "traffic"
   },
   {
     "japanese": "交差点",
     "hiragana": "こうさてん",
     "romaji": "kousaten",
-    "english": "intersection"
+    "english": "crossing"
   },
   {
     "japanese": "交番",
@@ -2847,25 +2289,13 @@ const n4Jukugo = [
     "japanese": "交代",
     "hiragana": "こうたい",
     "romaji": "koutai",
-    "english": "change, shift"
-  },
-  {
-    "japanese": "通る",
-    "hiragana": "とおる",
-    "romaji": "tooru",
-    "english": "to go through"
-  },
-  {
-    "japanese": "通う",
-    "hiragana": "かよう",
-    "romaji": "kayou",
-    "english": "to commute"
+    "english": "revolvement"
   },
   {
     "japanese": "通学",
     "hiragana": "つうがく",
     "romaji": "tsuugaku",
-    "english": "commuting to school"
+    "english": "commute to school"
   },
   {
     "japanese": "大通り",
@@ -2874,22 +2304,16 @@ const n4Jukugo = [
     "english": "main street"
   },
   {
-    "japanese": "動く",
-    "hiragana": "うごく",
-    "romaji": "ugoku",
-    "english": "to move"
-  },
-  {
     "japanese": "運動",
     "hiragana": "うんどう",
     "romaji": "undou",
     "english": "exercise"
   },
   {
-    "japanese": "乗る",
-    "hiragana": "のる",
-    "romaji": "noru",
-    "english": "to get on"
+    "japanese": "自動車",
+    "hiragana": "じどうしゃ",
+    "romaji": "jidousha",
+    "english": "car"
   },
   {
     "japanese": "タクシー乗り場",
@@ -2904,22 +2328,10 @@ const n4Jukugo = [
     "english": "ticket to ride"
   },
   {
-    "japanese": "降りる",
-    "hiragana": "おりる",
-    "romaji": "oriru",
-    "english": "to get off"
-  },
-  {
-    "japanese": "雨が降る",
-    "hiragana": "あめがふる",
-    "romaji": "ame ga furu",
-    "english": "to rain"
-  },
-  {
     "japanese": "乗り降り",
     "hiragana": "のりおり",
     "romaji": "noriori",
-    "english": "getting on and off"
+    "english": "get on and get off"
   },
   {
     "japanese": "降雨量",
@@ -2928,15 +2340,9 @@ const n4Jukugo = [
     "english": "rainfall"
   },
   {
-    "japanese": "運転",
-    "hiragana": "うんてん",
-    "romaji": "unten",
-    "english": "to drive"
-  },
-  {
     "japanese": "運がいい",
     "hiragana": "うんがいい",
-    "romaji": "un ga ii",
+    "romaji": "ungaii",
     "english": "lucky"
   },
   {
@@ -2948,7 +2354,7 @@ const n4Jukugo = [
   {
     "japanese": "運転する",
     "hiragana": "うんてんする",
-    "romaji": "unten suru",
+    "romaji": "untensuru",
     "english": "to drive"
   },
   {
@@ -2961,7 +2367,7 @@ const n4Jukugo = [
     "japanese": "回転",
     "hiragana": "かいてん",
     "romaji": "kaiten",
-    "english": "rotation"
+    "english": "rolling"
   },
   {
     "japanese": "転勤",
@@ -2970,16 +2376,10 @@ const n4Jukugo = [
     "english": "job transfer"
   },
   {
-    "japanese": "帰る",
-    "hiragana": "かえる",
-    "romaji": "kaeru",
-    "english": "to return home"
-  },
-  {
     "japanese": "帰国する",
     "hiragana": "きこくする",
-    "romaji": "kikoku suru",
-    "english": "to return to one's country"
+    "romaji": "kikokusuru",
+    "english": "to return one's country"
   },
   {
     "japanese": "お帰りなさい",
@@ -2990,8 +2390,8 @@ const n4Jukugo = [
   {
     "japanese": "出発する",
     "hiragana": "しゅっぱつする",
-    "romaji": "shuppatsu suru",
-    "english": "to depart"
+    "romaji": "shuppatsusuru",
+    "english": "to leave"
   },
   {
     "japanese": "発見",
@@ -3003,37 +2403,25 @@ const n4Jukugo = [
     "japanese": "発車",
     "hiragana": "はっしゃ",
     "romaji": "hassha",
-    "english": "departure (of a vehicle)"
-  },
-  {
-    "japanese": "着る",
-    "hiragana": "きる",
-    "romaji": "kiru",
-    "english": "to wear"
-  },
-  {
-    "japanese": "着く",
-    "hiragana": "つく",
-    "romaji": "tsuku",
-    "english": "to arrive"
+    "english": "departure"
   },
   {
     "japanese": "着物",
     "hiragana": "きもの",
     "romaji": "kimono",
-    "english": "kimono"
+    "english": "clothes, kimono"
   },
   {
     "japanese": "着信",
     "hiragana": "ちゃくしん",
     "romaji": "chakushin",
-    "english": "incoming e-mail / incoming message"
+    "english": "incoming e-mail"
   },
   {
-    "japanese": "漢字",
-    "hiragana": "かんじ",
-    "romaji": "kanji",
-    "english": "Chinese character"
+    "japanese": "時間割",
+    "hiragana": "じかんわり",
+    "romaji": "jikanwari",
+    "english": "timetable"
   },
   {
     "japanese": "漢方薬",
@@ -3042,28 +2430,10 @@ const n4Jukugo = [
     "english": "Chinese herbal medicine"
   },
   {
-    "japanese": "字",
-    "hiragana": "じ",
-    "romaji": "ji",
-    "english": "letter, character"
-  },
-  {
     "japanese": "活字",
     "hiragana": "かつじ",
     "romaji": "katsuji",
-    "english": "printed type"
-  },
-  {
-    "japanese": "習字",
-    "hiragana": "しゅうじ",
-    "romaji": "shuuji",
-    "english": "calligraphy"
-  },
-  {
-    "japanese": "文",
-    "hiragana": "ぶん",
-    "romaji": "bun",
-    "english": "sentence"
+    "english": "type"
   },
   {
     "japanese": "文学",
@@ -3075,25 +2445,13 @@ const n4Jukugo = [
     "japanese": "文字",
     "hiragana": "もじ",
     "romaji": "moji",
-    "english": "character, letter"
-  },
-  {
-    "japanese": "教える",
-    "hiragana": "おしえる",
-    "romaji": "oshieru",
-    "english": "to teach"
+    "english": "character"
   },
   {
     "japanese": "教会",
     "hiragana": "きょうかい",
     "romaji": "kyoukai",
     "english": "church"
-  },
-  {
-    "japanese": "習う",
-    "hiragana": "ならう",
-    "romaji": "narau",
-    "english": "to learn"
   },
   {
     "japanese": "練習",
@@ -3104,38 +2462,32 @@ const n4Jukugo = [
   {
     "japanese": "復習する",
     "hiragana": "ふくしゅうする",
-    "romaji": "fukushuu suru",
+    "romaji": "fukushuusuru",
     "english": "to review"
   },
   {
     "japanese": "習慣",
     "hiragana": "しゅうかん",
     "romaji": "shuukan",
-    "english": "custom, habit"
+    "english": "custom"
   },
   {
     "japanese": "英語",
     "hiragana": "えいご",
     "romaji": "eigo",
-    "english": "English language"
+    "english": "English"
   },
   {
     "japanese": "英国",
     "hiragana": "えいこく",
     "romaji": "eikoku",
-    "english": "United Kingdom"
+    "english": "England"
   },
   {
     "japanese": "英雄",
     "hiragana": "えいゆう",
     "romaji": "eiyuu",
     "english": "hero"
-  },
-  {
-    "japanese": "考える",
-    "hiragana": "かんがえる",
-    "romaji": "kangaeru",
-    "english": "to think"
   },
   {
     "japanese": "考古学",
@@ -3152,8 +2504,8 @@ const n4Jukugo = [
   {
     "japanese": "研究する",
     "hiragana": "けんきゅうする",
-    "romaji": "kenkyuu suru",
-    "english": "to do research"
+    "romaji": "kenkyuusuru",
+    "english": "do research"
   },
   {
     "japanese": "研究者",
@@ -3168,7 +2520,7 @@ const n4Jukugo = [
     "english": "laboratory"
   },
   {
-    "japanese": "問",
+    "japanese": "問い",
     "hiragana": "とい",
     "romaji": "toi",
     "english": "question"
@@ -3177,12 +2529,12 @@ const n4Jukugo = [
     "japanese": "問題",
     "hiragana": "もんだい",
     "romaji": "mondai",
-    "english": "problem, question"
+    "english": "question, problem"
   },
   {
     "japanese": "質問する",
     "hiragana": "しつもんする",
-    "romaji": "shitsumon suru",
+    "romaji": "shitsumonsuru",
     "english": "to ask a question"
   },
   {
@@ -3207,7 +2559,7 @@ const n4Jukugo = [
     "japanese": "試合",
     "hiragana": "しあい",
     "romaji": "shiai",
-    "english": "match, game"
+    "english": "game"
   },
   {
     "japanese": "試験",
@@ -3219,13 +2571,7 @@ const n4Jukugo = [
     "japanese": "入試",
     "hiragana": "にゅうし",
     "romaji": "nyuushi",
-    "english": "entrance examination"
-  },
-  {
-    "japanese": "試す",
-    "hiragana": "ためす",
-    "romaji": "tamesu",
-    "english": "to try"
+    "english": "entrance exam"
   },
   {
     "japanese": "実験",
@@ -3242,7 +2588,7 @@ const n4Jukugo = [
   {
     "japanese": "受験する",
     "hiragana": "じゅけんする",
-    "romaji": "juken suru",
+    "romaji": "jukensuru",
     "english": "to take an examination"
   },
   {
@@ -3266,14 +2612,8 @@ const n4Jukugo = [
   {
     "japanese": "都合がいい",
     "hiragana": "つごうがいい",
-    "romaji": "tsugou ga ii",
+    "romaji": "tsugougaii",
     "english": "convenient"
-  },
-  {
-    "japanese": "答える",
-    "hiragana": "こたえる",
-    "romaji": "kotaeru",
-    "english": "to answer"
   },
   {
     "japanese": "答え",
@@ -3285,7 +2625,7 @@ const n4Jukugo = [
     "japanese": "解答",
     "hiragana": "かいとう",
     "romaji": "kaitou",
-    "english": "answer, solution"
+    "english": "answer"
   },
   {
     "japanese": "子ども用",
@@ -3296,14 +2636,8 @@ const n4Jukugo = [
   {
     "japanese": "使用禁止",
     "hiragana": "しようきんし",
-    "romaji": "shiyou kinshi",
-    "english": "do not use"
-  },
-  {
-    "japanese": "紙",
-    "hiragana": "かみ",
-    "romaji": "kami",
-    "english": "paper"
+    "romaji": "shiyoukinshi",
+    "english": "Do not use"
   },
   {
     "japanese": "手紙",
@@ -3315,18 +2649,18 @@ const n4Jukugo = [
     "japanese": "コピー用紙",
     "hiragana": "コピーようし",
     "romaji": "kopii youshi",
-    "english": "copy paper"
+    "english": "photocopying paper"
   },
   {
     "japanese": "新聞紙",
     "hiragana": "しんぶんし",
     "romaji": "shinbunshi",
-    "english": "newspaper"
+    "english": "a piece of newspaper"
   },
   {
     "japanese": "用意する",
     "hiragana": "よういする",
-    "romaji": "youi suru",
+    "romaji": "youisuru",
     "english": "to prepare"
   },
   {
@@ -3336,16 +2670,10 @@ const n4Jukugo = [
     "english": "opinion"
   },
   {
-    "japanese": "引く",
-    "hiragana": "ひく",
-    "romaji": "hiku",
-    "english": "to pull"
-  },
-  {
     "japanese": "引き出し",
     "hiragana": "ひきだし",
     "romaji": "hikidashi",
-    "english": "drawer / withdrawal"
+    "english": "withdraw money"
   },
   {
     "japanese": "引力",
@@ -3354,39 +2682,15 @@ const n4Jukugo = [
     "english": "gravity"
   },
   {
-    "japanese": "開ける",
-    "hiragana": "あける",
-    "romaji": "akeru",
-    "english": "to open"
-  },
-  {
-    "japanese": "開く",
-    "hiragana": "ひらく",
-    "romaji": "hiraku",
-    "english": "to open"
-  },
-  {
     "japanese": "開店",
     "hiragana": "かいてん",
     "romaji": "kaiten",
-    "english": "opening of a shop"
-  },
-  {
-    "japanese": "閉める",
-    "hiragana": "しめる",
-    "romaji": "shimeru",
-    "english": "to close"
-  },
-  {
-    "japanese": "閉じる",
-    "hiragana": "とじる",
-    "romaji": "tojiru",
-    "english": "to close"
+    "english": "opening of shop"
   },
   {
     "japanese": "閉館する",
     "hiragana": "へいかんする",
-    "romaji": "heikan suru",
+    "romaji": "heikansuru",
     "english": "to close facilities"
   },
   {
@@ -3414,12 +2718,6 @@ const n4Jukugo = [
     "english": "erasing"
   },
   {
-    "japanese": "死ぬ",
-    "hiragana": "しぬ",
-    "romaji": "shinu",
-    "english": "to die"
-  },
-  {
     "japanese": "死者",
     "hiragana": "ししゃ",
     "romaji": "shisha",
@@ -3435,19 +2733,7 @@ const n4Jukugo = [
     "japanese": "病死",
     "hiragana": "びょうし",
     "romaji": "byoushi",
-    "english": "death from disease"
-  },
-  {
-    "japanese": "集める",
-    "hiragana": "あつめる",
-    "romaji": "atsumeru",
-    "english": "to collect"
-  },
-  {
-    "japanese": "集まる",
-    "hiragana": "あつまる",
-    "romaji": "atsumaru",
-    "english": "to gather"
+    "english": "die of disease"
   },
   {
     "japanese": "文集",
@@ -3458,14 +2744,8 @@ const n4Jukugo = [
   {
     "japanese": "集合する",
     "hiragana": "しゅうごうする",
-    "romaji": "shuugou suru",
+    "romaji": "shuugousuru",
     "english": "to get together"
-  },
-  {
-    "japanese": "知る",
-    "hiragana": "しる",
-    "romaji": "shiru",
-    "english": "to know"
   },
   {
     "japanese": "知り合い",
@@ -3486,22 +2766,16 @@ const n4Jukugo = [
     "english": "knowledge"
   },
   {
-    "japanese": "売る",
-    "hiragana": "うる",
-    "romaji": "uru",
-    "english": "to sell"
-  },
-  {
     "japanese": "売店",
     "hiragana": "ばいてん",
     "romaji": "baiten",
-    "english": "stand, kiosk"
+    "english": "stand"
   },
   {
     "japanese": "売り場",
     "hiragana": "うりば",
     "romaji": "uriba",
-    "english": "sales floor"
+    "english": "counter"
   },
   {
     "japanese": "自動販売機",
@@ -3510,22 +2784,10 @@ const n4Jukugo = [
     "english": "vending machine"
   },
   {
-    "japanese": "説明する",
-    "hiragana": "せつめいする",
-    "romaji": "setsumei suru",
-    "english": "to explain"
-  },
-  {
     "japanese": "小説",
     "hiragana": "しょうせつ",
     "romaji": "shousetsu",
     "english": "novel"
-  },
-  {
-    "japanese": "思う",
-    "hiragana": "おもう",
-    "romaji": "omou",
-    "english": "to think"
   },
   {
     "japanese": "思い出す",
@@ -3543,8 +2805,9 @@ const n4Jukugo = [
     "japanese": "思想",
     "hiragana": "しそう",
     "romaji": "shisou",
-    "english": "thought, idea"
+    "english": "thought"
   }
+
 ];
 
 export default n4Jukugo;

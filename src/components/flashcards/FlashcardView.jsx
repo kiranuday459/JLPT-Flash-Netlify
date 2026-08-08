@@ -23,7 +23,7 @@ export default function FlashcardView({
   onOpenSearch,
   onOpenCustomPractice,
 }) {
-  const [applyKanji, setApplyKanji] = useState(true);
+  const [applyKanji, setApplyKanji] = useState(false);
   const [showSettings, setShowSettings] = useState(false);
   const settingsRef = useRef(null);
 
@@ -74,9 +74,13 @@ export default function FlashcardView({
 
   const renderJapaneseView = (item) => {
     const displayText = (applyKanji && item.kanji) ? item.kanji : item.japanese;
+    const isJukugoCard = studyType === "jukugo" || item?.isJukugo;
+    const textSizeClass = isJukugoCard
+      ? (displayText && displayText.length > 3 ? "text-5xl md:text-6xl" : "text-6xl md:text-7xl")
+      : "text-4xl md:text-5xl";
     return (
       <div className="flex flex-col items-center justify-center">
-        <div className="font-heading font-bold text-gray-900 text-center text-4xl md:text-5xl leading-tight mb-2">
+        <div className={`font-heading font-bold text-gray-900 text-center leading-tight mb-2 ${textSizeClass}`}>
           {displayText}
         </div>
       </div>
@@ -147,7 +151,7 @@ export default function FlashcardView({
 
               {/* 1. JP / EN Mode */}
               <div className="flex items-center justify-between px-1 py-0.5">
-                <span className="text-xs font-semibold text-white/90">Language</span>
+                <span className="text-xs font-semibold text-white/90">EN-JP</span>
                 <button
                   onClick={() => setMode(mode === 'japanese' ? 'english' : 'japanese')}
                   className={`relative w-8 h-4 rounded-full shadow-inner transition-colors duration-300 focus:outline-none cursor-pointer p-0.5 ${
@@ -258,15 +262,13 @@ export default function FlashcardView({
                 )
               ) : (
                 <div className="font-heading font-bold text-gray-900 text-center leading-tight mb-4 text-4xl md:text-5xl">
-                  {current.english}
+                  {studyType === "jukugo" || current.isJukugo
+                    ? current.hiragana || current.english
+                    : current.english}
                 </div>
               )}
 
-              {mode === "japanese" && studyType !== "kanji" && !applyKanji && current.romaji && (
-                <div className="font-body text-base text-gray-700/80 mt-1">
-                  {current.romaji}
-                </div>
-              )}
+              {/* Remove romaji below japanese on front */}
               <div className="mt-4 text-xs text-gray-600/70 font-body">
                 Tap to flip ✨
               </div>
@@ -377,9 +379,11 @@ export default function FlashcardView({
                 {mode === "japanese" ? (
                   <div className="flex flex-col items-center justify-center">
                     <div className="font-heading text-4xl md:text-5xl font-bold text-gray-900 text-center leading-tight">
-                      {current.english}
+                      {studyType === "jukugo" || current.isJukugo
+                        ? current.hiragana || current.english
+                        : current.english}
                     </div>
-                    {current.romaji && (
+                    {studyType !== "vocab" && current.studyType !== "vocab" && studyType !== "jukugo" && !current.isJukugo && current.romaji && (
                       <div className="font-body text-xs md:text-sm font-semibold text-gray-700/80 mt-4 tracking-wide">
                         {current.romaji}
                       </div>
@@ -388,7 +392,7 @@ export default function FlashcardView({
                 ) : (
                   <div className="flex flex-col items-center justify-center">
                     {renderJapaneseView(current)}
-                    {current.romaji && (
+                    {studyType !== "vocab" && current.studyType !== "vocab" && studyType !== "jukugo" && !current.isJukugo && current.romaji && (
                       <div className="font-body text-xs md:text-sm font-semibold text-gray-700/80 mt-4 tracking-wide">
                         {current.romaji}
                       </div>

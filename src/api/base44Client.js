@@ -26,12 +26,24 @@ if (typeof window !== "undefined") {
   };
 }
 
-//Create a client with authentication required
-export const base44 = createClient({
-  appId,
-  token,
-  functionsVersion,
-  serverUrl: "",
-  requiresAuth: false,
-  appBaseUrl,
-});
+const isValidAppId = appId && appId !== "null" && appId !== "undefined";
+
+// Create a client if valid appId exists, otherwise use a safe mock object to avoid 404 network calls
+export const base44 = isValidAppId
+  ? createClient({
+      appId,
+      token,
+      functionsVersion,
+      serverUrl: "",
+      requiresAuth: false,
+      appBaseUrl,
+    })
+  : {
+      auth: {
+        me: async () => null,
+        logout: () => {},
+        redirectToLogin: () => {},
+      },
+      entities: {},
+      functions: {},
+    };

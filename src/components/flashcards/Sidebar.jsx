@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import {
   Library,
   Menu,
@@ -10,17 +10,18 @@ import {
 import { motion, AnimatePresence } from "framer-motion";
 
 function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle }) {
-  const containerRef = React.useRef(null);
+  const containerRef = useRef(null);
 
-  React.useEffect(() => {
+  useEffect(() => {
+    if (!isOpen) return;
     function handleClickOutside(event) {
       if (containerRef.current && !containerRef.current.contains(event.target)) {
         onToggle(false);
       }
     }
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, [onToggle]);
+    document.addEventListener("pointerdown", handleClickOutside);
+    return () => document.removeEventListener("pointerdown", handleClickOutside);
+  }, [isOpen, onToggle]);
 
   const selectedOption = options.find((opt) => opt.value === value);
   const displayLabel = selectedOption ? selectedOption.label : "--None--";
@@ -47,11 +48,23 @@ function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle 
     ? "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(16,185,129,0.2)] border-emerald-400/30"
     : "shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(38,204,255,0.15)] border-cyan-400/20";
 
+  const handleSelectOption = (optValue, e) => {
+    if (e) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    onChange(optValue);
+    onToggle(false);
+  };
+
   return (
     <div className="relative w-full" ref={containerRef}>
       <button
         type="button"
-        onClick={() => onToggle(!isOpen)}
+        onClick={(e) => {
+          e.stopPropagation();
+          onToggle(!isOpen);
+        }}
         className={`w-full bg-white/[0.05] border text-white/90 py-2.5 px-4 rounded-xl text-sm font-semibold cursor-pointer focus:outline-none transition-all duration-300 backdrop-blur-xl flex justify-center items-center text-center ${glowShadow}`}
       >
         <span className="truncate">{displayLabel}</span>
@@ -63,8 +76,8 @@ function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle 
             initial={{ opacity: 0, y: -8, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.96 }}
-            transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className={`absolute top-[calc(100%+8px)] left-0 right-0 bg-gradient-to-br from-[#1b3d68]/90 via-[#13446b]/85 to-[#0b213b]/95 backdrop-blur-2xl border border-cyan-400/20 border-t-white/30 rounded-2xl overflow-y-auto max-h-80 scrollbar-hide z-50 shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(38,204,255,0.15)] ${neonGlowContainer}`}
+            transition={{ duration: 0.12, ease: "easeOut" }}
+            className={`absolute top-[calc(100%+8px)] left-0 right-0 bg-gradient-to-br from-[#1b3d68]/95 via-[#13446b]/90 to-[#0b213b]/95 backdrop-blur-2xl border border-cyan-400/20 border-t-white/30 rounded-2xl overflow-y-auto max-h-80 scrollbar-hide z-50 shadow-[0_20px_50px_rgba(0,0,0,0.65),_0_0_25px_rgba(38,204,255,0.15)] ${neonGlowContainer}`}
           >
             <div className="py-1 px-1">
               {options.map((opt) => {
@@ -76,11 +89,9 @@ function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle 
                 return (
                   <div
                     key={opt.value}
-                    onClick={() => {
-                      onChange({ target: { value: opt.value } });
-                      onToggle(false);
-                    }}
-                    className={`w-full py-2.5 px-3 text-center text-sm cursor-pointer transition-all duration-200 mb-1 last:mb-0 ${optionActiveStyle}`}
+                    onPointerDown={(e) => handleSelectOption(opt.value, e)}
+                    onClick={(e) => handleSelectOption(opt.value, e)}
+                    className={`w-full py-2.5 px-3 text-center text-sm cursor-pointer transition-all duration-150 mb-1 last:mb-0 ${optionActiveStyle}`}
                   >
                     {opt.label}
                   </div>
@@ -96,15 +107,15 @@ function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle 
 
 export default function Sidebar({
   activeDeck,
-  setActiveDeck,
+  onSelectDeck,
   lessonOptions,
   selectedLesson,
-  setSelectedLesson,
+  onSelectVocabLesson,
   kanjiLessons,
   selectedKanjiLesson,
-  setSelectedKanjiLesson,
+  onSelectKanjiLesson,
   selectedJukugo,
-  setSelectedJukugo,
+  onSelectJukugo,
   onPracticeAll,
   onOpenSearch,
   onOpenCustomPractice,
@@ -115,7 +126,6 @@ export default function Sidebar({
 
   const sidebarContent = (
     <>
-      {/* Mobile close */}
       <button
         onClick={() => setMobileOpen(false)}
         className="md:hidden absolute top-4 right-4 text-white/50 hover:text-white"
@@ -123,7 +133,6 @@ export default function Sidebar({
         <X size={20} />
       </button>
 
-      {/* Logo */}
       <div className="px-5 pt-6 pb-4 border-b border-white/8 text-center">
         <div className="flex items-center justify-center gap-2">
           <Zap size={22} className="text-amber-400" fill="currentColor" />
@@ -136,7 +145,6 @@ export default function Sidebar({
         </p>
       </div>
 
-      {/* Deck Selector */}
       <div className="px-5 pt-5 pb-2">
         <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-3">
           Level
@@ -144,10 +152,10 @@ export default function Sidebar({
         <div className="flex gap-2">
           <button
             onClick={() => {
-              setActiveDeck("n5");
+              onSelectDeck("n5");
               setMobileOpen(false);
             }}
-            className={`flex-1 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 ${
+            className={`flex-1 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 cursor-pointer ${
               activeDeck === "n5"
                 ? "bg-gradient-to-br from-emerald-400 to-green-600 text-white shadow-lg shadow-green-500/30 scale-105"
                 : "bg-white/5 text-white/50 hover:bg-white/10 hover:text-white/80"
@@ -157,10 +165,10 @@ export default function Sidebar({
           </button>
           <button
             onClick={() => {
-              setActiveDeck("n4");
+              onSelectDeck("n4");
               setMobileOpen(false);
             }}
-            className={`flex-1 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 ${
+            className={`flex-1 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 cursor-pointer ${
               activeDeck === "n4"
                 ? "bg-gradient-to-br from-rose-400 to-orange-500 text-white shadow-lg shadow-rose-500/30 scale-105"
                 : "bg-white/5 text-white/50 hover:bg-white/10 hover:text-white/80"
@@ -170,10 +178,10 @@ export default function Sidebar({
           </button>
           <button
             onClick={() => {
-              setActiveDeck("n3");
+              onSelectDeck("n3");
               setMobileOpen(false);
             }}
-            className={`flex-1 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 ${
+            className={`flex-1 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 cursor-pointer ${
               activeDeck === "n3"
                 ? "bg-gradient-to-br from-blue-400 to-cyan-600 text-white shadow-lg shadow-blue-500/30 scale-105"
                 : "bg-white/5 text-white/50 hover:bg-white/10 hover:text-white/80"
@@ -184,9 +192,6 @@ export default function Sidebar({
         </div>
       </div>
 
-
-
-      {/* Lesson Select */}
       <div className={`px-5 pt-4 transition-all duration-300 relative ${
         openSelect === "vocab"
           ? "z-30 opacity-100"
@@ -199,7 +204,7 @@ export default function Sidebar({
         </p>
         <CustomSelect
           value={selectedLesson}
-          onChange={(e) => setSelectedLesson(e.target.value)}
+          onChange={(val) => onSelectVocabLesson(val)}
           options={[{ value: "none", label: "--None--" }, ...lessonOptions]}
           activeClass="border-violet-500/50 ring-2 ring-violet-500/20"
           isOpen={openSelect === "vocab"}
@@ -207,7 +212,6 @@ export default function Sidebar({
         />
       </div>
 
-      {/* Kanji Select */}
       <div className={`px-5 pt-4 transition-all duration-300 relative ${
         openSelect === "kanji"
           ? "z-30 opacity-100"
@@ -220,7 +224,7 @@ export default function Sidebar({
         </p>
         <CustomSelect
           value={selectedKanjiLesson}
-          onChange={(e) => setSelectedKanjiLesson(e.target.value)}
+          onChange={(val) => onSelectKanjiLesson(val)}
           options={[{ value: "none", label: "--None--" }, ...kanjiLessons]}
           activeClass="border-pink-500/50 ring-2 ring-pink-500/20"
           isOpen={openSelect === "kanji"}
@@ -228,7 +232,6 @@ export default function Sidebar({
         />
       </div>
 
-      {/* Jukugo Select */}
       <div className={`px-5 pt-4 transition-all duration-300 relative ${
         openSelect === "jukugo"
           ? "z-30 opacity-100"
@@ -241,7 +244,7 @@ export default function Sidebar({
         </p>
         <CustomSelect
           value={selectedJukugo}
-          onChange={(e) => setSelectedJukugo(e.target.value)}
+          onChange={(val) => onSelectJukugo(val)}
           options={[
             { value: "none", label: "--None--" },
             { value: "n5", label: "N5" },
@@ -256,7 +259,6 @@ export default function Sidebar({
         />
       </div>
 
-      {/* Actions */}
       <div className="px-5 pt-5 mt-auto pb-6 flex flex-col gap-2">
         <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-1">
           Actions
@@ -294,15 +296,13 @@ export default function Sidebar({
 
   return (
     <>
-      {/* Mobile toggle */}
       <button
         onClick={() => setMobileOpen(true)}
-        className="md:hidden fixed top-4 left-4 z-50 p-2.5 rounded-xl bg-white/10 backdrop-blur-lg border border-white/15 text-white"
+        className="md:hidden fixed top-4 left-4 z-50 p-2.5 rounded-xl bg-white/10 backdrop-blur-lg border border-white/15 text-white cursor-pointer"
       >
         <Menu size={22} />
       </button>
 
-      {/* Mobile overlay */}
       {mobileOpen && (
         <div
           className="md:hidden fixed inset-0 bg-black/60 z-40"
@@ -310,7 +310,6 @@ export default function Sidebar({
         />
       )}
 
-      {/* Sidebar */}
       <aside
         className={`fixed left-0 top-0 bottom-0 w-[260px] z-50 md:z-30 flex flex-col bg-gradient-to-b from-[#0f1535] to-[#0a0e2a] border-r border-white/10 overflow-y-auto scrollbar-hide transition-transform duration-300 ${
           mobileOpen ? "translate-x-0" : "-translate-x-full md:translate-x-0"
