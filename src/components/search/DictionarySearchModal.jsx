@@ -71,62 +71,6 @@ export default function DictionarySearchModal({ isOpen, onClose, onSelectResult 
   const dictionaryIndex = useMemo(() => {
     const items = [];
 
-    const processVocabDeck = (vocabObj, deckName) => {
-      if (!vocabObj) return;
-      Object.entries(vocabObj).forEach(([lessonKey, list]) => {
-        if (!Array.isArray(list)) return;
-        const lessonLabel =
-          deckName === "n5" && lessonKey === "26"
-            ? "WH-Questions"
-            : deckName === "n3" && n3LessonNames[lessonKey]
-            ? n3LessonNames[lessonKey]
-            : `Lesson ${lessonKey}`;
-
-        list.forEach((item, idx) => {
-          items.push({
-            id: `${deckName}-vocab-${lessonKey}-${idx}`,
-            deck: deckName,
-            studyType: "vocab",
-            lessonKey,
-            lessonLabel,
-            itemIndex: idx,
-            japanese: item.japanese || "",
-            kanji: item.kanji || "",
-            hiragana: item.japanese || "",
-            romaji: item.romaji || "",
-            english: item.english || "",
-            raw: item,
-          });
-        });
-      });
-    };
-
-    const processKanjiDeck = (kanjiObj, deckName) => {
-      if (!kanjiObj) return;
-      Object.entries(kanjiObj).forEach(([lessonKey, list]) => {
-        if (!Array.isArray(list)) return;
-        list.forEach((item, idx) => {
-          items.push({
-            id: `${deckName}-kanji-${lessonKey}-${idx}`,
-            deck: deckName,
-            studyType: "kanji",
-            lessonKey,
-            lessonLabel: `Lesson ${lessonKey}`,
-            itemIndex: idx,
-            japanese: item.japanese || "",
-            kanji: item.japanese || "",
-            hiragana: item.hiragana || item.kunyomiJa || item.onyomiJa || "",
-            romaji: item.romaji || item.kunyomiRomaji || item.onyomiRomaji || "",
-            english: item.english || "",
-            onyomiJa: item.onyomiJa || "",
-            kunyomiJa: item.kunyomiJa || "",
-            icon: item.icon || "",
-            examples: item.examples || [],
-            raw: item,
-          });
-        });
-      });
-    };
 
     const processJukugoDeck = (jukugoSource, deckName) => {
       if (!jukugoSource) return;

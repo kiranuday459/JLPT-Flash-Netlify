@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useRef } from "react";
-import { ChevronLeft, ChevronRight, RotateCw, Volume2, VolumeX, Shuffle, RotateCcw, Settings, X, Search, SlidersHorizontal } from "lucide-react";
+import { ChevronLeft, ChevronRight, RotateCw, Shuffle, RotateCcw, Settings, X, Search, SlidersHorizontal } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function FlashcardView({
