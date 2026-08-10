@@ -15,7 +15,7 @@ const n4Jukugo = [
     "japanese": "台所",
     "hiragana": "だいどころ",
     "romaji": "daidokoro",
-    "english": "kitchen"
+    "english": "kitchen."
   },
   {
     "japanese": "場所",
