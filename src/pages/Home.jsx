@@ -5,6 +5,7 @@ import FlashcardView from "@/components/flashcards/FlashcardView";
 import n5Vocab from "@/data/n5Vocab";
 import n4Vocab from "@/data/n4Vocab";
 import n3Vocab from "@/data/n3Vocab";
+import n3VocabSomatame from "@/data/n3_vocab_somatame";
 import n5Kanji from "@/data/n5Kanji";
 import n4Kanji from "@/data/n4Kanji";
 import n3Kanji from "@/data/n3Kanji";
@@ -49,6 +50,11 @@ const n3Lessons = Object.keys(n3Vocab).map((k) => ({
   label: n3LessonNames[k] || `Lesson ${k}`,
 }));
 
+const n3SomatameLessons = Object.keys(n3VocabSomatame).map((k) => ({
+  value: k,
+  label: k,
+}));
+
 export default function Home() {
   const [activeDeck, setActiveDeck] = useState("n5");
   const currentKanjiSource = activeDeck === "n3" ? n3Kanji : activeDeck === "n5" ? n5Kanji : n4Kanji;
@@ -59,6 +65,7 @@ export default function Home() {
   const [mode, setMode] = useState("japanese");
   const [isMuted, setIsMuted] = useState(true);
   const [studyType, setStudyType] = useState("vocab");
+  const [selectedBookType, setSelectedBookType] = useState("shinkansen");
   const [selectedLesson, setSelectedLesson] = useState("1");
   const [selectedKanjiLesson, setSelectedKanjiLesson] = useState("none");
   const [selectedJukugo, setSelectedJukugo] = useState("none");
@@ -93,9 +100,11 @@ export default function Home() {
       if (activeDeck === "n3") return n3Kanji || {};
       return activeDeck === "n5" ? n5Kanji : n4Kanji;
     }
-    if (activeDeck === "n3") return n3Vocab;
+    if (activeDeck === "n3") {
+      return selectedBookType === "somatame" ? n3VocabSomatame : n3Vocab;
+    }
     return activeDeck === "n5" ? n5Vocab : n4Vocab;
-  }, [activeDeck, studyType]);
+  }, [activeDeck, studyType, selectedBookType]);
 
   const jukugoCacheRef = useRef({});
 
@@ -223,7 +232,8 @@ export default function Home() {
       setCurrentVocab(shuffle(data));
     } else {
       setStudyType("vocab");
-      const source = newDeck === "n3" ? n3Vocab : newDeck === "n5" ? n5Vocab : n4Vocab;
+      const n3Source = selectedBookType === "somatame" ? n3VocabSomatame : n3Vocab;
+      const source = newDeck === "n3" ? n3Source : newDeck === "n5" ? n5Vocab : n4Vocab;
       const keys = Object.keys(source || {});
       const defaultLesson = keys[0] || "1";
       setSelectedLesson(defaultLesson);
@@ -236,7 +246,24 @@ export default function Home() {
     setIsFlipped(false);
     setScore(0);
     setStreak(0);
-  }, [studyType, getJukugoData]);
+  }, [studyType, selectedBookType, getJukugoData]);
+
+  const handleSelectBookType = useCallback((val) => {
+    setSelectedBookType(val);
+    setStudyType("vocab");
+    setSelectedKanjiLesson("none");
+    setSelectedJukugo("none");
+    const source = val === "somatame" ? n3VocabSomatame : n3Vocab;
+    const keys = Object.keys(source || {});
+    const defaultLesson = keys[0] || "1";
+    setSelectedLesson(defaultLesson);
+    const data = source[defaultLesson] || [];
+    setCurrentVocab(shuffle(data));
+    setCurrentIndex(0);
+    setIsFlipped(false);
+    setScore(0);
+    setStreak(0);
+  }, []);
 
   const handleSelectVocabLesson = useCallback((val) => {
     setSelectedLesson(val);
@@ -244,7 +271,8 @@ export default function Home() {
       setStudyType("vocab");
       setSelectedKanjiLesson("none");
       setSelectedJukugo("none");
-      const source = activeDeck === "n3" ? n3Vocab : activeDeck === "n5" ? n5Vocab : n4Vocab;
+      const n3Source = selectedBookType === "somatame" ? n3VocabSomatame : n3Vocab;
+      const source = activeDeck === "n3" ? n3Source : activeDeck === "n5" ? n5Vocab : n4Vocab;
       const data = source[val] || [];
       setCurrentVocab(shuffle(data));
     } else {
@@ -254,7 +282,7 @@ export default function Home() {
     setIsFlipped(false);
     setScore(0);
     setStreak(0);
-  }, [activeDeck]);
+  }, [activeDeck, selectedBookType]);
 
   const handleSelectKanjiLesson = useCallback((val) => {
     setSelectedKanjiLesson(val);
@@ -430,6 +458,7 @@ export default function Home() {
       setSelectedLesson("none");
       setSelectedJukugo("none");
     } else {
+      if (deck === "n3") setSelectedBookType("shinkansen");
       source = deck === "n3" ? n3Vocab : deck === "n5" ? n5Vocab : n4Vocab;
       setSelectedLesson(lessonKey);
       setSelectedKanjiLesson("none");
@@ -480,7 +509,14 @@ export default function Home() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [currentIndex, isFlipped, currentVocab.length]);
 
-  const lessonOptions = activeDeck === "n5" ? n5Lessons : activeDeck === "n4" ? n4Lessons : n3Lessons;
+  const lessonOptions =
+    activeDeck === "n5"
+      ? n5Lessons
+      : activeDeck === "n4"
+      ? n4Lessons
+      : selectedBookType === "somatame"
+      ? n3SomatameLessons
+      : n3Lessons;
 
   return (
     <div className="min-h-screen relative">
@@ -488,6 +524,8 @@ export default function Home() {
       <Sidebar
         activeDeck={activeDeck}
         onSelectDeck={handleSelectDeck}
+        selectedBookType={selectedBookType}
+        onSelectBookType={handleSelectBookType}
         lessonOptions={lessonOptions}
         selectedLesson={selectedLesson}
         onSelectVocabLesson={handleSelectVocabLesson}

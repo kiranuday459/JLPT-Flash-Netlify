@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
-function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle }) {
+function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle, alignLeft = false }) {
   const containerRef = useRef(null);
 
   useEffect(() => {
@@ -91,7 +91,7 @@ function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle 
                     key={opt.value}
                     onPointerDown={(e) => handleSelectOption(opt.value, e)}
                     onClick={(e) => handleSelectOption(opt.value, e)}
-                    className={`w-full py-2.5 px-3 text-center text-sm cursor-pointer transition-all duration-150 mb-1 last:mb-0 ${optionActiveStyle}`}
+                    className={`w-full py-2.5 px-3 ${alignLeft ? "text-left" : "text-center"} text-sm cursor-pointer transition-all duration-150 mb-1 last:mb-0 ${optionActiveStyle}`}
                   >
                     {opt.label}
                   </div>
@@ -108,6 +108,8 @@ function CustomSelect({ value, onChange, options, activeClass, isOpen, onToggle 
 export default function Sidebar({
   activeDeck,
   onSelectDeck,
+  selectedBookType,
+  onSelectBookType,
   lessonOptions,
   selectedLesson,
   onSelectVocabLesson,
@@ -192,6 +194,29 @@ export default function Sidebar({
         </div>
       </div>
 
+      {activeDeck === "n3" && (
+        <div
+          className={`px-5 pt-4 transition-all duration-300 relative ${
+            openSelect === "bookType" ? "z-40 opacity-100" : "opacity-100 z-[25]"
+          }`}
+        >
+          <p className="text-[10px] font-bold text-white/40 uppercase tracking-[0.1em] mb-2">
+            Book Type
+          </p>
+          <CustomSelect
+            value={selectedBookType}
+            onChange={(val) => onSelectBookType(val)}
+            options={[
+              { value: "shinkansen", label: "Shinkansen" },
+              { value: "somatame", label: "N3単語2000" },
+            ]}
+            activeClass="border-cyan-500/50 ring-2 ring-cyan-500/20"
+            isOpen={openSelect === "bookType"}
+            onToggle={(open) => setOpenSelect(open ? "bookType" : null)}
+          />
+        </div>
+      )}
+
       <div className={`px-5 pt-4 transition-all duration-300 relative ${
         openSelect === "vocab"
           ? "z-30 opacity-100"
@@ -209,6 +234,7 @@ export default function Sidebar({
           activeClass="border-violet-500/50 ring-2 ring-violet-500/20"
           isOpen={openSelect === "vocab"}
           onToggle={(open) => setOpenSelect(open ? "vocab" : null)}
+          alignLeft={activeDeck === "n3" && selectedBookType === "somatame"}
         />
       </div>
 
